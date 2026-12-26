@@ -6,6 +6,7 @@ import { Suspense } from "react";
 import { Capa } from "@/components/Capa";
 import { Filtros, type NomeDoFiltro } from "@/components/Filtros";
 import { ResumoDasConquistas } from "@/components/ResumoDasConquistas";
+import type { Total } from "@/lib/abas";
 import type { ResumoDeConquistas } from "@/lib/conquistas";
 import { formatarHoras, rotuloStatus, type Jogo } from "@/lib/jogos";
 
@@ -43,8 +44,7 @@ type ListaDeJogosProps = {
   jogos: Jogo[];
   /** Por slug; vem do servidor para não trazer todas as conquistas para o navegador */
   conquistas: Record<string, ResumoDeConquistas>;
-  /** Esconde platinados e horas do resumo */
-  soQuantidade?: boolean;
+  totais: Total[];
 };
 
 export function ListaDeJogos(props: ListaDeJogosProps) {
@@ -73,7 +73,7 @@ type ListaProps = ListaDeJogosProps & {
   franquiaDaUrl?: string | null;
 };
 
-function Lista({ jogos, conquistas, soQuantidade, plataformaDaUrl, franquiaDaUrl }: ListaProps) {
+function Lista({ jogos, conquistas, totais, plataformaDaUrl, franquiaDaUrl }: ListaProps) {
   const plataformas = valoresUnicos(jogos.map((jogo) => jogo.plataforma));
   const franquias = valoresUnicos(jogos.map((jogo) => jogo.franquia));
   // Valores que não existem na lista são ignorados
@@ -92,8 +92,8 @@ function Lista({ jogos, conquistas, soQuantidade, plataformaDaUrl, franquiaDaUrl
     <>
       <p aria-live="polite" className="mt-6 text-zinc-600 dark:text-zinc-400">
         {quantidade}
-        {!soQuantidade &&
-          `, ${contar(platinados, "platinado", "platinados")}, ${formatarHoras(horas)}`}
+        {totais.includes("platinados") && `, ${contar(platinados, "platinado", "platinados")}`}
+        {totais.includes("horas") && `, ${formatarHoras(horas)}`}
       </p>
 
       <Filtros

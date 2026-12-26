@@ -38,8 +38,8 @@ tiver dois-pontos seguidos de espaço, coloque-o entre aspas.
 As capas ficam em `public/capas/`, na proporção 2:3 (300x450), e o campo `capa`
 recebe o caminho, por exemplo `/capas/portal.jpg`.
 
-Jogos com status `nao-iniciado` aparecem em `/nao-iniciados`; os outros, na página
-inicial.
+Jogos com status `nao-iniciado` aparecem em `/nao-iniciados`, e os `abandonado`, em
+`/abandonados`; os outros, na página inicial.
 
 ## Conquistas da Steam
 

@@ -1,6 +1,6 @@
 import Link from "next/link";
 import { ListaDeJogos } from "@/components/ListaDeJogos";
-import { abaNaoIniciados, abas, jogosDaAba, type Aba } from "@/lib/abas";
+import { abas, jogosDaAba, type Aba } from "@/lib/abas";
 import { resumirConquistas } from "@/lib/conquistas";
 
 export function PaginaDaAba({ aba }: { aba: Aba }) {
@@ -12,16 +12,16 @@ export function PaginaDaAba({ aba }: { aba: Aba }) {
 
       <nav
         aria-label="Listas de jogos"
-        className="mt-6 flex gap-6 border-b border-zinc-200 dark:border-zinc-800"
+        className="mt-6 flex gap-4 border-b sm:gap-6 border-zinc-200 dark:border-zinc-800"
       >
         {abas.map((item) => (
           <Link
             key={item.caminho}
             href={item.caminho}
             aria-current={item === aba ? "page" : undefined}
-            className="-mb-px border-b-2 border-transparent pb-3 text-sm text-zinc-600 hover:text-foreground aria-[current=page]:border-foreground aria-[current=page]:font-medium aria-[current=page]:text-foreground dark:text-zinc-400"
+            className="-mb-px whitespace-nowrap border-b-2 border-transparent pb-3 text-sm text-zinc-600 hover:text-foreground aria-[current=page]:border-foreground aria-[current=page]:font-medium aria-[current=page]:text-foreground dark:text-zinc-400"
           >
-            {item.rotulo} ({jogosDaAba(item).length})
+            {item.rotulo} <span className="block sm:inline">({jogosDaAba(item).length})</span>
           </Link>
         ))}
       </nav>
@@ -29,11 +29,7 @@ export function PaginaDaAba({ aba }: { aba: Aba }) {
       {jogos.length === 0 ? (
         <p className="mt-6">Nenhum jogo nesta lista.</p>
       ) : (
-        <ListaDeJogos
-          jogos={jogos}
-          conquistas={resumirConquistas(jogos)}
-          soQuantidade={aba === abaNaoIniciados}
-        />
+        <ListaDeJogos jogos={jogos} conquistas={resumirConquistas(jogos)} totais={aba.totais} />
       )}
     </main>
   );
