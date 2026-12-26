@@ -17,3 +17,8 @@ jogos da mesma série.
 
 As capas ficam em `public/capas/`, na proporção 2:3 (300x450), e o campo `capa`
 recebe o caminho, por exemplo `/capas/portal.jpg`.
+
+## Deploy
+
+Todo push na `main` publica o site em https://jogos.oliveiraedu.com.br/ pelo
+workflow `.github/workflows/deploy.yml` (GitHub Pages).
