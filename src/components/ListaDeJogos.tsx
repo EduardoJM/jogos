@@ -8,7 +8,7 @@ import { Filtros, type NomeDoFiltro } from "@/components/Filtros";
 import { ResumoDasConquistas } from "@/components/ResumoDasConquistas";
 import type { Total } from "@/lib/abas";
 import type { ResumoDeConquistas } from "@/lib/conquistas";
-import { formatarHoras, rotuloStatus, type Jogo } from "@/lib/jogos";
+import { formatarHoras, rotuloStatus, type Jogo, type Status } from "@/lib/jogos";
 
 function contar(quantidade: number, singular: string, plural: string) {
   return `${quantidade} ${quantidade === 1 ? singular : plural}`;
@@ -37,6 +37,7 @@ function limparFiltros() {
   atualizarUrl((params) => {
     params.delete("plataforma");
     params.delete("franquia");
+    params.delete("status");
   });
 }
 
@@ -64,6 +65,7 @@ function ListaComFiltrosDaUrl(props: ListaDeJogosProps) {
       {...props}
       plataformaDaUrl={params.get("plataforma")}
       franquiaDaUrl={params.get("franquia")}
+      statusDaUrl={params.get("status")}
     />
   );
 }
@@ -71,18 +73,34 @@ function ListaComFiltrosDaUrl(props: ListaDeJogosProps) {
 type ListaProps = ListaDeJogosProps & {
   plataformaDaUrl?: string | null;
   franquiaDaUrl?: string | null;
+  statusDaUrl?: string | null;
 };
 
-function Lista({ jogos, conquistas, totais, plataformaDaUrl, franquiaDaUrl }: ListaProps) {
+function Lista({
+  jogos,
+  conquistas,
+  totais,
+  plataformaDaUrl,
+  franquiaDaUrl,
+  statusDaUrl,
+}: ListaProps) {
   const plataformas = valoresUnicos(jogos.map((jogo) => jogo.plataforma));
   const franquias = valoresUnicos(jogos.map((jogo) => jogo.franquia));
+  const statusNaLista = (Object.keys(rotuloStatus) as Status[]).filter((nome) =>
+    jogos.some((jogo) => jogo.status === nome),
+  );
+  // Nas abas de um status só, não há o que filtrar
+  const opcoesDeStatus = statusNaLista.length > 1 ? statusNaLista : [];
   // Valores que não existem na lista são ignorados
   const plataforma = plataformas.find((nome) => nome === plataformaDaUrl) ?? "";
   const franquia = franquias.find((nome) => nome === franquiaDaUrl) ?? "";
+  const status = opcoesDeStatus.find((nome) => nome === statusDaUrl) ?? "";
 
   const visiveis = jogos.filter(
     (jogo) =>
-      (!plataforma || jogo.plataforma === plataforma) && (!franquia || jogo.franquia === franquia),
+      (!plataforma || jogo.plataforma === plataforma) &&
+      (!franquia || jogo.franquia === franquia) &&
+      (!status || jogo.status === status),
   );
   const quantidade = contar(visiveis.length, "jogo", "jogos");
   const platinados = visiveis.filter((jogo) => jogo.status === "platinado").length;
@@ -100,6 +118,14 @@ function Lista({ jogos, conquistas, totais, plataformaDaUrl, franquiaDaUrl }: Li
         filtros={[
           { nome: "plataforma", rotulo: "Plataforma", opcoes: plataformas, valor: plataforma },
           { nome: "franquia", rotulo: "Franquia", opcoes: franquias, valor: franquia },
+          {
+            nome: "status",
+            rotulo: "Status",
+            opcoes: opcoesDeStatus,
+            valor: status,
+            semFiltro: "Todos",
+            rotulos: rotuloStatus,
+          },
         ]}
         resultado={quantidade}
         aoMudar={mudarFiltro}

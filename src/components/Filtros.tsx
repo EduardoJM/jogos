@@ -3,13 +3,17 @@
 import { useState } from "react";
 import { SelectDePlataforma } from "@/components/SelectDePlataforma";
 
-export type NomeDoFiltro = "plataforma" | "franquia";
+export type NomeDoFiltro = "plataforma" | "franquia" | "status";
 
 export type OpcoesDeFiltro = {
   nome: NomeDoFiltro;
   rotulo: string;
   opcoes: string[];
   valor: string;
+  /** Texto da opção que não filtra nada */
+  semFiltro?: string;
+  /** Texto de cada opção, quando é diferente do valor */
+  rotulos?: Record<string, string>;
 };
 
 type Props = {
@@ -49,10 +53,10 @@ export function Filtros({ filtros, resultado, aoMudar, aoLimpar }: Props) {
               onChange={(evento) => aoMudar(filtro.nome, evento.target.value)}
               className="w-full rounded border border-zinc-300 bg-background px-3 py-2 text-base sm:text-sm dark:border-zinc-700"
             >
-              <option value="">Todas</option>
+              <option value="">{filtro.semFiltro ?? "Todas"}</option>
               {filtro.opcoes.map((opcao) => (
                 <option key={opcao} value={opcao}>
-                  {opcao}
+                  {filtro.rotulos?.[opcao] ?? opcao}
                 </option>
               ))}
             </select>
@@ -94,7 +98,7 @@ export function Filtros({ filtros, resultado, aoMudar, aoLimpar }: Props) {
         >
           <div className="overflow-hidden">
             <div className="border-t border-zinc-200 px-4 pt-4 pb-2 dark:border-zinc-800">
-              <div className="grid grid-cols-2 gap-4">{montarCampos()}</div>
+              <div className="grid grid-cols-[repeat(auto-fit,minmax(10rem,1fr))] gap-4">{montarCampos()}</div>
               <div className="mt-2 text-right">{limpar}</div>
             </div>
           </div>
