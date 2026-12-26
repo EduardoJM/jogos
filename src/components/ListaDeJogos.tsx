@@ -4,6 +4,7 @@ import Link from "next/link";
 import { useSearchParams } from "next/navigation";
 import { Suspense } from "react";
 import { Capa } from "@/components/Capa";
+import { Filtros, type NomeDoFiltro } from "@/components/Filtros";
 import { formatarHoras, rotuloStatus, type Jogo } from "@/lib/jogos";
 
 function contar(quantidade: number, singular: string, plural: string) {
@@ -16,43 +17,24 @@ function valoresUnicos(valores: (string | undefined)[]) {
   );
 }
 
-type FiltroProps = {
-  rotulo: string;
-  opcoes: string[];
-  valor: string;
-  aoMudar: (valor: string) => void;
-};
-
-function Filtro({ rotulo, opcoes, valor, aoMudar }: FiltroProps) {
-  if (opcoes.length === 0) return null;
-
-  return (
-    <label className="flex items-center gap-2 text-sm">
-      {rotulo}
-      <select
-        value={valor}
-        onChange={(evento) => aoMudar(evento.target.value)}
-        className="rounded border border-zinc-300 bg-background px-3 py-2 dark:border-zinc-700"
-      >
-        <option value="">Todas</option>
-        {opcoes.map((opcao) => (
-          <option key={opcao} value={opcao}>
-            {opcao}
-          </option>
-        ))}
-      </select>
-    </label>
-  );
-}
-
-function mudarFiltro(nome: "plataforma" | "franquia", valor: string) {
+function atualizarUrl(alterar: (params: URLSearchParams) => void) {
   const params = new URLSearchParams(window.location.search);
-  if (valor) params.set(nome, valor);
-  else params.delete(nome);
+  alterar(params);
 
   const query = params.toString();
   // replaceState: cada troca de filtro não vira um passo a mais no botão Voltar
   window.history.replaceState(null, "", query ? `?${query}` : window.location.pathname);
+}
+
+function mudarFiltro(nome: NomeDoFiltro, valor: string) {
+  atualizarUrl((params) => (valor ? params.set(nome, valor) : params.delete(nome)));
+}
+
+function limparFiltros() {
+  atualizarUrl((params) => {
+    params.delete("plataforma");
+    params.delete("franquia");
+  });
 }
 
 export function ListaDeJogos({ jogos }: { jogos: Jogo[] }) {
@@ -93,31 +75,25 @@ function Lista({ jogos, plataformaDaUrl, franquiaDaUrl }: ListaProps) {
     (jogo) =>
       (!plataforma || jogo.plataforma === plataforma) && (!franquia || jogo.franquia === franquia),
   );
+  const quantidade = contar(visiveis.length, "jogo", "jogos");
   const platinados = visiveis.filter((jogo) => jogo.status === "platinado").length;
   const horas = visiveis.reduce((total, jogo) => total + (jogo.horas ?? 0), 0);
 
   return (
     <>
-      <div className="mt-2 flex flex-wrap items-center justify-between gap-4">
-        <p aria-live="polite" className="text-zinc-600 dark:text-zinc-400">
-          {contar(visiveis.length, "jogo", "jogos")},{" "}
-          {contar(platinados, "platinado", "platinados")}, {formatarHoras(horas)}
-        </p>
-        <div className="flex flex-wrap gap-4">
-          <Filtro
-            rotulo="Plataforma"
-            opcoes={plataformas}
-            valor={plataforma}
-            aoMudar={(valor) => mudarFiltro("plataforma", valor)}
-          />
-          <Filtro
-            rotulo="Franquia"
-            opcoes={franquias}
-            valor={franquia}
-            aoMudar={(valor) => mudarFiltro("franquia", valor)}
-          />
-        </div>
-      </div>
+      <p aria-live="polite" className="mt-2 text-zinc-600 dark:text-zinc-400">
+        {quantidade}, {contar(platinados, "platinado", "platinados")}, {formatarHoras(horas)}
+      </p>
+
+      <Filtros
+        filtros={[
+          { nome: "plataforma", rotulo: "Plataforma", opcoes: plataformas, valor: plataforma },
+          { nome: "franquia", rotulo: "Franquia", opcoes: franquias, valor: franquia },
+        ]}
+        resultado={quantidade}
+        aoMudar={mudarFiltro}
+        aoLimpar={limparFiltros}
+      />
 
       {visiveis.length === 0 && <p className="mt-8">Nenhum jogo com esses filtros.</p>}
 

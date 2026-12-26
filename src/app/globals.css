@@ -24,3 +24,55 @@ body {
   color: var(--foreground);
   font-family: var(--font-geist-sans), sans-serif;
 }
+
+/* A página não rola atrás do painel de filtros */
+html:has(dialog[open]) {
+  overflow: hidden;
+}
+
+/*
+ * Painel de filtros: desliza da base da tela ao abrir e ao fechar.
+ * `display` e `overlay` entram na transição para ele continuar visível até o fim da saída.
+ */
+.painel,
+.painel::backdrop {
+  transition:
+    translate 300ms cubic-bezier(0.32, 0.72, 0, 1),
+    opacity 300ms ease-out,
+    display 300ms allow-discrete,
+    overlay 300ms allow-discrete;
+}
+
+.painel {
+  translate: 0 100%;
+}
+
+.painel::backdrop {
+  background: rgb(0 0 0 / 0.5);
+  opacity: 0;
+}
+
+.painel[open] {
+  translate: 0 0;
+}
+
+.painel[open]::backdrop {
+  opacity: 1;
+}
+
+@starting-style {
+  .painel[open] {
+    translate: 0 100%;
+  }
+
+  .painel[open]::backdrop {
+    opacity: 0;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .painel,
+  .painel::backdrop {
+    transition: none;
+  }
+}
