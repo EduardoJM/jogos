@@ -1,6 +1,7 @@
 import Link from "next/link";
 import { ListaDeJogos } from "@/components/ListaDeJogos";
 import { abaNaoIniciados, abas, jogosDaAba, type Aba } from "@/lib/abas";
+import { resumirConquistas } from "@/lib/conquistas";
 
 export function PaginaDaAba({ aba }: { aba: Aba }) {
   const jogos = jogosDaAba(aba);
@@ -28,7 +29,11 @@ export function PaginaDaAba({ aba }: { aba: Aba }) {
       {jogos.length === 0 ? (
         <p className="mt-6">Nenhum jogo nesta lista.</p>
       ) : (
-        <ListaDeJogos jogos={jogos} soQuantidade={aba === abaNaoIniciados} />
+        <ListaDeJogos
+          jogos={jogos}
+          conquistas={resumirConquistas(jogos)}
+          soQuantidade={aba === abaNaoIniciados}
+        />
       )}
     </main>
   );

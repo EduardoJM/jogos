@@ -5,6 +5,8 @@ import { useSearchParams } from "next/navigation";
 import { Suspense } from "react";
 import { Capa } from "@/components/Capa";
 import { Filtros, type NomeDoFiltro } from "@/components/Filtros";
+import { ResumoDasConquistas } from "@/components/ResumoDasConquistas";
+import type { ResumoDeConquistas } from "@/lib/conquistas";
 import { formatarHoras, rotuloStatus, type Jogo } from "@/lib/jogos";
 
 function contar(quantidade: number, singular: string, plural: string) {
@@ -39,6 +41,8 @@ function limparFiltros() {
 
 type ListaDeJogosProps = {
   jogos: Jogo[];
+  /** Por slug; vem do servidor para não trazer todas as conquistas para o navegador */
+  conquistas: Record<string, ResumoDeConquistas>;
   /** Esconde platinados e horas do resumo */
   soQuantidade?: boolean;
 };
@@ -69,7 +73,7 @@ type ListaProps = ListaDeJogosProps & {
   franquiaDaUrl?: string | null;
 };
 
-function Lista({ jogos, soQuantidade, plataformaDaUrl, franquiaDaUrl }: ListaProps) {
+function Lista({ jogos, conquistas, soQuantidade, plataformaDaUrl, franquiaDaUrl }: ListaProps) {
   const plataformas = valoresUnicos(jogos.map((jogo) => jogo.plataforma));
   const franquias = valoresUnicos(jogos.map((jogo) => jogo.franquia));
   // Valores que não existem na lista são ignorados
@@ -114,6 +118,7 @@ function Lista({ jogos, soQuantidade, plataformaDaUrl, franquiaDaUrl }: ListaPro
                 <p className="text-sm text-zinc-600 dark:text-zinc-400">
                   {jogo.plataforma} · {jogo.genero}
                 </p>
+                {conquistas[jogo.slug] && <ResumoDasConquistas {...conquistas[jogo.slug]} />}
               </div>
               <div className="shrink-0 text-right text-sm">
                 <p>{rotuloStatus[jogo.status]}</p>
