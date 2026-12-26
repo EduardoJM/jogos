@@ -1,0 +1,41 @@
+[
+  {
+    "slug": "hollow-knight",
+    "titulo": "Hollow Knight",
+    "plataforma": "PC",
+    "genero": "Metroidvania",
+    "status": "zerado",
+    "nota": 9,
+    "horas": 42,
+    "concluidoEm": "2026-03-14",
+    "comentario": "Exemplo: troque pelo seu comentário."
+  },
+  {
+    "slug": "celeste",
+    "titulo": "Celeste",
+    "plataforma": "Nintendo Switch",
+    "genero": "Plataforma",
+    "status": "zerado",
+    "nota": 10,
+    "horas": 18,
+    "concluidoEm": "2026-07-02",
+    "comentario": "Exemplo: troque pelo seu comentário."
+  },
+  {
+    "slug": "elden-ring",
+    "titulo": "Elden Ring",
+    "plataforma": "PlayStation 5",
+    "genero": "RPG de ação",
+    "status": "jogando",
+    "horas": 60
+  },
+  {
+    "slug": "stardew-valley",
+    "titulo": "Stardew Valley",
+    "plataforma": "PC",
+    "genero": "Simulação",
+    "status": "abandonado",
+    "nota": 7,
+    "horas": 25
+  }
+]
