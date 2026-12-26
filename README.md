@@ -8,12 +8,32 @@ Lista de jogos jogados, feita em Next.js e gerada como site estático (SSG).
 
 ## Adicionar um jogo
 
-Inclua um item em `src/data/jogos.json` e rode o build de novo. O `slug` vira a
-URL (`/jogos/<slug>`) e precisa ser único. `status` pode ser `platinado`
-(100% das conquistas), `zerado`, `continuo` (jogo sem fim, como os online),
-`jogando`, `abandonado` ou `nao-iniciado`. `capa`, `franquia`, `nota`, `horas`,
-`concluidoEm` e `comentario` são opcionais. Escreva a `franquia` sempre igual nos
-jogos da mesma série.
+Crie um arquivo em `content/jogos/`, com os dados no topo e, se quiser, um
+comentário em Markdown embaixo:
+
+```markdown
+---
+titulo: Portal
+capa: /capas/portal.jpg
+franquia: Portal
+plataforma: PC
+genero: Puzzle
+status: zerado
+horas: 16.7
+---
+
+Curto e **genial**.
+```
+
+O nome do arquivo vira a URL: `portal.md` abre em `/jogos/portal/`. `titulo`,
+`plataforma`, `genero` e `status` são obrigatórios. `capa`, `franquia`, `nota`
+(0 a 10), `horas`, `concluidoEm` (AAAA-MM-DD) e `steamAppId` são opcionais. Se
+algum dado estiver errado, o build para e diz em qual arquivo.
+
+`status` pode ser `platinado` (100% das conquistas), `zerado`, `continuo` (jogo sem
+fim, como os online), `jogando`, `abandonado` ou `nao-iniciado`. Escreva a
+`franquia` e a `plataforma` sempre iguais nos jogos do mesmo grupo. Se um texto
+tiver dois-pontos seguidos de espaço, coloque-o entre aspas.
 
 As capas ficam em `public/capas/`, na proporção 2:3 (300x450), e o campo `capa`
 recebe o caminho, por exemplo `/capas/portal.jpg`.

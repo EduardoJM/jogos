@@ -1,8 +1,7 @@
-import dados from "@/data/jogos.json";
-
 export type Status = "platinado" | "zerado" | "continuo" | "jogando" | "abandonado" | "nao-iniciado";
 
 export type Jogo = {
+  /** Nome do arquivo em `content/jogos/`, sem o .md */
   slug: string;
   titulo: string;
   /** Id do jogo na Steam, usado por `npm run conquistas` */
@@ -18,7 +17,6 @@ export type Jogo = {
   horas?: number;
   /** AAAA-MM-DD */
   concluidoEm?: string;
-  comentario?: string;
 };
 
 export const rotuloStatus: Record<Status, string> = {
@@ -29,18 +27,6 @@ export const rotuloStatus: Record<Status, string> = {
   abandonado: "Abandonado",
   "nao-iniciado": "Não iniciado",
 };
-
-const jogos = (dados as Jogo[]).toSorted((a, b) =>
-  a.titulo.localeCompare(b.titulo, "pt-BR"),
-);
-
-export function listarJogos(): Jogo[] {
-  return jogos;
-}
-
-export function buscarJogo(slug: string): Jogo | undefined {
-  return jogos.find((jogo) => jogo.slug === slug);
-}
 
 export function formatarHoras(horas: number): string {
   return `${horas.toLocaleString("pt-BR", { maximumFractionDigits: 1 })} horas`;

@@ -2,10 +2,12 @@
 //   src/data/conquistas.json e public/conquistas/<slug>/
 // Uso: npm run conquistas            (todos os platinados com steamAppId)
 //      npm run conquistas -- portal  (só os slugs informados)
-import { mkdir, readFile, rm, writeFile } from "node:fs/promises";
+import { mkdir, readdir, readFile, rm, writeFile } from "node:fs/promises";
+import { parse } from "yaml";
 
 const PERFIL = "76561198146153328";
 const ICONES = "https://shared.fastly.steamstatic.com/community_assets/images/apps";
+const JOGOS = new URL("../content/jogos/", import.meta.url);
 const ARQUIVO = new URL("../src/data/conquistas.json", import.meta.url);
 const PASTA = new URL("../public/conquistas/", import.meta.url);
 
@@ -59,7 +61,15 @@ async function baixarIcones(appId, slug, conquistas) {
   }
 }
 
-const jogos = JSON.parse(await readFile(new URL("../src/data/jogos.json", import.meta.url), "utf8"));
+/** Os dados ficam no topo de cada arquivo, entre duas linhas ---. */
+async function lerJogo(nome) {
+  const topo = (await readFile(new URL(nome, JOGOS), "utf8")).match(/^---\r?\n([\s\S]*?)\r?\n---/);
+  if (!topo) throw new Error(`content/jogos/${nome}: faltam os dados no topo`);
+  return { slug: nome.slice(0, -3), ...parse(topo[1]) };
+}
+
+const nomes = (await readdir(JOGOS)).filter((nome) => nome.endsWith(".md"));
+const jogos = await Promise.all(nomes.map(lerJogo));
 const salvas = JSON.parse(await readFile(ARQUIVO, "utf8").catch(() => "{}"));
 const pedidos = process.argv.slice(2);
 

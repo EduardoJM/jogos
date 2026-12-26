@@ -2,10 +2,12 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { Capa } from "@/components/Capa";
+import { Comentario } from "@/components/Comentario";
 import { Conquistas } from "@/components/Conquistas";
 import { abaDoJogo } from "@/lib/abas";
+import { buscarJogo, listarJogos } from "@/lib/arquivos";
 import { conquistasDoJogo } from "@/lib/conquistas";
-import { buscarJogo, formatarData, formatarHoras, listarJogos, rotuloStatus } from "@/lib/jogos";
+import { formatarData, formatarHoras, rotuloStatus } from "@/lib/jogos";
 
 export function generateStaticParams() {
   const jogos = listarJogos();
@@ -18,14 +20,15 @@ export async function generateMetadata({
   params,
 }: PageProps<"/jogos/[slug]">): Promise<Metadata> {
   const { slug } = await params;
-  return { title: buscarJogo(slug)?.titulo };
+  return { title: buscarJogo(slug)?.jogo.titulo };
 }
 
 export default async function PaginaDoJogo({ params }: PageProps<"/jogos/[slug]">) {
   const { slug } = await params;
-  const jogo = buscarJogo(slug);
-  if (!jogo) notFound();
+  const arquivo = buscarJogo(slug);
+  if (!arquivo) notFound();
 
+  const { jogo, comentario } = arquivo;
   const aba = abaDoJogo(jogo);
   const conquistas = conquistasDoJogo(jogo).map((conquista) => ({
     ...conquista,
@@ -58,9 +61,9 @@ export default async function PaginaDoJogo({ params }: PageProps<"/jogos/[slug]"
               </div>
             ))}
           </dl>
-          {jogo.comentario && <p className="mt-8 leading-7">{jogo.comentario}</p>}
         </div>
       </div>
+      {comentario && <Comentario texto={comentario} />}
       {conquistas.length > 0 && <Conquistas conquistas={conquistas} />}
     </main>
   );

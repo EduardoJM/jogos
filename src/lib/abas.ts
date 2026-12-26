@@ -1,4 +1,5 @@
-import { listarJogos, type Jogo } from "@/lib/jogos";
+import { listarJogos } from "@/lib/arquivos";
+import type { Jogo } from "@/lib/jogos";
 
 export type Aba = {
   caminho: string;
