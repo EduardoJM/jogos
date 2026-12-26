@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { Capa } from "@/components/Capa";
+import { abaDoJogo } from "@/lib/abas";
 import { buscarJogo, formatarData, formatarHoras, listarJogos, rotuloStatus } from "@/lib/jogos";
 
 export function generateStaticParams() {
@@ -23,6 +24,7 @@ export default async function PaginaDoJogo({ params }: PageProps<"/jogos/[slug]"
   const jogo = buscarJogo(slug);
   if (!jogo) notFound();
 
+  const aba = abaDoJogo(jogo);
   const detalhes = [
     ["Franquia", jogo.franquia],
     ["Plataforma", jogo.plataforma],
@@ -35,8 +37,8 @@ export default async function PaginaDoJogo({ params }: PageProps<"/jogos/[slug]"
 
   return (
     <main className="mx-auto w-full max-w-3xl px-6 py-16">
-      <Link href="/" className="text-sm text-zinc-600 hover:underline dark:text-zinc-400">
-        ← Todos os jogos
+      <Link href={aba.caminho} className="text-sm text-zinc-600 hover:underline dark:text-zinc-400">
+        ← {aba.titulo}
       </Link>
       <div className="mt-6 flex flex-col gap-8 sm:flex-row">
         <Capa jogo={jogo} className="w-48 self-start" alt={`Capa de ${jogo.titulo}`} loading="eager" />

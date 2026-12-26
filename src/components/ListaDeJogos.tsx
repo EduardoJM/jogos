@@ -37,34 +37,39 @@ function limparFiltros() {
   });
 }
 
-export function ListaDeJogos({ jogos }: { jogos: Jogo[] }) {
+type ListaDeJogosProps = {
+  jogos: Jogo[];
+  /** Esconde platinados e horas do resumo */
+  soQuantidade?: boolean;
+};
+
+export function ListaDeJogos(props: ListaDeJogosProps) {
   // No build não há query params: o fallback põe a lista completa no HTML estático
   return (
-    <Suspense fallback={<Lista jogos={jogos} />}>
-      <ListaComFiltrosDaUrl jogos={jogos} />
+    <Suspense fallback={<Lista {...props} />}>
+      <ListaComFiltrosDaUrl {...props} />
     </Suspense>
   );
 }
 
-function ListaComFiltrosDaUrl({ jogos }: { jogos: Jogo[] }) {
+function ListaComFiltrosDaUrl(props: ListaDeJogosProps) {
   const params = useSearchParams();
 
   return (
     <Lista
-      jogos={jogos}
+      {...props}
       plataformaDaUrl={params.get("plataforma")}
       franquiaDaUrl={params.get("franquia")}
     />
   );
 }
 
-type ListaProps = {
-  jogos: Jogo[];
+type ListaProps = ListaDeJogosProps & {
   plataformaDaUrl?: string | null;
   franquiaDaUrl?: string | null;
 };
 
-function Lista({ jogos, plataformaDaUrl, franquiaDaUrl }: ListaProps) {
+function Lista({ jogos, soQuantidade, plataformaDaUrl, franquiaDaUrl }: ListaProps) {
   const plataformas = valoresUnicos(jogos.map((jogo) => jogo.plataforma));
   const franquias = valoresUnicos(jogos.map((jogo) => jogo.franquia));
   // Valores que não existem na lista são ignorados
@@ -81,8 +86,10 @@ function Lista({ jogos, plataformaDaUrl, franquiaDaUrl }: ListaProps) {
 
   return (
     <>
-      <p aria-live="polite" className="mt-2 text-zinc-600 dark:text-zinc-400">
-        {quantidade}, {contar(platinados, "platinado", "platinados")}, {formatarHoras(horas)}
+      <p aria-live="polite" className="mt-6 text-zinc-600 dark:text-zinc-400">
+        {quantidade}
+        {!soQuantidade &&
+          `, ${contar(platinados, "platinado", "platinados")}, ${formatarHoras(horas)}`}
       </p>
 
       <Filtros
