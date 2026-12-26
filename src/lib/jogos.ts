@@ -5,6 +5,8 @@ export type Status = "platinado" | "zerado" | "continuo" | "jogando" | "abandona
 export type Jogo = {
   slug: string;
   titulo: string;
+  /** Id do jogo na Steam, usado por `npm run conquistas` */
+  steamAppId?: number;
   /** Caminho em `public/`, na proporção 2:3 */
   capa?: string;
   franquia?: string;

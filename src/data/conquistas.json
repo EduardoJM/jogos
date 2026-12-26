@@ -1,0 +1,3210 @@
+{
+  "cs-source": [
+    {
+      "nome": "Tides Map Veteran",
+      "descricao": "Ganhe 100 rodadas no mapa DE_Tides",
+      "icone": "/conquistas/cs-source/99386feb215e4d334eb77de0f7e2757997134f4e.jpg",
+      "data": "2024-12-28"
+    },
+    {
+      "nome": "Port Map Veteran",
+      "descricao": "Ganhe 100 rodadas no mapa DE_Port",
+      "icone": "/conquistas/cs-source/9af72780d889df0836717a7d67b5dca5e29881aa.jpg",
+      "data": "2024-12-28"
+    },
+    {
+      "nome": "Piranesi Map Veteran",
+      "descricao": "Ganhe 100 rodadas no mapa DE_Piranesi",
+      "icone": "/conquistas/cs-source/bc56ee83cb4dbb03784017cee7b19c6fc2d37a23.jpg",
+      "data": "2024-12-28"
+    },
+    {
+      "nome": "Nuke Map Veteran",
+      "descricao": "Ganhe 100 rodadas no mapa DE_Nuke",
+      "icone": "/conquistas/cs-source/650cb1f7f8fb14cbf2dab9b79d8521314086b5bd.jpg",
+      "data": "2024-12-28"
+    },
+    {
+      "nome": "Inferno Map Veteran",
+      "descricao": "Ganhe 100 rodadas no mapa DE_Inferno",
+      "icone": "/conquistas/cs-source/8cd4ee2228548722db7013931dc191ac30bb3c4d.jpg",
+      "data": "2024-12-28"
+    },
+    {
+      "nome": "Aztec Map Veteran",
+      "descricao": "Vença 100 rodadas no mapa de_aztec",
+      "icone": "/conquistas/cs-source/31e1a68b8fdb7ffab0ca0c499863b4b16118ad23.jpg",
+      "data": "2024-12-28"
+    },
+    {
+      "nome": "Cobblestone Map Veteran",
+      "descricao": "Ganhe 100 rodadas no mapa DE_Cbble",
+      "icone": "/conquistas/cs-source/a14115f06eb65f7d622b09b974f59aeaa26c442a.jpg",
+      "data": "2024-12-28"
+    },
+    {
+      "nome": "Apanhador de Presentes",
+      "descricao": "Colete três presentes largados por adversários.",
+      "icone": "/conquistas/cs-source/c0992d80af9dafe5d432561aca59e9867d3a77f3.jpg",
+      "data": "2023-09-11"
+    },
+    {
+      "nome": "Clan Warfare",
+      "descricao": "Vença uma partida com pelo menos 10 jogadores onde todos os membros de cada equipe sejam compostos de um único clã.",
+      "icone": "/conquistas/cs-source/0554987641f214e4c60ab80ed51d092403e1b81d.jpg",
+      "data": "2020-08-02"
+    },
+    {
+      "nome": "Havana Map Veteran",
+      "descricao": "Ganhe 100 rodadas no mapa CS_Havana",
+      "icone": "/conquistas/cs-source/9ca4e0bc7c700a9cc12fe2529b085923e9acbce2.jpg",
+      "data": "2020-07-19"
+    },
+    {
+      "nome": "Chateau Map Veteran",
+      "descricao": "Ganhe 100 rodadas no mapa DE_Chateau",
+      "icone": "/conquistas/cs-source/87ca7d0e41c1ada0c30c9fdee9cbd5c19bd13d0e.jpg",
+      "data": "2020-07-19"
+    },
+    {
+      "nome": "Militia Map Veteran",
+      "descricao": "Ganhe 100 rodadas no mapa CS_Militia",
+      "icone": "/conquistas/cs-source/e1f96fb777a1ca845e124a533dcad6bc4f650868.jpg",
+      "data": "2020-07-19"
+    },
+    {
+      "nome": "Train Map Veteran",
+      "descricao": "Ganhe 100 rodadas no mapa DE_Train",
+      "icone": "/conquistas/cs-source/7f87fa1a2db26b2e7d3495147d671610c832c9e5.jpg",
+      "data": "2020-07-08"
+    },
+    {
+      "nome": "Prodigy Map Veteran",
+      "descricao": "Ganhe 100 rodadas no mapa DE_Prodigy",
+      "icone": "/conquistas/cs-source/7d35455b2b31e4d9416269a73217dfb5f1cb4242.jpg",
+      "data": "2020-07-08"
+    },
+    {
+      "nome": "Guerra ao Terror",
+      "descricao": "Desarme 100 bombas",
+      "icone": "/conquistas/cs-source/6eda73149b29c897330a15e502eaee4ac8242c02.jpg",
+      "data": "2020-07-07"
+    },
+    {
+      "nome": "Italy Map Veteran",
+      "descricao": "Ganhe 100 rodadas no mapa CS_Italy",
+      "icone": "/conquistas/cs-source/286875088867edfbfa72b5280248b5d561057ab0.jpg",
+      "data": "2020-07-05"
+    },
+    {
+      "nome": "Aniquilantropo",
+      "descricao": "Doe 100 armas aos seus companheiros de equipe",
+      "icone": "/conquistas/cs-source/427427e5d35f8834f082632b748086c4f4283912.jpg",
+      "data": "2020-07-05"
+    },
+    {
+      "nome": "Compound Map Veteran",
+      "descricao": "Ganhe 100 rodadas no mapa CS_Compound",
+      "icone": "/conquistas/cs-source/44699261fce17aaf69db20557629e417439aa902.jpg",
+      "data": "2020-07-05"
+    },
+    {
+      "nome": "Office Map Veteran",
+      "descricao": "Ganhe 100 rodadas no mapa CS_Office",
+      "icone": "/conquistas/cs-source/36ad4e09cd89895567feaa369fc6bbd9bbcadf89.jpg",
+      "data": "2020-07-05"
+    },
+    {
+      "nome": "Super-herói",
+      "descricao": "Resgate 500 reféns",
+      "icone": "/conquistas/cs-source/83628680b7c21781689bc01e36312528b9bcc61a.jpg",
+      "data": "2015-08-14"
+    },
+    {
+      "nome": "Second to None",
+      "descricao": "Desarme uma bomba com sucesso faltando menos de um segundo para explodir",
+      "icone": "/conquistas/cs-source/110782d2a043351f48c2e2bffac52db775ec573d.jpg",
+      "data": "2015-08-13"
+    },
+    {
+      "nome": "Target-Hardened",
+      "descricao": "Sobreviva a dano de cinco inimigos diferentes na mesma rodada",
+      "icone": "/conquistas/cs-source/555cd9fc445ff777c6fc49c3550650efccbfb2cf.jpg",
+      "data": "2015-08-13"
+    },
+    {
+      "nome": "The Road to Hell",
+      "descricao": "Cegue um jogador inimigo que em seguida mata um companheiro de equipe",
+      "icone": "/conquistas/cs-source/75317e308e6ba1504cfb4801a0f1def30c6a4622.jpg",
+      "data": "2015-08-13"
+    },
+    {
+      "nome": "Um Elefante Incomoda Muita Gente",
+      "descricao": "Como o último Terrorista sobrevivente, distraia um CT que está desarmando a bomba o suficiente para que ela exploda.",
+      "icone": "/conquistas/cs-source/0cf3535ea0fb1eb2301bbc1ea556735fc7427168.jpg",
+      "data": "2015-08-12"
+    },
+    {
+      "nome": "Desarma Essa!",
+      "descricao": "Mate quem está desarmando a bomba com uma granada explosiva",
+      "icone": "/conquistas/cs-source/ed308d86e18431a3bc586205c1721e8baabe1600.jpg",
+      "data": "2015-08-12"
+    },
+    {
+      "nome": "Bomba, Bomba, Olha a Bomba",
+      "descricao": "Arme 100 bombas",
+      "icone": "/conquistas/cs-source/5f689c20656716f2a8bf67bd26f3f7846786bca5.jpg",
+      "data": "2015-08-12"
+    },
+    {
+      "nome": "Ferrados e Perdidos",
+      "descricao": "Mate um inimigo com uma arma que ele largou na rodada atual",
+      "icone": "/conquistas/cs-source/958796f76ce6c0781687144d2b8a7c9ed3a029fe.jpg",
+      "data": "2015-08-12"
+    },
+    {
+      "nome": "Guerra Fria",
+      "descricao": "Vença uma rodada na qual nenhum inimigo morre",
+      "icone": "/conquistas/cs-source/77b5d9f4fa1758022de4a66c745339d5498d814f.jpg",
+      "data": "2015-08-10"
+    },
+    {
+      "nome": "Haja Nelas",
+      "descricao": "Atire em 14 janelas em uma única rodada no cs_office",
+      "icone": "/conquistas/cs-source/e6a9c693f47f2f0333da279d6b180d57cfd1c2fe.jpg",
+      "data": "2015-08-10"
+    },
+    {
+      "nome": "Botando pra Quebrar",
+      "descricao": "Quebre 15 adereços na mesma rodada",
+      "icone": "/conquistas/cs-source/d474faa598724ad9820bb4c2aeb6dc6bea9cecd5.jpg",
+      "data": "2015-08-10"
+    },
+    {
+      "nome": "Dead of Night",
+      "descricao": "Cause 5000 de dano com a visão noturna ativa",
+      "icone": "/conquistas/cs-source/020ddd446b95872a95c895b267cf11a77991030b.jpg",
+      "data": "2015-08-10"
+    },
+    {
+      "nome": "Dust Map Veteran",
+      "descricao": "Ganhe 100 rodadas no mapa DE_Dust",
+      "icone": "/conquistas/cs-source/d8aeb5571151a3c0b4a66bd091bc39957666eedb.jpg",
+      "data": "2015-08-09"
+    },
+    {
+      "nome": "Assault Map Veteran",
+      "descricao": "Ganhe 100 rodadas no mapa CS_Assault",
+      "icone": "/conquistas/cs-source/530e1c44b7c1b2d8c9ab7d49f3595e36e5a90303.jpg",
+      "data": "2015-08-09"
+    },
+    {
+      "nome": "Cego em Tiroteio",
+      "descricao": "Mate dois jogadores inimigos enquanto estiver cego por uma granada de luz.",
+      "icone": "/conquistas/cs-source/60674d2cb2d4d3a548dadf243192403af40f7615.jpg",
+      "data": "2015-08-07"
+    },
+    {
+      "nome": "Desarmus Interruptus",
+      "descricao": "Pare de desarmar para matar um terrorista e então termine de desarmar a bomba com sucesso",
+      "icone": "/conquistas/cs-source/ae36a93477e626e74d8d08f356b7ad5b3b20a2a1.jpg",
+      "data": "2015-08-07"
+    },
+    {
+      "nome": "Ambição Cega",
+      "descricao": "Mate um total de 25 jogadores inimigos que foram cegados por granadas de luz",
+      "icone": "/conquistas/cs-source/ef8338a54a56db7b6d3be6b1dd973197f1707cdc.jpg",
+      "data": "2015-08-07"
+    },
+    {
+      "nome": "Herói",
+      "descricao": "Resgate 100 reféns",
+      "icone": "/conquistas/cs-source/b9729279ef483bfbad3fd9666236fec68ab9380f.jpg",
+      "data": "2015-08-06"
+    },
+    {
+      "nome": "O Bom Pastor",
+      "descricao": "Resgate todos os reféns na mesma rodada",
+      "icone": "/conquistas/cs-source/cd6c8567cbe7f143f0f2f9d5b76aa9839140e49c.jpg",
+      "data": "2015-08-06"
+    },
+    {
+      "nome": "Resgate Relâmpago",
+      "descricao": "Resgate todos os reféns em 90 segundos",
+      "icone": "/conquistas/cs-source/1f85755ee5cb772162042c75d9dc2a9e661ca519.jpg",
+      "data": "2015-08-06"
+    },
+    {
+      "nome": "Três é Demais",
+      "descricao": "Mate 3 inimigos com uma única granada explosiva",
+      "icone": "/conquistas/cs-source/6115986d15eedbb343047693b2026cfdd35fe774.jpg",
+      "data": "2015-07-30"
+    },
+    {
+      "nome": "Dust2 Map Veteran",
+      "descricao": "Ganhe 100 rodadas no mapa DE_Dust2",
+      "icone": "/conquistas/cs-source/75ee0f2b514081ba9f38c3e0cf4f02794b78ca70.jpg",
+      "data": "2015-07-11"
+    },
+    {
+      "nome": "Mestre das Armas",
+      "descricao": "Alcance todas as conquistas relacionadas a matar com uma certa arma",
+      "icone": "/conquistas/cs-source/c88426aed4ffc3a2bda95ad5c5943648717a71f1.jpg",
+      "data": "2015-07-06"
+    },
+    {
+      "nome": "HE Grenade Expert",
+      "descricao": "Mate 500 inimigos com a Granada Explosiva",
+      "icone": "/conquistas/cs-source/39ae2bf957bbb26394f2b8054eb3bb9f525afaca.jpg",
+      "data": "2015-07-06"
+    },
+    {
+      "nome": "Schmidt Scout Expert",
+      "descricao": "Mate 1000 inimigos com a Schmidt Scout",
+      "icone": "/conquistas/cs-source/c7d5f568f036be6832028e3d679650743ea4cceb.jpg",
+      "data": "2015-07-04"
+    },
+    {
+      "nome": "Rifle Master",
+      "descricao": "Alcance as 10 conquistas relacionadas a matar com rifles",
+      "icone": "/conquistas/cs-source/75603c6cfe455453b335f7ef33327a18584fda87.jpg",
+      "data": "2015-07-04"
+    },
+    {
+      "nome": "Sub-Machine Gun Master",
+      "descricao": "Alcance as 5 conquistas relacionadas a matar com submetralhadoras",
+      "icone": "/conquistas/cs-source/d607975ef3bf7c92ff5df3be378ddfdbc6a297e8.jpg",
+      "data": "2015-06-15"
+    },
+    {
+      "nome": "KM Sub-Machine Gun Expert",
+      "descricao": "Mate 1.000 jogadores inimigos com a Submetralhadora K&M",
+      "icone": "/conquistas/cs-source/670f7c75793615eaffc2bfbd804aea338a0c0c58.jpg",
+      "data": "2015-06-15"
+    },
+    {
+      "nome": "KM UMP45 Expert",
+      "descricao": "Mate 1.000 jogadores inimigos com a K&M UMP45",
+      "icone": "/conquistas/cs-source/5126af466fd7cd2a5b52864fa061ea8cb371b693.jpg",
+      "data": "2015-05-31"
+    },
+    {
+      "nome": "Eficiência Profissional",
+      "descricao": "Mate toda a equipe adversária sem que membro algum da sua equipe sofra dano",
+      "icone": "/conquistas/cs-source/012b420dc3df74fe5612e911585ed36f6e09cc59.jpg",
+      "data": "2015-05-30"
+    },
+    {
+      "nome": "Festa à Fantasia",
+      "descricao": "Inicie uma rodada na mesma equipe que 4 ou mais de seus amigos, com todos vocês usando o mesmo equipamento",
+      "icone": "/conquistas/cs-source/c8938e9b9f235dc3592338616ac8d0e9187ab888.jpg",
+      "data": "2015-05-05"
+    },
+    {
+      "nome": "A Arte da Guerra",
+      "descricao": "Use o spray 100 vezes",
+      "icone": "/conquistas/cs-source/1de18090c15dfed29448cfcd9a5b26809edeed80.jpg",
+      "data": "2015-04-27"
+    },
+    {
+      "nome": "CV-47 Expert",
+      "descricao": "Mate 1.000 jogadores inimigos com a CV-47",
+      "icone": "/conquistas/cs-source/b0945b589b715e043dd791df7280b872e39f69ea.jpg",
+      "data": "2015-04-11"
+    },
+    {
+      "nome": "ES C90 Expert",
+      "descricao": "Mate 1.000 inimigos com a ES C90",
+      "icone": "/conquistas/cs-source/c28b855319e0313ed5d72e3814be3877fe6d8701.jpg",
+      "data": "2015-03-26"
+    },
+    {
+      "nome": "Schmidt Machine Pistol Expert",
+      "descricao": "Mate 500 inimigos com a Pistola-Metralhadora Schmidt",
+      "icone": "/conquistas/cs-source/62475b771c19ab516ad096755317aef44230035e.jpg",
+      "data": "2015-03-25"
+    },
+    {
+      "nome": "Ingram Mac-10 Expert",
+      "descricao": "Mate 500 inimigos com a Ingram Mac-10",
+      "icone": "/conquistas/cs-source/2d6b9c05b9cbfe6c5c778e6a862f2ff320b8a467.jpg",
+      "data": "2015-03-25"
+    },
+    {
+      "nome": "Maverick M4A1 Carbine Expert",
+      "descricao": "Mate 1000 inimigos com a Carabina Maverick M4A1",
+      "icone": "/conquistas/cs-source/5f57d1613e7cf965c3e8a88af4880c7202ede46c.jpg",
+      "data": "2015-03-21"
+    },
+    {
+      "nome": "Pistol Master",
+      "descricao": "Alcance as 6 conquistas relacionadas a matar com pistolas",
+      "icone": "/conquistas/cs-source/4cb4663fd6df1a3b7ccb5a987f1660b28b5071f6.jpg",
+      "data": "2015-03-17"
+    },
+    {
+      "nome": "KM Tactical .45 Expert",
+      "descricao": "Mate 200 inimigos com a KM Tactical .45",
+      "icone": "/conquistas/cs-source/130698886f13c85777a0267b07e7e74ef3c23518.jpg",
+      "data": "2015-03-17"
+    },
+    {
+      "nome": "Magnum Sniper Rifle Expert",
+      "descricao": "Mate 1000 jogadores inimigos com o Rifle de Precisão Magnum.",
+      "icone": "/conquistas/cs-source/baaec1b4ba2a388c29eb10f932f0a029ccf41473.jpg",
+      "data": "2015-03-12"
+    },
+    {
+      "nome": "9x19 Sidearm Expert",
+      "descricao": "Mate 200 inimigos com a 9x19 Sidearm",
+      "icone": "/conquistas/cs-source/358cb5a24e8ecd721e34d828a0bf38a37e50498a.jpg",
+      "data": "2015-03-12"
+    },
+    {
+      "nome": "IDF Defender Expert",
+      "descricao": "Mate 500 inimigos com a IDF Defender.",
+      "icone": "/conquistas/cs-source/95437097875b1388f9158e7ebe47b2eb1ab86f99.jpg",
+      "data": "2015-03-12"
+    },
+    {
+      "nome": "Clarion 5.56 Expert",
+      "descricao": "Mate 500 inimigos com a Clarion 5.56",
+      "icone": "/conquistas/cs-source/559690251fa20a45469917edbd6eaadad3402175.jpg",
+      "data": "2015-03-08"
+    },
+    {
+      "nome": "Especialista em P228",
+      "descricao": "Mate 200 inimigos com a 228 Compacta",
+      "icone": "/conquistas/cs-source/7414a87ca8d5113fcaff9de60140c1d3ae7240a9.jpg",
+      "data": "2015-03-07"
+    },
+    {
+      "nome": "Dead Shepherd",
+      "descricao": "Mate um inimigo que está guiando os reféns sem feri-los",
+      "icone": "/conquistas/cs-source/51bfb690e29188f49aeb4072f34a9094b2db2214.jpg",
+      "data": "2015-03-06"
+    },
+    {
+      "nome": "Fúria Cega",
+      "descricao": "Mate um jogador inimigo enquanto você está cego por uma granada de luz.",
+      "icone": "/conquistas/cs-source/8c2838cc63458e2d8d7927813184f64d9061c809.jpg",
+      "data": "2015-03-01"
+    },
+    {
+      "nome": "Krieg 550 Commando Expert",
+      "descricao": "Mate 500 inimigos com a Krieg 550 Commando",
+      "icone": "/conquistas/cs-source/2180aa5121e2066b86b8e0a002640a83d38d3dd1.jpg",
+      "data": "2015-02-28"
+    },
+    {
+      "nome": "Diamantes de Sangue",
+      "descricao": "Ganhe um total de $50.000.000",
+      "icone": "/conquistas/cs-source/eb5746d81a7b33e30d4e8888c858ec6da31fbe63.jpg",
+      "data": "2015-02-27"
+    },
+    {
+      "nome": "Krieg 552 Expert",
+      "descricao": "Mate 500 inimigos com a Krieg 552",
+      "icone": "/conquistas/cs-source/ea6b7ff2887dbea64ba06f55777d0bc8b5ba84bf.jpg",
+      "data": "2015-02-24"
+    },
+    {
+      "nome": "Bullpup Expert",
+      "descricao": "Mate 500 jogadores inimigos com a Bullpup",
+      "icone": "/conquistas/cs-source/5059d63a0669ce9825ecaea63015bac8d2627f50.jpg",
+      "data": "2015-02-23"
+    },
+    {
+      "nome": "D3/AU-1 Expert",
+      "descricao": "Mate 500 inimigos com a D3/AU-1",
+      "icone": "/conquistas/cs-source/9ce3c3d509c891689bae0212bf26096afe1818c3.jpg",
+      "data": "2015-02-22"
+    },
+    {
+      "nome": "Deus da Guerra",
+      "descricao": "Mate 10.000 inimigos",
+      "icone": "/conquistas/cs-source/908a8d1cdb376c401653e843fef8b4fe85156212.jpg",
+      "data": "2015-02-21"
+    },
+    {
+      "nome": "Só Pra Contrariar",
+      "descricao": "Mate um CT que está desarmando a bomba",
+      "icone": "/conquistas/cs-source/10a0839b2f9bd60d8bb3a85b5a194573018fe24b.jpg",
+      "data": "2015-02-21"
+    },
+    {
+      "nome": "Shotgun Master",
+      "descricao": "Alcance ambas as conquistas relacionadas a matar com escopetas",
+      "icone": "/conquistas/cs-source/c6ee36ad70b44df073edb262b58d2b53f023d362.jpg",
+      "data": "2015-02-18"
+    },
+    {
+      "nome": "Leone 12 Gauge Super Expert",
+      "descricao": "Mate 200 inimigos com a Leone Calibre 12 Super",
+      "icone": "/conquistas/cs-source/8e0b707a47986499cb2b9ed8b969f530eda8f789.jpg",
+      "data": "2015-02-18"
+    },
+    {
+      "nome": "Night Hawk .50c Expert",
+      "descricao": "Mate 200 inimigos com a Night Hawk .50c",
+      "icone": "/conquistas/cs-source/d599997f174b8185e3f7f4e6642ab364cd8224eb.jpg",
+      "data": "2015-02-17"
+    },
+    {
+      "nome": "Piece Treaty",
+      "descricao": "Vença 250 Rodadas das Pistolas",
+      "icone": "/conquistas/cs-source/e4e75041504be04ee50b793e3ddb965e2b50ea16.jpg",
+      "data": "2015-02-13"
+    },
+    {
+      "nome": "Na Ponta dos Pés",
+      "descricao": "Vença uma rodada sem fazer barulho ao andar, mas matando pelo menos um inimigo",
+      "icone": "/conquistas/cs-source/25e66c00fa29ca84a542176a5347fc78b38ad287.jpg",
+      "data": "2015-02-11"
+    },
+    {
+      "nome": "Leone YG1265 Auto Shotgun Expert",
+      "descricao": "Mate 200 inimigos com a Escopeta Automática Leone YG1265",
+      "icone": "/conquistas/cs-source/cb59a2b025fe1588963a94be93c0cb3716ea04dd.jpg",
+      "data": "2015-02-11"
+    },
+    {
+      "nome": "M249 Expert",
+      "descricao": "Mate 500 inimigos com a M249",
+      "icone": "/conquistas/cs-source/d699ac67ad64a2aa06faf46e3c26f55406c31992.jpg",
+      "data": "2015-02-09"
+    },
+    {
+      "nome": "Especialista Espetacular",
+      "descricao": "Vença 5000 rodadas",
+      "icone": "/conquistas/cs-source/cfa8f71312275fe26db7158ababbdd8b83fa6979.jpg",
+      "data": "2015-02-01"
+    },
+    {
+      "nome": "Valem Mais do que Dinheiro",
+      "descricao": "Cause um total de 1.000.000 de pontos de dano a jogadores inimigos",
+      "icone": "/conquistas/cs-source/2930b087cb3a622a09e299772f7d2e9fc4ea3082.jpg",
+      "data": "2015-01-31"
+    },
+    {
+      "nome": "Dominatrês",
+      "descricao": "Domine três jogadores inimigos simultaneamente",
+      "icone": "/conquistas/cs-source/0d4c6d404e62ffb239b51689d3a5ef7c388bc84c.jpg",
+      "data": "2015-01-30"
+    },
+    {
+      "nome": "ES Five-Seven Expert",
+      "descricao": "Mate 100 inimigos com a ES Five-Seven",
+      "icone": "/conquistas/cs-source/062f3ad079e7df53b2a8d49aa2d7983cea985e95.jpg",
+      "data": "2015-01-29"
+    },
+    {
+      "nome": "Dez Homens e um Dominador",
+      "descricao": "Em uma única partida, mate 10 jogadores inimigos que você já está dominando",
+      "icone": "/conquistas/cs-source/1e284d86932bd8a911ca55f8c8998104e42c4c89.jpg",
+      "data": "2015-01-29"
+    },
+    {
+      "nome": "Especialista em Elites Duplas .40",
+      "descricao": "Mate 100 inimigos com as Elites Duplas .40",
+      "icone": "/conquistas/cs-source/3bbbe364a200794c0c40f0dea4c76e536dcc0e10.jpg",
+      "data": "2015-01-29"
+    },
+    {
+      "nome": "Tá Tudo Dominado",
+      "descricao": "Mate um total de 100 jogadores inimigos que você está dominando",
+      "icone": "/conquistas/cs-source/9cd2f5544fb0233db51c28d8be693e1ee7c8b40c.jpg",
+      "data": "2015-01-25"
+    },
+    {
+      "nome": "Akimbo King",
+      "descricao": "Use as Dual Elites para matar um inimigo que também está usando Dual Elites",
+      "icone": "/conquistas/cs-source/496164516a675df5cd6e74a5b960118344748a18.jpg",
+      "data": "2015-01-21"
+    },
+    {
+      "nome": "Bombou Geral",
+      "descricao": "Mate 5 jogadores em uma explosão de C4",
+      "icone": "/conquistas/cs-source/2ab8a4c58effdc47b6859139108428c2cec7776c.jpg",
+      "data": "2015-01-16"
+    },
+    {
+      "nome": "Blast Will and Testament",
+      "descricao": "Vença uma rodada por pegar a bomba de um camarada que já se foi e armá-la com sucesso",
+      "icone": "/conquistas/cs-source/6cf434bbd0898441178457c02a3e103c402e6251.jpg",
+      "data": "2015-01-16"
+    },
+    {
+      "nome": "Brutalidade Excessiva",
+      "descricao": "Mate um jogador inimigo 4 vezes adicionais enquanto você estiver dominando-o",
+      "icone": "/conquistas/cs-source/e05f6f7d85d91f44dc0415b93bd039f0ccaabe67.jpg",
+      "data": "2015-01-14"
+    },
+    {
+      "nome": "Combat Ready",
+      "descricao": "Desarme uma bomba com um kit com tempo restante curto demais para um desarme sem um kit",
+      "icone": "/conquistas/cs-source/892d00fc07c5dfa2f243d77722c6b9a176ac56c6.jpg",
+      "data": "2015-01-14"
+    },
+    {
+      "nome": "Rite of First Defusal",
+      "descricao": "Vença uma rodada por ter desarmado a bomba",
+      "icone": "/conquistas/cs-source/d156614d7d84bfdde80bdfb67b1f46cc9fb7d23e.jpg",
+      "data": "2015-01-14"
+    },
+    {
+      "nome": "Someone Set Up Us The Bomb",
+      "descricao": "Vença uma rodada por ter armado a bomba",
+      "icone": "/conquistas/cs-source/4711014791e4ae29408e8bc2fcae1ab61ca7c189.jpg",
+      "data": "2015-01-13"
+    },
+    {
+      "nome": "Happy Camper",
+      "descricao": "Consiga duas vítimas permanecendo no mesmo lugar mirando com  um rifle sniper.",
+      "icone": "/conquistas/cs-source/2f25f8ed9a89c9d330f62aea1a8b6b8beee6110f.jpg",
+      "data": "2015-01-13"
+    },
+    {
+      "nome": "Dois Coelhos",
+      "descricao": "Mate dois jogadores inimigos com uma única bala",
+      "icone": "/conquistas/cs-source/b9f034fe25d79fbfe755363a6d06455c587a37f9.jpg",
+      "data": "2015-01-12"
+    },
+    {
+      "nome": "Snipe Hunter",
+      "descricao": "Mate 100 snipers inimigos que estejam usando o zoom",
+      "icone": "/conquistas/cs-source/6029cdd0f943ade69f68181e6c9ddcbbe468aef8.jpg",
+      "data": "2015-01-11"
+    },
+    {
+      "nome": "The Bleeding Edge",
+      "descricao": "Vença 100 lutas de facas",
+      "icone": "/conquistas/cs-source/9ff5f14a76456fb827785e5ac37997fb6dc11b14.jpg",
+      "data": "2015-01-11"
+    },
+    {
+      "nome": "Dressed to Kill",
+      "descricao": "Inicie uma rodada com todos os jogadores da sua equipe usando o mesmo uniforme (pelo menos 5 jogadores)",
+      "icone": "/conquistas/cs-source/6147d635271ddcf8596563e2e3af54fe4c18005d.jpg",
+      "data": "2015-01-10"
+    },
+    {
+      "nome": "Armação Precoce",
+      "descricao": "Arme a bomba dentro de 25 segundos",
+      "icone": "/conquistas/cs-source/3a9f3060c6f0c5f49e3841f3661cde48c078f36e.jpg",
+      "data": "2015-01-10"
+    },
+    {
+      "nome": "Balística",
+      "descricao": "Mate 5 jogadores inimigos em 15 segundos",
+      "icone": "/conquistas/cs-source/0335247125175126a8ad5cb89a55f79e81773e41.jpg",
+      "data": "2015-01-10"
+    },
+    {
+      "nome": "Knife Expert",
+      "descricao": "Mate 100 inimigos com a faca",
+      "icone": "/conquistas/cs-source/5e40c25485619a489e20f3134780658365c1f0b8.jpg",
+      "data": "2015-01-09"
+    },
+    {
+      "nome": "Give Piece a Chance",
+      "descricao": "Vença 25 Rodadas das Pistolas",
+      "icone": "/conquistas/cs-source/569903b97da046a9e39f3aa6cab2f0ab3a791208.jpg",
+      "data": "2015-01-09"
+    },
+    {
+      "nome": "Necrobacia Aérea",
+      "descricao": "Mate um inimigo que está no ar enquanto você também estiver no ar",
+      "icone": "/conquistas/cs-source/2265e65c4fdd7de892a1eae38323e2770101956b.jpg",
+      "data": "2015-01-09"
+    },
+    {
+      "nome": "Anjo Vingador",
+      "descricao": "Mate um inimigo que matou um jogador na sua lista de amigos na mesma rodada",
+      "icone": "/conquistas/cs-source/ca7d2c7a2925990a83388d9689c9c066a5e083af.jpg",
+      "data": "2014-12-29"
+    },
+    {
+      "nome": "Pé de Coelho e Mão de Vaca",
+      "descricao": "Vença 10 rodadas sem morrer e sem gastar dinheiro",
+      "icone": "/conquistas/cs-source/242bc3339d9adc98f3b1d70f22160c61ed3c5546.jpg",
+      "data": "2014-12-28"
+    },
+    {
+      "nome": "Menino de Ouro",
+      "descricao": "Ganhe um total de $2.500.000",
+      "icone": "/conquistas/cs-source/fc5d299ac57b075c651983b1492534064d305305.jpg",
+      "data": "2014-12-28"
+    },
+    {
+      "nome": "A Volta dos que não Foram",
+      "descricao": "Mate um inimigo quando estiver com 1 de vida",
+      "icone": "/conquistas/cs-source/24190f805c63645bbb5d821a46b41b8a6fd68991.jpg",
+      "data": "2014-12-28"
+    },
+    {
+      "nome": "Battle Sight Zero",
+      "descricao": "Mate 250 jogadores inimigos com tiros na cabeça (headshots)",
+      "icone": "/conquistas/cs-source/3ef408527a82676ab7a1cb61d8d6555a822b7eb6.jpg",
+      "data": "2014-12-28"
+    },
+    {
+      "nome": "Veterano de Guerra",
+      "descricao": "Mate 500 inimigos",
+      "icone": "/conquistas/cs-source/058b56fcc898b9bf893a6237ad233f677f8d48dd.jpg",
+      "data": "2014-12-28"
+    },
+    {
+      "nome": "Friendly Firearms",
+      "descricao": "Mate 100 jogadores inimigos com armas que eram de inimigos",
+      "icone": "/conquistas/cs-source/9cc500765c2545f27705dc7547e6daf2a4b28218.jpg",
+      "data": "2014-12-28"
+    },
+    {
+      "nome": "Morte no Funeral",
+      "descricao": "Mate um inimigo com uma granada após você ter morrido",
+      "icone": "/conquistas/cs-source/e4b044ea898e17a52db0cdd4ecf2f67139104a21.jpg",
+      "data": "2014-12-28"
+    },
+    {
+      "nome": "Profissional Persistente",
+      "descricao": "Vença 200 rodadas",
+      "icone": "/conquistas/cs-source/c5e9b4ae4f52c542045c20cdfc8b7f05cef78bce.jpg",
+      "data": "2014-12-27"
+    },
+    {
+      "nome": "Roleta Russa",
+      "descricao": "Mate um inimigo com a última bala no seu pente (exceto rifles de sniper)",
+      "icone": "/conquistas/cs-source/6ba07e0329d501cfce59049c9fd93722dc7868d5.jpg",
+      "data": "2014-12-27"
+    },
+    {
+      "nome": "Can't Keep a Good Man Down",
+      "descricao": "Mate um total de 20 jogadores inimigos que estão dominando você",
+      "icone": "/conquistas/cs-source/0ff527791add48f34c4f15366344febfddc89034.jpg",
+      "data": "2014-12-27"
+    },
+    {
+      "nome": "Com as Próprias Mãos",
+      "descricao": "Cause um total de 50.000 de pontos de dano a jogadores inimigos",
+      "icone": "/conquistas/cs-source/6b517619bbaaa916dc5be3350cd6be26fdbf335b.jpg",
+      "data": "2014-12-27"
+    },
+    {
+      "nome": "Especialista em Tiro",
+      "descricao": "Cause uma morte com todas as armas",
+      "icone": "/conquistas/cs-source/b8a68c6dd61a9068fa9b1160b5676c926bd63d57.jpg",
+      "data": "2014-12-27"
+    },
+    {
+      "nome": "Dizimador",
+      "descricao": "Domine um total de 10 jogadores inimigos",
+      "icone": "/conquistas/cs-source/3931746cd739b6b21b3ec30cd278bddf82adc9e0.jpg",
+      "data": "2014-12-27"
+    },
+    {
+      "nome": "Piece Initiative",
+      "descricao": "Vença 5 Rodadas das Pistolas",
+      "icone": "/conquistas/cs-source/d0327c158beff0515a08b91879093540dafec54d.jpg",
+      "data": "2014-12-27"
+    },
+    {
+      "nome": "Street Fighter",
+      "descricao": "Mate um jogador inimigo com uma faca durante a Rodada das Pistolas",
+      "icone": "/conquistas/cs-source/b76e0bcfd7f17f803d6d9d00d690a0400af705f4.jpg",
+      "data": "2014-12-27"
+    },
+    {
+      "nome": "Sai de Baixo",
+      "descricao": "Mate um jogador inimigo enquanto você estiver no ar",
+      "icone": "/conquistas/cs-source/c3f931fafe076c8ccc2a038b2a83b09b68c77f72.jpg",
+      "data": "2014-12-27"
+    },
+    {
+      "nome": "Estação de Caça ao Toelho",
+      "descricao": "Mate um inimigo que estiver no ar",
+      "icone": "/conquistas/cs-source/5ef95972df256a08fd0627928f08fc89152c2e22.jpg",
+      "data": "2014-12-27"
+    },
+    {
+      "nome": "Tropa de Elite",
+      "descricao": "Mate toda a equipe adversária sem que membro algum da sua equipe morra",
+      "icone": "/conquistas/cs-source/d0fccbc1cc2876855540328e7294586266636ce6.jpg",
+      "data": "2014-12-27"
+    },
+    {
+      "nome": "Terminando o Serviço",
+      "descricao": "Mate um jogador inimigo cuja vida foi reduzida a menos de 5% por outros jogadores",
+      "icone": "/conquistas/cs-source/539173c8900678ffdf0a58046f74715afa172771.jpg",
+      "data": "2014-12-27"
+    },
+    {
+      "nome": "Blitzkrieg",
+      "descricao": "Vença uma rodada em menos de 30 segundos (contra, pelo menos, 5 inimigos)",
+      "icone": "/conquistas/cs-source/813933a17dbc8b103170a0c3d05b9440557302a0.jpg",
+      "data": "2014-12-27"
+    },
+    {
+      "nome": "Resta Um",
+      "descricao": "Seja o último jogador vivo em uma rodada (com pelo menos 5 jogadores na sua equipe)",
+      "icone": "/conquistas/cs-source/c01f85fc8120729d365c788d65328ae1566f39cf.jpg",
+      "data": "2014-12-27"
+    },
+    {
+      "nome": "Perseguição",
+      "descricao": "Mate um adversário que você já esteja dominando",
+      "icone": "/conquistas/cs-source/586947c911d7139729a1687544563111f98621df.jpg",
+      "data": "2014-12-27"
+    },
+    {
+      "nome": "Show de Variedades",
+      "descricao": "Cause mortes com 5 armas diferentes na mesma rodada",
+      "icone": "/conquistas/cs-source/45d3bab688dae22c45c4e8f723be789ab9ac9f13.jpg",
+      "data": "2014-12-27"
+    },
+    {
+      "nome": "Prata da Casa",
+      "descricao": "Ganhe um total de $125.000",
+      "icone": "/conquistas/cs-source/a73d6bdd5cccfaf9a14ca4951d896eae6fa061ff.jpg",
+      "data": "2014-12-27"
+    },
+    {
+      "nome": "Vaso Ruim não Quebra",
+      "descricao": "Sofra 80 pontos de dano de granadas inimigas e continue vivo até o fim da rodada",
+      "icone": "/conquistas/cs-source/2294b872f224385a449abaab2d43bc4c04178ac0.jpg",
+      "data": "2014-12-27"
+    },
+    {
+      "nome": "A Festa Acabou!",
+      "descricao": "Mate um jogador inimigo que está fazendo uma chacina",
+      "icone": "/conquistas/cs-source/62ed103e86b3fb24779693d8ed48d2a777559d66.jpg",
+      "data": "2014-12-27"
+    },
+    {
+      "nome": "Quebra-Cabeças",
+      "descricao": "Mate 5 inimigos com tiros na cabeça (headshots) em uma única rodada",
+      "icone": "/conquistas/cs-source/24b273ead1fc4bd4b26e9bbeebc9b97c43ae569d.jpg",
+      "data": "2014-12-27"
+    },
+    {
+      "nome": "The Unstoppable Force",
+      "descricao": "Mate 10 inimigos em uma única rodada",
+      "icone": "/conquistas/cs-source/6875185372aa29caadef5b25d0455df883da9b93.jpg",
+      "data": "2014-12-27"
+    },
+    {
+      "nome": "O Vingador",
+      "descricao": "Mate um inimigo que matou 10 de seus companheiros de equipe em uma única rodada",
+      "icone": "/conquistas/cs-source/d4318c37cbbafe9b66d76d2caa6527aa653aba29.jpg",
+      "data": "2014-12-27"
+    },
+    {
+      "nome": "Sem Querer Cortar, Mas...",
+      "descricao": "Mate um franco-atirador inimigo que esteja usando o zoom com uma faca",
+      "icone": "/conquistas/cs-source/e721cddc55903779f2d609c1ee6bf3f380df1b67.jpg",
+      "data": "2014-12-27"
+    },
+    {
+      "nome": "Implicante",
+      "descricao": "Domine um jogador inimigo",
+      "icone": "/conquistas/cs-source/012e70c5765ea2d3fce32a98f559805d63e3f58a.jpg",
+      "data": "2014-12-27"
+    },
+    {
+      "nome": "Make the Cut",
+      "descricao": "Vença uma luta de facas",
+      "icone": "/conquistas/cs-source/0a98a35608855a7a3ef7bb87fbe83d351c3f7319.jpg",
+      "data": "2014-12-27"
+    },
+    {
+      "nome": "Novato Notório",
+      "descricao": "Vença 10 rodadas",
+      "icone": "/conquistas/cs-source/08890ac29bfbfefcc43a3188a8127d141d1d5153.jpg",
+      "data": "2014-12-27"
+    },
+    {
+      "nome": "Safety First",
+      "descricao": "Sobreviva a um disparo na cabeça porque você teve o bom senso de vestir um capacete.",
+      "icone": "/conquistas/cs-source/df1f8451b8a7bf7522c044df2baa77ce72d4f3d0.jpg",
+      "data": "2014-12-27"
+    },
+    {
+      "nome": "Recruta Promissor",
+      "descricao": "Mate 25 inimigos",
+      "icone": "/conquistas/cs-source/7bbd09bac4ebe17b84e8fb0eb5d9e3351fcb4bc0.jpg",
+      "data": "2014-12-27"
+    },
+    {
+      "nome": "Olha Mãe, Sem Mirar!",
+      "descricao": "Mate um inimigo com um rifle de precisão, mas sem usar o zoom",
+      "icone": "/conquistas/cs-source/f148bcf3a60845f4dcc43cf076727fa9e1f7a824.jpg",
+      "data": "2014-12-27"
+    },
+    {
+      "nome": "Olho no Olho",
+      "descricao": "Mate com um rifle de precisão um franco-atirador inimigo que esteja usando o zoom",
+      "icone": "/conquistas/cs-source/37b5159e9721c3b0934292bf879e6088438e1e09.jpg",
+      "data": "2014-12-27"
+    },
+    {
+      "nome": "Pontos a seu Favor",
+      "descricao": "Cause um total de 2.500 pontos de dano a jogadores inimigos",
+      "icone": "/conquistas/cs-source/a646cdeba4eb3590fb1b16241949daec306df333.jpg",
+      "data": "2014-12-27"
+    },
+    {
+      "nome": "Insurgente",
+      "descricao": "Mate um jogador inimigo que está dominando você",
+      "icone": "/conquistas/cs-source/99be21adcaf1215a0823ba647fb5f4de95d4b16f.jpg",
+      "data": "2014-12-27"
+    },
+    {
+      "nome": "Começando o Serviço",
+      "descricao": "Cause pelo menos 95% de dano a um inimigo que então é morto por outro jogador",
+      "icone": "/conquistas/cs-source/e2b66dd3525b05d41952b798cb49f2d3c7d890c9.jpg",
+      "data": "2014-12-27"
+    },
+    {
+      "nome": "Pego no Flagra",
+      "descricao": "Mate um jogador inimigo enquanto ele está recarregando",
+      "icone": "/conquistas/cs-source/4de15811ad0ae97501b0e6e210d2debf3a5151d0.jpg",
+      "data": "2014-12-27"
+    },
+    {
+      "nome": "O Importante É Participar",
+      "descricao": "Mate um jogador inimigo dentro de 3 segundos deles recuperarem uma bomba caída",
+      "icone": "/conquistas/cs-source/2a37ebf08dac31510ea73fafa5622a449330f1ca.jpg",
+      "data": "2014-12-27"
+    },
+    {
+      "nome": "O Exterminador",
+      "descricao": "Mate a equipe inimiga inteira (que tenha pelo menos 5 jogadores) numa única rodada",
+      "icone": "/conquistas/cs-source/9aa4672fd410cdb9482042025949e853bad970b2.jpg",
+      "data": "2014-12-27"
+    }
+  ],
+  "assassins-creed-odyssey": [
+    {
+      "nome": "Cria de Poseidon",
+      "descricao": "Conclua todos os objetivos de locais submersos.",
+      "icone": "/conquistas/assassins-creed-odyssey/ccc98eec9c6529bd33440b9303e98448175e67ed.jpg",
+      "data": "2026-06-14"
+    },
+    {
+      "nome": "1 Contra 100",
+      "descricao": "Derrote o Hecatônquiros.",
+      "icone": "/conquistas/assassins-creed-odyssey/74fe04106e7e876bb9c3b4fc386906bce1de5a4e.jpg",
+      "data": "2026-06-13"
+    },
+    {
+      "nome": "Aprendiz de Hefesto",
+      "descricao": "Forje as 3 armas lendárias.",
+      "icone": "/conquistas/assassins-creed-odyssey/c714ee98e1d2b67c1580d0ee955c71e3bc85232e.jpg",
+      "data": "2026-06-11"
+    },
+    {
+      "nome": "Linhagem Isu",
+      "descricao": "Preencha toda a Sequência de Conhecimento.",
+      "icone": "/conquistas/assassins-creed-odyssey/4199853c7d8ccd400bc56f8f7e5043ba806cfc24.jpg",
+      "data": "2026-06-11"
+    },
+    {
+      "nome": "Seu Próprio Remédio",
+      "descricao": "Mate 10 soldados Isu com o aprimoramento Bênção de Cronos.",
+      "icone": "/conquistas/assassins-creed-odyssey/3150528999a5ab2a8dfc7b2d97a547ab88505b6b.jpg",
+      "data": "2026-06-04"
+    },
+    {
+      "nome": "Reunindo Toda a Força",
+      "descricao": "Colete todas as Revelações dos Guardiões no Episódio 3.",
+      "icone": "/conquistas/assassins-creed-odyssey/3ebd4b53b729996f4c0e138b9fb2af9e68a0b10e.jpg",
+      "data": "2026-06-04"
+    },
+    {
+      "nome": "Um Verdadeiro Soberano",
+      "descricao": "Destrone o rei.",
+      "icone": "/conquistas/assassins-creed-odyssey/8399797d1aa32de00cc05dd9fa94ca16630a5406.jpg",
+      "data": "2026-06-04"
+    },
+    {
+      "nome": "Defendendo o Submundo",
+      "descricao": "Feche todas as Fendas do Tártaro.",
+      "icone": "/conquistas/assassins-creed-odyssey/0572e62b27b982bd82efa2782daab085ead338eb.jpg",
+      "data": "2026-04-16"
+    },
+    {
+      "nome": "A Pessoa Escolhida",
+      "descricao": "Derrote todos os Caídos.",
+      "icone": "/conquistas/assassins-creed-odyssey/2364804e7ef25ec46883ffb1206df1fff8f0d398.jpg",
+      "data": "2026-04-13"
+    },
+    {
+      "nome": "Reunindo Mais Forças",
+      "descricao": "Colete todas as Revelações dos Guardiões no Episódio 2.",
+      "icone": "/conquistas/assassins-creed-odyssey/9478a26b9078407777916294851b88cdc8a05721.jpg",
+      "data": "2025-04-19"
+    },
+    {
+      "nome": "Cachorro mau!",
+      "descricao": "Derrote Cérbero.",
+      "icone": "/conquistas/assassins-creed-odyssey/6233dc7a35a251afdc406d3f383f8ccb6edfcdcf.jpg",
+      "data": "2025-04-19"
+    },
+    {
+      "nome": "O Conquistador",
+      "descricao": "Vença a conquista do Elísio com humanos libertados das 3 regiões principais.",
+      "icone": "/conquistas/assassins-creed-odyssey/1ba21c7195b655c8f473a8501a6c6af7c89568d2.jpg",
+      "data": "2025-04-19"
+    },
+    {
+      "nome": "Sem Mais Governantes",
+      "descricao": "Mate todos os Supervisores no Elísio.",
+      "icone": "/conquistas/assassins-creed-odyssey/9cd51d91ba11c04c6219de53bdeb16df9fa61778.jpg",
+      "data": "2025-04-19"
+    },
+    {
+      "nome": "Blasfemo",
+      "descricao": "Destrua todos os Tributos da Dama de Mármore.",
+      "icone": "/conquistas/assassins-creed-odyssey/f0111bf81007539e1a5bccc9e3f4f10d2534af78.jpg",
+      "data": "2025-04-19"
+    },
+    {
+      "nome": "Concentrando Forças",
+      "descricao": "Colete todas as Revelações dos Guardiões no Episódio 1.",
+      "icone": "/conquistas/assassins-creed-odyssey/bd495c61b99f06648e3ad17f33a03735c78b6609.jpg",
+      "data": "2025-04-18"
+    },
+    {
+      "nome": "Na Face dos Deuses",
+      "descricao": "Lembre-se de quem você é.",
+      "icone": "/conquistas/assassins-creed-odyssey/e433e46d669bd080c90b8f401c3205fe301e8d9c.jpg",
+      "data": "2025-04-18"
+    },
+    {
+      "nome": "Fonte do Poder",
+      "descricao": "Adquira a Espada dos Reis",
+      "icone": "/conquistas/assassins-creed-odyssey/2191610e732c38259362776666bfbbed98161b50.jpg",
+      "data": "2025-03-18"
+    },
+    {
+      "nome": "Abrindo o Céu",
+      "descricao": "Mate todos os Anciões da Ordem da Tormenta em Acaia.",
+      "icone": "/conquistas/assassins-creed-odyssey/924e8bd334ef61b0818fbadad8afde697f47dbcc.jpg",
+      "data": "2025-03-18"
+    },
+    {
+      "nome": "Predador e Presa",
+      "descricao": "Mate todos os Anciões da Ordem dos Caçadores na Macedônia.",
+      "icone": "/conquistas/assassins-creed-odyssey/a4c54de720cfd99578200c475d479d02c5a36867.jpg",
+      "data": "2025-03-18"
+    },
+    {
+      "nome": "Pelo Amor da Pérsia",
+      "descricao": "Mate todos os Anciões da Ordem do Domínio em Messênia",
+      "icone": "/conquistas/assassins-creed-odyssey/fa09b0a57cca75a7c82bfa629b3045fe82983261.jpg",
+      "data": "2025-03-18"
+    },
+    {
+      "nome": "Pontaria Cirúrgica",
+      "descricao": "Cure-se realizando 10 eliminações com tiros na cabeça com o Arauto Dourado equipado.",
+      "icone": "/conquistas/assassins-creed-odyssey/c56495dd3802692cbae5101dc8e95f6df7d428c7.jpg",
+      "data": "2025-03-16"
+    },
+    {
+      "nome": "Aparar para Avançar",
+      "descricao": "Cure-se aparando 10 vezes com o Julgamento do Leão.",
+      "icone": "/conquistas/assassins-creed-odyssey/c45ae1e8aed554fe3e3dc33b44fd849bb6fb9bed.jpg",
+      "data": "2025-03-16"
+    },
+    {
+      "nome": "Ultrapassando Limites",
+      "descricao": "Execute um Assassinato Impetuoso que encadeie 4 vezes com O Orgulho do Leão.",
+      "icone": "/conquistas/assassins-creed-odyssey/9013a7cfdf7e36bbe10a22e646455428c6dbf850.jpg",
+      "data": "2025-03-16"
+    },
+    {
+      "nome": "Fogo na Água",
+      "descricao": "Incendeie 10 navios inimigos.",
+      "icone": "/conquistas/assassins-creed-odyssey/7e303a26e83446af80b191e2b571e6d077dd1d12.jpg",
+      "data": "2025-03-16"
+    },
+    {
+      "nome": "Começo Agridoce",
+      "descricao": "Envie seu filho para o Egito.",
+      "icone": "/conquistas/assassins-creed-odyssey/6ee6edea64593bc697b0e0c2bae79a61129868e0.jpg",
+      "data": "2025-03-16"
+    },
+    {
+      "nome": "Sangue de Leônidas",
+      "descricao": "Continue a linhagem.",
+      "icone": "/conquistas/assassins-creed-odyssey/b42a1d3745eee1f1e9b82cb23a31c3f045893213.jpg",
+      "data": "2025-03-16"
+    },
+    {
+      "nome": "Uma Vida de Pirata Para Mim",
+      "descricao": "Conclua a sequência de missões da Xenia.",
+      "icone": "/conquistas/assassins-creed-odyssey/c1c9c29964e18a3ed687aef9360583d71982611c.jpg",
+      "data": "2025-03-14"
+    },
+    {
+      "nome": "Legado de Um Poeta",
+      "descricao": "Complete Legado de Um Poeta",
+      "icone": "/conquistas/assassins-creed-odyssey/ead3e8ff8b22eb7d5345b14d70f6d47fc15b3b8b.jpg",
+      "data": "2025-03-14"
+    },
+    {
+      "nome": "Visão Vermelha",
+      "descricao": "Mate 10 inimigos com a habilidade Fúria da Linhagem.",
+      "icone": "/conquistas/assassins-creed-odyssey/7efdd55e2d7eb5cf43b6408da6d076edd49183c2.jpg",
+      "data": "2025-03-14"
+    },
+    {
+      "nome": "Misthios Em Treinamento",
+      "descricao": "Conclua 20 Recompensas, Contratos de Guerra ou Missões Navais dos Quadros de Mensagens.",
+      "icone": "/conquistas/assassins-creed-odyssey/8d127df60af14cef251ea1652701aa07a323a4fa.jpg",
+      "data": "2025-03-14"
+    },
+    {
+      "nome": "O Início de um Legado",
+      "descricao": "Descubra a verdade sobre o passado de Darius.",
+      "icone": "/conquistas/assassins-creed-odyssey/d03b4a3c71197ce288905aded474c04d193b8cc7.jpg",
+      "data": "2025-03-13"
+    },
+    {
+      "nome": "Companheiro de Hermes",
+      "descricao": "Descubra todas as sub-regiões da Grécia.",
+      "icone": "/conquistas/assassins-creed-odyssey/6176ce209f324f8d84059a11e073ac893902f45b.jpg",
+      "data": "2025-03-12"
+    },
+    {
+      "nome": "Chamas Antigas Ardem Mais",
+      "descricao": "Conclua Chamas Antigas Ardem Mais",
+      "icone": "/conquistas/assassins-creed-odyssey/1fda325db9c5c7fba8e801f9c744b546b2f782f2.jpg",
+      "data": "2025-03-12"
+    },
+    {
+      "nome": "Leão Solitário",
+      "descricao": "Mate o leão macedônico",
+      "icone": "/conquistas/assassins-creed-odyssey/36e6a7339dc5dd55da8ed56c4b99dc7ee397e3e5.jpg",
+      "data": "2025-03-12"
+    },
+    {
+      "nome": "Irmandade do Coração Viajante",
+      "descricao": "Conclua Irmandade do Coração Viajante",
+      "icone": "/conquistas/assassins-creed-odyssey/c88fdd1e2579ad45e13f13739e80852356bf3b82.jpg",
+      "data": "2025-03-12"
+    },
+    {
+      "nome": "Chuva de Flechas",
+      "descricao": "Mate 10 inimigos com a habilidade Disparo Rápido.",
+      "icone": "/conquistas/assassins-creed-odyssey/965401595d92e3680d7f3dc4acd2572ac2d67ff3.jpg",
+      "data": "2025-03-12"
+    },
+    {
+      "nome": "Sem deixar vestígio",
+      "descricao": "Mate 10 inimigos com a habilidade Véu da Morte.",
+      "icone": "/conquistas/assassins-creed-odyssey/26d652d16c115377cf5462ea82c33b8114e9b0fe.jpg",
+      "data": "2025-03-12"
+    },
+    {
+      "nome": "A Herdeira das Memórias",
+      "descricao": "Conclua A Herdeira das Memórias",
+      "icone": "/conquistas/assassins-creed-odyssey/cb99e8bdd22aa6302bc2bec7df222bca355b8a6a.jpg",
+      "data": "2025-03-11"
+    },
+    {
+      "nome": "Filhas de Lalaia",
+      "descricao": "Complete Filhas de Lalaia",
+      "icone": "/conquistas/assassins-creed-odyssey/0c7e997edf455b8c791cad3e3dfb662e85542b0b.jpg",
+      "data": "2025-03-11"
+    },
+    {
+      "nome": "Um Dia Muito, Muito Ruim",
+      "descricao": "Conclua Um Dia Muito, Muito Ruim",
+      "icone": "/conquistas/assassins-creed-odyssey/f0ca07ecfcf5c055cd5f5066890eac20159485af.jpg",
+      "data": "2025-03-11"
+    },
+    {
+      "nome": "Senhor dos Mares",
+      "descricao": "Alcance o nível de melhoria Lendário com o Adrasteia.",
+      "icone": "/conquistas/assassins-creed-odyssey/0ce3a2a20b18f68e1ffa8d5b727ad056fadf0858.jpg",
+      "data": "2025-03-04"
+    },
+    {
+      "nome": "Toda História Tem um Final",
+      "descricao": "Conclua Toda História Tem um Final",
+      "icone": "/conquistas/assassins-creed-odyssey/2a5c89bd79773f088dc53faef91afa84093138e9.jpg",
+      "data": "2025-03-04"
+    },
+    {
+      "nome": "À Imagem de Perseu",
+      "descricao": "Derrote a Medusa.",
+      "icone": "/conquistas/assassins-creed-odyssey/2df5930767f347daee02a886e869a8f457184eb0.jpg",
+      "data": "2025-03-04"
+    },
+    {
+      "nome": "Um Amigo Pelo Qual Vale a Pena Morrer",
+      "descricao": "Conclua Um Amigo Pelo Qual Vale a Pena Morrer",
+      "icone": "/conquistas/assassins-creed-odyssey/6227d0416d1c294044296f0d713547f57b296f11.jpg",
+      "data": "2025-03-03"
+    },
+    {
+      "nome": "O Culto Desmascarado",
+      "descricao": "Derrote todos os Cultistas do Cosmo.",
+      "icone": "/conquistas/assassins-creed-odyssey/cc619ac9660c750e0ccd53bc7407f8a81d616f82.jpg",
+      "data": "2025-03-03"
+    },
+    {
+      "nome": "Legado Restaurado",
+      "descricao": "Melhore sua Lança para o Nível 6.",
+      "icone": "/conquistas/assassins-creed-odyssey/ccca15a9a1c8655f11ff349f6d693cf1f272a1f2.jpg",
+      "data": "2025-03-03"
+    },
+    {
+      "nome": "Intervenção Divina",
+      "descricao": "Complete Intervenção Divina",
+      "icone": "/conquistas/assassins-creed-odyssey/e202c1c82a568115c9aa1fe32c9129ee8cd6babe.jpg",
+      "data": "2025-03-03"
+    },
+    {
+      "nome": "Confie em Mim, Eu Sou um Doutor",
+      "descricao": "Conclua a sequência de missões de Hipócrates.",
+      "icone": "/conquistas/assassins-creed-odyssey/abb007f70efd6a6546f3bcd73cbef6b3b2a5db07.jpg",
+      "data": "2025-03-02"
+    },
+    {
+      "nome": "\"Todos saem ganhando!\"",
+      "descricao": "Conclua a sequência de missões de Markos.",
+      "icone": "/conquistas/assassins-creed-odyssey/12ca9eb31bf254dfb2adc66c717ca7f862578088.jpg",
+      "data": "2025-03-02"
+    },
+    {
+      "nome": "De Olho na Recompensa",
+      "descricao": "Derrote o Ciclope.",
+      "icone": "/conquistas/assassins-creed-odyssey/eb9029ded7346b44c478af07b2a4dd46f79ab9d1.jpg",
+      "data": "2025-03-02"
+    },
+    {
+      "nome": "De Ilha em Ilha",
+      "descricao": "Conclua 20 missões nas ilhas de Pefka, Obsidiana e Abantis.",
+      "icone": "/conquistas/assassins-creed-odyssey/9f8b64b530e39dfb92117fbdc40ad1289a118429.jpg",
+      "data": "2025-03-02"
+    },
+    {
+      "nome": "Protetor Solar Vulcânico",
+      "descricao": "Derrote Arges, O Iluminado",
+      "icone": "/conquistas/assassins-creed-odyssey/1da03f12cf661ec9023f7daf327d79ea2092b6b3.jpg",
+      "data": "2025-03-01"
+    },
+    {
+      "nome": "Não se Divertiram?",
+      "descricao": "Torne-se o Campeão da Arena",
+      "icone": "/conquistas/assassins-creed-odyssey/0a1d8d8735a89c1ef1258eed64bca31f2b491264.jpg",
+      "data": "2025-03-01"
+    },
+    {
+      "nome": "Esporte de Sangue",
+      "descricao": "Derrote um Mercenário na Arena.",
+      "icone": "/conquistas/assassins-creed-odyssey/503aab5fc61aeed9b18b29407a75435c35064e1f.jpg",
+      "data": "2025-03-01"
+    },
+    {
+      "nome": "Semideus",
+      "descricao": "Chegue ao Nível 50.",
+      "icone": "/conquistas/assassins-creed-odyssey/d67cdae71b6bf5dfe501825f0be012712c86247d.jpg",
+      "data": "2025-03-01"
+    },
+    {
+      "nome": "Olhar de Desprezo",
+      "descricao": "Recupere o olho do Ciclope de uma cabra na Cefalônia.",
+      "icone": "/conquistas/assassins-creed-odyssey/8a08b72562dc697f79e681984fe62f7b47ba05eb.jpg",
+      "data": "2025-03-01"
+    },
+    {
+      "nome": "A Imagem da Fé",
+      "descricao": "Complete A Imagem da Fé",
+      "icone": "/conquistas/assassins-creed-odyssey/4ba9a4b176f93cbaf4fc118342a3787da0c983d1.jpg",
+      "data": "2025-02-28"
+    },
+    {
+      "nome": "Topo da Cadeia Alimentar",
+      "descricao": "Torne-se o Mercenário número um.",
+      "icone": "/conquistas/assassins-creed-odyssey/f3164494ed05aee2423106bf061f922fb67660e6.jpg",
+      "data": "2025-02-28"
+    },
+    {
+      "nome": "O Show Tem que Continuar",
+      "descricao": "Complete O Show Tem que Continuar",
+      "icone": "/conquistas/assassins-creed-odyssey/ba431007ef8e18e6a5fb3f7721cce95d59f2fb0e.jpg",
+      "data": "2025-02-28"
+    },
+    {
+      "nome": "Cajado do Relâmpago",
+      "descricao": "Derrote Estéropes, O Portador do Relâmpago",
+      "icone": "/conquistas/assassins-creed-odyssey/f5e662bd1a7901719af9e4e06938c44719957839.jpg",
+      "data": "2025-02-27"
+    },
+    {
+      "nome": "Eu Tenho a Força",
+      "descricao": "Realize um Ataque de Avassalamento com cada tipo de arma.",
+      "icone": "/conquistas/assassins-creed-odyssey/c76f77b46a39fdf1c0ff6b011f83ed3a57a3c049.jpg",
+      "data": "2025-02-27"
+    },
+    {
+      "nome": "A Ira das Amazonas",
+      "descricao": "Parta um navio com uma tripulação composta só por mulheres.",
+      "icone": "/conquistas/assassins-creed-odyssey/b6f327fb43540921a7b79a394f063b0e4e6b2a28.jpg",
+      "data": "2025-02-27"
+    },
+    {
+      "nome": "Os Argonautas",
+      "descricao": "Encha o Adrasteia de Tenentes Lendários.",
+      "icone": "/conquistas/assassins-creed-odyssey/4db379c844901bd89c54d79ba003d4a824e3ae09.jpg",
+      "data": "2025-02-26"
+    },
+    {
+      "nome": "Toque de Midas",
+      "descricao": "Entalhe um Efeito Lendário em um Item Lendário.",
+      "icone": "/conquistas/assassins-creed-odyssey/99a5100a8c20faa6c106b0d8b0ae0bd80ae2d9a8.jpg",
+      "data": "2025-02-26"
+    },
+    {
+      "nome": "Mestre da Caça",
+      "descricao": "Conclua a sequência de missões das Filhas de Ártemis.",
+      "icone": "/conquistas/assassins-creed-odyssey/6226f64a39255371a16d244e02246efd7c17adae.jpg",
+      "data": "2025-02-25"
+    },
+    {
+      "nome": "Poder dos Deuses",
+      "descricao": "Adquira uma Habilidade ativa de Nível 3.",
+      "icone": "/conquistas/assassins-creed-odyssey/2ea21bcd712d3a0434e48d80f928f1f8268eee0b.jpg",
+      "data": "2025-02-25"
+    },
+    {
+      "nome": "Labi(rindo) do Minotauro",
+      "descricao": "Derrote o Minotauro.",
+      "icone": "/conquistas/assassins-creed-odyssey/11c6c5dc829ed8dbcbbf2a14508d7a14fe0113ac.jpg",
+      "data": "2025-02-23"
+    },
+    {
+      "nome": "Velocidade Máxima",
+      "descricao": "Parta um navio ao meio.",
+      "icone": "/conquistas/assassins-creed-odyssey/1efb366674f2bf2e21feb0946d200859f3b35e86.jpg",
+      "data": "2025-02-23"
+    },
+    {
+      "nome": "Uma Cabeça a Menos…",
+      "descricao": "Derrote um ramo inteiro de Cultistas do Cosmo.",
+      "icone": "/conquistas/assassins-creed-odyssey/b874d44d8d5110a27c6cb9395b76fa359f077008.jpg",
+      "data": "2025-02-23"
+    },
+    {
+      "nome": "Retomando Atenas",
+      "descricao": "Conclua o Episódio 8.",
+      "icone": "/conquistas/assassins-creed-odyssey/4149eeda5f9fcbf6e508ec65d5b34a2f81cf3d6b.jpg",
+      "data": "2025-02-23"
+    },
+    {
+      "nome": "Fim da Odisseia",
+      "descricao": "Conclua o Episódio 9 + Epílogo.",
+      "icone": "/conquistas/assassins-creed-odyssey/d338a222e00dcb456eb6d9d94f3bda859b2a821d.jpg",
+      "data": "2025-02-23"
+    },
+    {
+      "nome": "Uma Lenda se Formando",
+      "descricao": "Conclua o Episódio 7.",
+      "icone": "/conquistas/assassins-creed-odyssey/ab2bd901b6a1ca19f9b3392e66222276effaa0a7.jpg",
+      "data": "2025-02-23"
+    },
+    {
+      "nome": "Em Busca do Ouro",
+      "descricao": "Conclua a sequência de missões Olímpicas.",
+      "icone": "/conquistas/assassins-creed-odyssey/9c3f103532a7868a66e2b4cc41f55ebd7ed8adf9.jpg",
+      "data": "2025-02-22"
+    },
+    {
+      "nome": "Enigma da Esfinge",
+      "descricao": "Supere a inteligência da Esfinge.",
+      "icone": "/conquistas/assassins-creed-odyssey/b8d6fc8988fcfce8ffa4c1d0ac921db70f93bfab.jpg",
+      "data": "2025-02-22"
+    },
+    {
+      "nome": "Herói Sob Contrato",
+      "descricao": "Vença sua primeira conquista em terra em qualquer região, exceto Megaris, na Jornada Heroica.",
+      "icone": "/conquistas/assassins-creed-odyssey/19501757c3e3699086dd4e819b17c469c4c443c1.jpg",
+      "data": "2025-02-19"
+    },
+    {
+      "nome": "Legado",
+      "descricao": "Descubra Atlântida e fale com Pitágoras.",
+      "icone": "/conquistas/assassins-creed-odyssey/8ec2ee7f6150bb5682349c93af1b4a23f46f3d01.jpg",
+      "data": "2025-02-15"
+    },
+    {
+      "nome": "A Queda da Democracia",
+      "descricao": "Conclua o Episódio 6.",
+      "icone": "/conquistas/assassins-creed-odyssey/9a47412ae5495838d4237bf9ae7a7277f9d5fb06.jpg",
+      "data": "2025-02-09"
+    },
+    {
+      "nome": "Das Cinzas",
+      "descricao": "Conclua o Episódio 5.",
+      "icone": "/conquistas/assassins-creed-odyssey/55fe4a7f901249547f42eeead46c6d6af2017ee1.jpg",
+      "data": "2025-02-09"
+    },
+    {
+      "nome": "Mestre da Guerra",
+      "descricao": "Mate o Líder de qualquer região com poucos recursos além de Megaris.",
+      "icone": "/conquistas/assassins-creed-odyssey/50772b9e8445f0a6e4087844f8f6d0482927e954.jpg",
+      "data": "2025-02-09"
+    },
+    {
+      "nome": "Mentes Brilhantes",
+      "descricao": "Conclua o Episódio 4.",
+      "icone": "/conquistas/assassins-creed-odyssey/7c2c1b40626a49c02744dd6ca60a845c3f0301aa.jpg",
+      "data": "2025-02-08"
+    },
+    {
+      "nome": "Flagelo do Egeu",
+      "descricao": "Afunde o primeiro Navio Épico.",
+      "icone": "/conquistas/assassins-creed-odyssey/91692849c59e4e9d17573effa26142711b3a8b44.jpg",
+      "data": "2025-02-07"
+    },
+    {
+      "nome": "Você Trabalha para Mim Agora",
+      "descricao": "Recrute e designe um NPC (personagem não-jogável) Lendário para o seu barco.",
+      "icone": "/conquistas/assassins-creed-odyssey/6f7ed0b89648438f12519277c6e44063d4395795.jpg",
+      "data": "2025-02-07"
+    },
+    {
+      "nome": "Melhor, Mais Rápido, Mais Forte",
+      "descricao": "Melhore o Adrasteia pela primeira vez.",
+      "icone": "/conquistas/assassins-creed-odyssey/64504d3bf8e96402090be580b39b325a72062ad2.jpg",
+      "data": "2025-02-07"
+    },
+    {
+      "nome": "Mal Descoberto",
+      "descricao": "Conclua o Episódio 3.",
+      "icone": "/conquistas/assassins-creed-odyssey/60ff1d190e02613f4a54b5192ab9a0485e5d61d6.jpg",
+      "data": "2025-02-07"
+    },
+    {
+      "nome": "Infame",
+      "descricao": "Eleve a Recompensa por você até o nível máximo.",
+      "icone": "/conquistas/assassins-creed-odyssey/12eb5190c1578ef305a5996a283bfc3e400c38bc.jpg",
+      "data": "2025-02-06"
+    },
+    {
+      "nome": "Erros Passados",
+      "descricao": "Conclua o Episódio 2.",
+      "icone": "/conquistas/assassins-creed-odyssey/8e2a784eadfac62a89ae808c18466f49deb619f1.jpg",
+      "data": "2025-02-06"
+    },
+    {
+      "nome": "Nos Braços de Afrodite",
+      "descricao": "Passe a noite com outro personagem.",
+      "icone": "/conquistas/assassins-creed-odyssey/ecf8966eefe2db4f36d16bc3d0388f80426f8f21.jpg",
+      "data": "2025-02-06"
+    },
+    {
+      "nome": "Deixe Sua Marca",
+      "descricao": "Faça seu primeiro entalhe.",
+      "icone": "/conquistas/assassins-creed-odyssey/78af3993c76ad41e07295891e566c26ab9cc9409.jpg",
+      "data": "2025-02-02"
+    },
+    {
+      "nome": "Uma Odisseia em Progresso",
+      "descricao": "Conclua o Episódio 1.",
+      "icone": "/conquistas/assassins-creed-odyssey/c58f97403e0af4b9499ed050a4feba0aa0f735ed.jpg",
+      "data": "2025-02-01"
+    },
+    {
+      "nome": "Eu Sou a Lenda",
+      "descricao": "Equipe 1 arma corpo a corpo Lendária e 5 partes de armadura Lendárias.",
+      "icone": "/conquistas/assassins-creed-odyssey/5c5e5c50a3783a63329daad9007c2a2283fd8c19.jpg",
+      "data": "2025-01-11"
+    },
+    {
+      "nome": "Credo Fashionista",
+      "descricao": "Equipe um conjunto de Armadura Lendária.",
+      "icone": "/conquistas/assassins-creed-odyssey/89978ce9744577143659811ebfdc155105d0ba85.jpg",
+      "data": "2024-12-28"
+    },
+    {
+      "nome": "Brilhante!",
+      "descricao": "Adquira e equipe seu primeiro item Lendário.",
+      "icone": "/conquistas/assassins-creed-odyssey/022b72b7d990c78f6bb8d47df5e00de31b27b7c6.jpg",
+      "data": "2024-12-28"
+    },
+    {
+      "nome": "Isso. É. Esparta!",
+      "descricao": "Complete a Batalha dos 300.",
+      "icone": "/conquistas/assassins-creed-odyssey/08bdee6fbec196b65f29410ea6f010c867b59831.jpg",
+      "data": "2024-12-28"
+    }
+  ],
+  "grand-theft-auto-san-andreas-the-definitive-edition": [
+    {
+      "nome": "Pé de valsa",
+      "descricao": "Faça uma coreografia perfeita.",
+      "icone": "/conquistas/grand-theft-auto-san-andreas-the-definitive-edition/7de9b208d0f9b14a14a8266f15e5a53edc5790d7.jpg",
+      "data": "2026-06-21"
+    },
+    {
+      "nome": "Não sou vacilão",
+      "descricao": "Desbloqueie todas as conquistas.",
+      "icone": "/conquistas/grand-theft-auto-san-andreas-the-definitive-edition/b324de6c5c2a27045810840832c1258120be756a.jpg",
+      "data": "2026-06-21"
+    },
+    {
+      "nome": "Quem precisa de instruções?",
+      "descricao": "Encontre Mike Toreno sem usar nenhum dos locais de referência em \"Mike Toreno\".",
+      "icone": "/conquistas/grand-theft-auto-san-andreas-the-definitive-edition/264f3c91aecb57e345c15d242be09aa209f8cd0e.jpg",
+      "data": "2026-06-21"
+    },
+    {
+      "nome": "Assassino",
+      "descricao": "Mate furtivamente todos os inimigos na missão \"As Rimas do Madd Dogg\".",
+      "icone": "/conquistas/grand-theft-auto-san-andreas-the-definitive-edition/77616a27a1e45f5c090caf077e3bf9ceb26c37ed.jpg",
+      "data": "2026-06-21"
+    },
+    {
+      "nome": "Não podem nos deter",
+      "descricao": "Entre furtivamente na base subterrânea sem disparar o alarme na superfície em \"Projeto Negro\".",
+      "icone": "/conquistas/grand-theft-auto-san-andreas-the-definitive-edition/fb308f8edbeef8cc1ecb0cf82185d51afc4880da.jpg",
+      "data": "2026-06-21"
+    },
+    {
+      "nome": "... Lá vou eu de novo.",
+      "descricao": "Inicie um novo jogo após concluir 100% do jogo em um arquivo de jogo salvo.",
+      "icone": "/conquistas/grand-theft-auto-san-andreas-the-definitive-edition/573f8cc719447f9dc6e9b5d6287fd90d672b0a3b.jpg",
+      "data": "2026-06-20"
+    },
+    {
+      "nome": "Remasterizado",
+      "descricao": "Conclua 100% do jogo.",
+      "icone": "/conquistas/grand-theft-auto-san-andreas-the-definitive-edition/64ddc5c446c92d61ab5a7db31c04bac2c9f03c51.jpg",
+      "data": "2026-06-20"
+    },
+    {
+      "nome": "Faz-tudo",
+      "descricao": "Atinja o nível máximo de habilidade com todas as armas.",
+      "icone": "/conquistas/grand-theft-auto-san-andreas-the-definitive-edition/4e057bc60ed12cc4841a2e88859c9ddc819e89c8.jpg",
+      "data": "2026-06-20"
+    },
+    {
+      "nome": "Meu crime foi amar demais",
+      "descricao": "Saia em pelo menos um encontro com cada namorada em potencial.",
+      "icone": "/conquistas/grand-theft-auto-san-andreas-the-definitive-edition/6b5d70bd83f9bcb5aead5105bc9a035ab7467e7d.jpg",
+      "data": "2026-06-19"
+    },
+    {
+      "nome": "Coisa de gangue",
+      "descricao": "Domine todas as propriedades e territórios de guerras de gangues e tenha $1.000.000.",
+      "icone": "/conquistas/grand-theft-auto-san-andreas-the-definitive-edition/51838f36f94fda58b7b27fe2567bf5aafaf618d4.jpg",
+      "data": "2026-06-19"
+    },
+    {
+      "nome": "Tudo dentro da lei",
+      "descricao": "Exporte todas as três listas de veículos.",
+      "icone": "/conquistas/grand-theft-auto-san-andreas-the-definitive-edition/105e718e9aead766724f0d1f44c41e2964f690a6.jpg",
+      "data": "2026-06-19"
+    },
+    {
+      "nome": "Bike ou moto",
+      "descricao": "Complete o desafio da BMX ou da NRG.",
+      "icone": "/conquistas/grand-theft-auto-san-andreas-the-definitive-edition/b19fb8fac21a00221f22f455b73961911df0c793.jpg",
+      "data": "2026-06-19"
+    },
+    {
+      "nome": "Pegador",
+      "descricao": "Consiga o máximo de sex appeal.",
+      "icone": "/conquistas/grand-theft-auto-san-andreas-the-definitive-edition/0f509a94ac8d3dcd2c8f9f15a652592a7f80ce20.jpg",
+      "data": "2026-06-18"
+    },
+    {
+      "nome": "A sorte está do seu lado",
+      "descricao": "Ganhe pelo menos $1.000 em um só giro da Roda da Fortuna.",
+      "icone": "/conquistas/grand-theft-auto-san-andreas-the-definitive-edition/3043d51d122f6a5012f6dc2969e3b4ec8c8e63c5.jpg",
+      "data": "2026-06-18"
+    },
+    {
+      "nome": "Tudo ou nada",
+      "descricao": "Aposte todo seu dinheiro ou faça uma aposta máxima no vermelho ou preto e vença.",
+      "icone": "/conquistas/grand-theft-auto-san-andreas-the-definitive-edition/c40f9d4338ab0cce9a37f06251f82baf6de7bcbc.jpg",
+      "data": "2026-06-18"
+    },
+    {
+      "nome": "Quais são as chances?",
+      "descricao": "Vença uma corrida na casa de apostas Inside Track.",
+      "icone": "/conquistas/grand-theft-auto-san-andreas-the-definitive-edition/d39212b1d88a37f68c9a1ef22b4616cae9ca4447.jpg",
+      "data": "2026-06-14"
+    },
+    {
+      "nome": "Cestinha",
+      "descricao": "Marque pelo menos 30 pontos no minijogo de basquete.",
+      "icone": "/conquistas/grand-theft-auto-san-andreas-the-definitive-edition/f11839f00fb258bfbb8c0c20ad767e0dc33a1299.jpg",
+      "data": "2026-06-14"
+    },
+    {
+      "nome": "Do que a cidade precisa",
+      "descricao": "Complete os 12 níveis da missão de Justiceiro.",
+      "icone": "/conquistas/grand-theft-auto-san-andreas-the-definitive-edition/7503d3bd863a4e65254bf1f446e87b4e5e6733dd.jpg",
+      "data": "2026-03-07"
+    },
+    {
+      "nome": "Inimigo público número 1",
+      "descricao": "Alcance 6 estrelas de procurado.",
+      "icone": "/conquistas/grand-theft-auto-san-andreas-the-definitive-edition/af125cc401b6928a72fbc5e46fe8250d1ae1c3e2.jpg",
+      "data": "2026-03-06"
+    },
+    {
+      "nome": "Sim, eu falo inglês",
+      "descricao": "Pegue 50 passageiros como Taxista.",
+      "icone": "/conquistas/grand-theft-auto-san-andreas-the-definitive-edition/63a81d25e95300c89f42bb2727cf36d5ffd3d9d6.jpg",
+      "data": "2026-03-05"
+    },
+    {
+      "nome": "Dia dos bons",
+      "descricao": "Passe 24 horas (no jogo) cumprindo a lei, sem ser procurado, sem matar ou ferir ninguém.",
+      "icone": "/conquistas/grand-theft-auto-san-andreas-the-definitive-edition/45d4d9571f604cf29aa70386fa6d10b2614365a0.jpg",
+      "data": "2026-02-28"
+    },
+    {
+      "nome": "Bandidão",
+      "descricao": "Chegue ao nível máximo de respeito.",
+      "icone": "/conquistas/grand-theft-auto-san-andreas-the-definitive-edition/de5fb0ce45cb4db827414d6b4a3afb14bdaa6780.jpg",
+      "data": "2026-02-04"
+    },
+    {
+      "nome": "Fim da linha",
+      "descricao": "Complete \"Fim da linha\".",
+      "icone": "/conquistas/grand-theft-auto-san-andreas-the-definitive-edition/f410440515a1a9e90afe95ff054373b6cbe08f59.jpg",
+      "data": "2026-02-04"
+    },
+    {
+      "nome": "Curtição em Liberty City",
+      "descricao": "Complete a missão \"Bistrô de Saint Mark\".",
+      "icone": "/conquistas/grand-theft-auto-san-andreas-the-definitive-edition/cbe4b89b2efcb65282839c63850ac65b16fd075d.jpg",
+      "data": "2026-01-31"
+    },
+    {
+      "nome": "O que acontece em Venturas...",
+      "descricao": "Complete \"Cabum\".",
+      "icone": "/conquistas/grand-theft-auto-san-andreas-the-definitive-edition/a46c55430a81cff47b61a76067ea74c2ed2c68be.jpg",
+      "data": "2025-12-31"
+    },
+    {
+      "nome": "Vou querer dois números 9",
+      "descricao": "Atinja o peso máximo.",
+      "icone": "/conquistas/grand-theft-auto-san-andreas-the-definitive-edition/fe15cb4294c38e0a2ce430322abe20d4ad6b5e5e.jpg",
+      "data": "2025-12-31"
+    },
+    {
+      "nome": "Trauma em Santa Maria",
+      "descricao": "Afogue-se.",
+      "icone": "/conquistas/grand-theft-auto-san-andreas-the-definitive-edition/b6b08611ef2c3a900ddcac912ab06cabc104e7d3.jpg",
+      "data": "2025-12-31"
+    },
+    {
+      "nome": "Fim das aulas",
+      "descricao": "Complete uma autoescola.",
+      "icone": "/conquistas/grand-theft-auto-san-andreas-the-definitive-edition/d6d2728a077583c4c11e464659b3eea69668d457.jpg",
+      "data": "2025-12-28"
+    },
+    {
+      "nome": "Pronto para San Fierro",
+      "descricao": "Complete \"O Sabre Verde\".",
+      "icone": "/conquistas/grand-theft-auto-san-andreas-the-definitive-edition/3eec96b7427b793ab50dafcb1af5573af135c88b.jpg",
+      "data": "2025-12-26"
+    },
+    {
+      "nome": "Com molho extra",
+      "descricao": "Compre 8 refeições no Cluckin' Bell durante o jogo.",
+      "icone": "/conquistas/grand-theft-auto-san-andreas-the-definitive-edition/d3533ad14c5e82fc55f906635a35414716a0a523.jpg",
+      "data": "2025-12-25"
+    },
+    {
+      "nome": "Tira meu gatinho da árvore?",
+      "descricao": "Complete os 12 níveis da missão de Bombeiro.",
+      "icone": "/conquistas/grand-theft-auto-san-andreas-the-definitive-edition/5f6bc01fb72c82b86a2591bddcebf695778608ce.jpg",
+      "data": "2025-12-25"
+    },
+    {
+      "nome": "O sonho americano",
+      "descricao": "Compre uma casa.",
+      "icone": "/conquistas/grand-theft-auto-san-andreas-the-definitive-edition/79e6b682d69c3cc66388c39d18c78d9eb92edb1f.jpg",
+      "data": "2025-12-21"
+    },
+    {
+      "nome": "Salvador",
+      "descricao": "Complete os 12 níveis da missão de Paramédico.",
+      "icone": "/conquistas/grand-theft-auto-san-andreas-the-definitive-edition/816044db78249a51c7fc9de8b7eb29920b6e611f.jpg",
+      "data": "2025-12-21"
+    },
+    {
+      "nome": "Pague e pinte",
+      "descricao": "Use um Pay 'n' Spray com um nível de procurado.",
+      "icone": "/conquistas/grand-theft-auto-san-andreas-the-definitive-edition/52112e5616e9adf7b485eac7e3e6b920ca7f8453.jpg",
+      "data": "2025-12-21"
+    },
+    {
+      "nome": "Primeiros passos",
+      "descricao": "Complete \"Big Smoke\".",
+      "icone": "/conquistas/grand-theft-auto-san-andreas-the-definitive-edition/b2bb4de1a2f669456330d834988253adb4308507.jpg",
+      "data": "2025-12-21"
+    }
+  ],
+  "batman-arkham-asylum": [
+    {
+      "nome": "Biggest Bang",
+      "descricao": "Deliver an explosive knock out blow to the Joker (Hard difficulty)",
+      "icone": "/conquistas/batman-arkham-asylum/1d4fa4b027cecf85678170ba23d25f39d396e979.jpg",
+      "data": "2025-01-05"
+    },
+    {
+      "nome": "Freeflow Perfection",
+      "descricao": "Perform a perfect combo including all of Batman's combat moves (any play mode)",
+      "icone": "/conquistas/batman-arkham-asylum/75ac4d21ca5086d21addd99e8f40eb05718fef24.jpg",
+      "data": "2025-01-05"
+    },
+    {
+      "nome": "Mano-a-mano",
+      "descricao": "Defeat Titan henchman without using Batarangs (any play mode)",
+      "icone": "/conquistas/batman-arkham-asylum/1e10ac4ad932fdcac888a4d0e7b93f94ca86f024.jpg",
+      "data": "2025-01-05"
+    },
+    {
+      "nome": "Perfect Knight",
+      "descricao": "100% Complete",
+      "icone": "/conquistas/batman-arkham-asylum/4d059fa60652ec59e4d82793a50a146142d86350.jpg",
+      "data": "2025-01-04"
+    },
+    {
+      "nome": "Freeflow Gold",
+      "descricao": "Achieve 24 medals on combat challenges",
+      "icone": "/conquistas/batman-arkham-asylum/a04abe2fbc4f1b1ebe106eabe0317caa02be59bc.jpg",
+      "data": "2025-01-04"
+    },
+    {
+      "nome": "Predator Gold",
+      "descricao": "Achieve 24 medals on predator",
+      "icone": "/conquistas/batman-arkham-asylum/6ef2d6c593b3acddcd0fe60a0e570b36ee54935f.jpg",
+      "data": "2025-01-04"
+    },
+    {
+      "nome": "Predator Silver",
+      "descricao": "Achieve 16 medals on predator challenges",
+      "icone": "/conquistas/batman-arkham-asylum/99aaacf3b6c716987603a4a101344d361add8039.jpg",
+      "data": "2025-01-04"
+    },
+    {
+      "nome": "Freeflow Silver",
+      "descricao": "Achieve 16 medals on combat challenges",
+      "icone": "/conquistas/batman-arkham-asylum/e10e0ce337ff61f088172b046cb6096d118c5cb8.jpg",
+      "data": "2025-01-04"
+    },
+    {
+      "nome": "Invisible Predator",
+      "descricao": "Complete one predator challenge by using only Silent Takedowns and without being detected",
+      "icone": "/conquistas/batman-arkham-asylum/a39f1f314ce8aadfdddddb4d1ebc23e25d09ed61.jpg",
+      "data": "2025-01-02"
+    },
+    {
+      "nome": "Predator Bronze",
+      "descricao": "Achieve 8 medals on predator challenges",
+      "icone": "/conquistas/batman-arkham-asylum/f9dd5e2b6f41066e05bddbc30f041a7b0abaf528.jpg",
+      "data": "2025-01-02"
+    },
+    {
+      "nome": "Freeflow Bronze",
+      "descricao": "Achieve 8 medals on combat challenges",
+      "icone": "/conquistas/batman-arkham-asylum/fed16d28c4bf9c0e28ffac1cb7f052849798201b.jpg",
+      "data": "2025-01-02"
+    },
+    {
+      "nome": "Freeflow Combo 40",
+      "descricao": "Complete a combo of 40 moves (any play mode)",
+      "icone": "/conquistas/batman-arkham-asylum/5f7655e9fce9275ed4641f523c2b22de20698225.jpg",
+      "data": "2025-01-02"
+    },
+    {
+      "nome": "Rope-a-dope-a-dope",
+      "descricao": "String up one henchman and drop him to surprise a second (any play mode)",
+      "icone": "/conquistas/batman-arkham-asylum/7ec32c3ed42bee899aa44e798ea2a22cefd31104.jpg",
+      "data": "2025-01-02"
+    },
+    {
+      "nome": "Flawless Freeflow Fighter",
+      "descricao": "Complete one combat challenge without taking damage",
+      "icone": "/conquistas/batman-arkham-asylum/501f466818340b8d127ad17022f949f3d5be8f01.jpg",
+      "data": "2025-01-02"
+    },
+    {
+      "nome": "Freeflow Combo 20",
+      "descricao": "Complete a combo of 20 moves (any play mode)",
+      "icone": "/conquistas/batman-arkham-asylum/92ec65f646235472782d4b4b1966c5bfe68dd090.jpg",
+      "data": "2025-01-01"
+    },
+    {
+      "nome": "World's Greatest Detective",
+      "descricao": "Spirit of Amadeus Arkham revealed",
+      "icone": "/conquistas/batman-arkham-asylum/7e8dd25910f25324787f9f7413ca4031c3fba169.jpg",
+      "data": "2025-01-01"
+    },
+    {
+      "nome": "Crack The E Nigma",
+      "descricao": "Solve every riddle on the island",
+      "icone": "/conquistas/batman-arkham-asylum/f148bef84578a373ec6fbe68c600e7bc26cad2df.jpg",
+      "data": "2025-01-01"
+    },
+    {
+      "nome": "Riddle Resolver",
+      "descricao": "Solve 85% of Riddler challenges",
+      "icone": "/conquistas/batman-arkham-asylum/5f405ffd924b3fdf32f9d2db992907f3b0f47b68.jpg",
+      "data": "2024-12-27"
+    },
+    {
+      "nome": "Catch!",
+      "descricao": "Catch a Batarang (any play mode)",
+      "icone": "/conquistas/batman-arkham-asylum/92f48012ac9f29af095c06c645479df51da0a7ef.jpg",
+      "data": "2024-12-27"
+    },
+    {
+      "nome": "Mental Athlete",
+      "descricao": "Solve 70% of Riddler challenges",
+      "icone": "/conquistas/batman-arkham-asylum/c91c5e8827309b836cbbb4599c39e18a82fa083b.jpg",
+      "data": "2024-12-26"
+    },
+    {
+      "nome": "Conundrum Cracker",
+      "descricao": "Solve 55% of Riddler challenges",
+      "icone": "/conquistas/batman-arkham-asylum/5a53c16845d8695b8d372f78c02d1cf82ea3b9b5.jpg",
+      "data": "2024-12-25"
+    },
+    {
+      "nome": "Mystery Solver",
+      "descricao": "Solve 40% of Riddler challenges",
+      "icone": "/conquistas/batman-arkham-asylum/c2f84ce85a6bc82f1018bda4b3f4a8ec16e7a766.jpg",
+      "data": "2024-12-25"
+    },
+    {
+      "nome": "Lateral Thinker",
+      "descricao": "Solve 25% of Riddler challenges",
+      "icone": "/conquistas/batman-arkham-asylum/69e83661681d4189fc43249895ddbb61be77c186.jpg",
+      "data": "2024-12-25"
+    },
+    {
+      "nome": "Night Glider",
+      "descricao": "Glide continuously for over 100m",
+      "icone": "/conquistas/batman-arkham-asylum/429cce9b0a43aca103b4070717cebf89b6dd5bba.jpg",
+      "data": "2024-12-25"
+    },
+    {
+      "nome": "Big Bang",
+      "descricao": "Deliver an explosive knock out blow to the Joker (Easy difficulty)",
+      "icone": "/conquistas/batman-arkham-asylum/c6d7d14944e8ccd83962e7aecb1e0aac37fbe3a1.jpg",
+      "data": "2024-12-24"
+    },
+    {
+      "nome": "Bigger Bang",
+      "descricao": "Deliver an explosive knock out blow to the Joker (Normal difficulty)",
+      "icone": "/conquistas/batman-arkham-asylum/0a382a8f6bdb30a670167e4cfea97a750925b01c.jpg",
+      "data": "2024-12-24"
+    },
+    {
+      "nome": "Poisoned Ivy",
+      "descricao": "Defeat the giant Titan Ivy plant",
+      "icone": "/conquistas/batman-arkham-asylum/f910a1c1deae6a3cf64f3a51e32a2a8d69b67be5.jpg",
+      "data": "2024-12-24"
+    },
+    {
+      "nome": "Party Pooper",
+      "descricao": "KO all the henchmen celebrating your arrival at the party",
+      "icone": "/conquistas/batman-arkham-asylum/b3e1e1a0b29ef9fdd653295d5073634a9bfd9c96.jpg",
+      "data": "2024-12-24"
+    },
+    {
+      "nome": "Freak Show Rodeo",
+      "descricao": "Ride a Titan henchman and knock down 5 thugs (any play mode)",
+      "icone": "/conquistas/batman-arkham-asylum/ddbd0cc923cdaade48272327f66c8575c7439576.jpg",
+      "data": "2024-12-24"
+    },
+    {
+      "nome": "Crocodile Tears",
+      "descricao": "Venture into Killer Croc's lair and come out alive",
+      "icone": "/conquistas/batman-arkham-asylum/c25aff842b39fcd8023b82f35abc7758b70d23f6.jpg",
+      "data": "2024-12-23"
+    },
+    {
+      "nome": "Resist The Fear",
+      "descricao": "Conquer the effects of the Scarecrow's fear gas",
+      "icone": "/conquistas/batman-arkham-asylum/1e80aa5bded72a19bcdd3c493139f108c1e9ba70.jpg",
+      "data": "2024-12-23"
+    },
+    {
+      "nome": "Double Trouble",
+      "descricao": "Defeat two Titan Henchmen at once",
+      "icone": "/conquistas/batman-arkham-asylum/0fc9fa50a047f53f8310ba03bd44e18cc3ed5a87.jpg",
+      "data": "2024-12-22"
+    },
+    {
+      "nome": "Solitary Confinement",
+      "descricao": "Capture and lock up Harley Quinn",
+      "icone": "/conquistas/batman-arkham-asylum/4091fa2811fbac1e5eacaee223d577a62010860e.jpg",
+      "data": "2024-12-22"
+    },
+    {
+      "nome": "Zsasz Cut Down To Size",
+      "descricao": "Save Dr. Young from being killed by Victor Zsasz",
+      "icone": "/conquistas/batman-arkham-asylum/76994940ec30a3a898705c26308503908ce8a37f.jpg",
+      "data": "2024-12-21"
+    },
+    {
+      "nome": "Recurring Nightmare",
+      "descricao": "Face your biggest fears and keep your sanity",
+      "icone": "/conquistas/batman-arkham-asylum/6b389f214344058b8192570a3285d519c38f8b28.jpg",
+      "data": "2024-12-21"
+    },
+    {
+      "nome": "Cryptic Investigator",
+      "descricao": "Solve 10% of Riddler challenges",
+      "icone": "/conquistas/batman-arkham-asylum/6e782b47cdebd08cd04630173bb68b87217f49f7.jpg",
+      "data": "2024-12-21"
+    },
+    {
+      "nome": "Breaking And Entering",
+      "descricao": "Gain access to Administration after it is locked down by the Joker",
+      "icone": "/conquistas/batman-arkham-asylum/50271e497dae669c06da6081ccc84b2e1bc996e9.jpg",
+      "data": "2024-12-21"
+    },
+    {
+      "nome": "Baneful Payback",
+      "descricao": "Defeat Bane",
+      "icone": "/conquistas/batman-arkham-asylum/f5ea54f7f03cc598953d60d071d6f413d917ac2f.jpg",
+      "data": "2024-12-21"
+    },
+    {
+      "nome": "Arkham Analyst",
+      "descricao": "Solve 5% of Riddler challenges",
+      "icone": "/conquistas/batman-arkham-asylum/4875afa4bcd810e87901fa64e3f4372867cc3835.jpg",
+      "data": "2024-12-21"
+    },
+    {
+      "nome": "Daydreamer",
+      "descricao": "Survive the nightmare of the Scarecrow's fear gas",
+      "icone": "/conquistas/batman-arkham-asylum/b67ab243720090a52d203c826480ab104e29f332.jpg",
+      "data": "2024-12-21"
+    },
+    {
+      "nome": "Just What The Doctors Ordered",
+      "descricao": "Save all the doctors in medical",
+      "icone": "/conquistas/batman-arkham-asylum/554d0d6ba74d74283e3a2b12255dc017e6335b3d.jpg",
+      "data": "2024-12-20"
+    },
+    {
+      "nome": "Freeflow Combo 10",
+      "descricao": "Complete a combo of 10 moves (any play mode)",
+      "icone": "/conquistas/batman-arkham-asylum/86215e3d11650e6aac6a8f78d9f4b4a476438c7c.jpg",
+      "data": "2024-12-20"
+    },
+    {
+      "nome": "Born Free",
+      "descricao": "Escape from Intensive Treatment to the island surface",
+      "icone": "/conquistas/batman-arkham-asylum/53fdba6682c3cbd564e673a58334a235c525ca98.jpg",
+      "data": "2024-12-19"
+    },
+    {
+      "nome": "Malpractice Needs More Practice",
+      "descricao": "Survive the onslaught from the deformed Joker henchman",
+      "icone": "/conquistas/batman-arkham-asylum/858eff024794a5620f9c179670dc60c671b1db08.jpg",
+      "data": "2022-03-14"
+    },
+    {
+      "nome": "Leave No Man Behind",
+      "descricao": "Rescue the guards and henchman from the Joker toxin in Decontamination",
+      "icone": "/conquistas/batman-arkham-asylum/063536fd46bb58d6d54dafa6e62b78f9674751b1.jpg",
+      "data": "2022-03-14"
+    },
+    {
+      "nome": "Shocking Rescue",
+      "descricao": "Take down Zsasz in the Patient Pacification Chamber",
+      "icone": "/conquistas/batman-arkham-asylum/ceebaa4198a219b156a882bc363a1bb544aa3a14.jpg",
+      "data": "2022-03-14"
+    },
+    {
+      "nome": "Freeflow Combo 5",
+      "descricao": "Complete a combo of 5 moves (any play mode)",
+      "icone": "/conquistas/batman-arkham-asylum/1333bce738d2e3a271c02604058781be184ca9cc.jpg",
+      "data": "2022-03-13"
+    }
+  ],
+  "grand-theft-auto-iii-the-definitive-edition": [
+    {
+      "nome": "É tudo o que você tem?",
+      "descricao": "Conclua 100% do jogo.",
+      "icone": "/conquistas/grand-theft-auto-iii-the-definitive-edition/780d804ed72de4c9b35a073ccd45e9ee49fc289a.jpg",
+      "data": "2026-12-16"
+    },
+    {
+      "nome": "Rei de Liberty City",
+      "descricao": "Desbloqueie todas as conquistas.",
+      "icone": "/conquistas/grand-theft-auto-iii-the-definitive-edition/3115647be4e3b0b0aa28d30932ad598786d123be.jpg",
+      "data": "2026-12-16"
+    },
+    {
+      "nome": "Chefe da máfia",
+      "descricao": "Mantenha vivos os dois membros da máfia em \"Tríades e Tribulações\".",
+      "icone": "/conquistas/grand-theft-auto-iii-the-definitive-edition/908e567f8f5bd9bbfc220d2af1cd2263797735f3.jpg",
+      "data": "2026-12-16"
+    },
+    {
+      "nome": "Deixa comigo",
+      "descricao": "Use um ônibus executivo para buscar todas as 8 prostitutas na missão \"O Baile da Polícia\".",
+      "icone": "/conquistas/grand-theft-auto-iii-the-definitive-edition/6b7f0a3ccb653d546e6aed74e822c5a90df5f88a.jpg",
+      "data": "2026-12-16"
+    },
+    {
+      "nome": "Toyz",
+      "descricao": "Complete todas as missões de RC Toyz.",
+      "icone": "/conquistas/grand-theft-auto-iii-the-definitive-edition/3078da0550886378c89b1aea7a3a22b1d5b4e029.jpg",
+      "data": "2026-12-16"
+    },
+    {
+      "nome": "Chama o bombeiro",
+      "descricao": "Apague 15 incêndios durante uma única missão de Bombeiro.",
+      "icone": "/conquistas/grand-theft-auto-iii-the-definitive-edition/7cb0baba64d4f87b69435dc87e11e209cf4aa432.jpg",
+      "data": "2026-12-14"
+    },
+    {
+      "nome": "Brincando de médico",
+      "descricao": "Complete o nível 12 de Paramédico.",
+      "icone": "/conquistas/grand-theft-auto-iii-the-definitive-edition/7a0b4e120a4be589fe4841974fcfb0230c286c60.jpg",
+      "data": "2026-12-14"
+    },
+    {
+      "nome": "Segredos de Liberty City",
+      "descricao": "Colete 100 pacotes escondidos.",
+      "icone": "/conquistas/grand-theft-auto-iii-the-definitive-edition/984a94200f72956a9f3b511a862af3d26c623d49.jpg",
+      "data": "2026-12-13"
+    },
+    {
+      "nome": "Mestre da fuga",
+      "descricao": "Use 20 subornos policiais.",
+      "icone": "/conquistas/grand-theft-auto-iii-the-definitive-edition/a895d380d7ed7a40267a1e1e8024a018ec2b3620.jpg",
+      "data": "2026-12-13"
+    },
+    {
+      "nome": "Máquina de todos os socorros",
+      "descricao": "Complete todas as missões de Paramédico, Bombeiro e Justiceiro.",
+      "icone": "/conquistas/grand-theft-auto-iii-the-definitive-edition/62f646b03313f067f0bbcc90069f5c42ed297a71.jpg",
+      "data": "2026-12-13"
+    },
+    {
+      "nome": "Vigilante",
+      "descricao": "Mate 15 criminosos durante uma missão de Justiceiro.",
+      "icone": "/conquistas/grand-theft-auto-iii-the-definitive-edition/e6adc8aceafe8f78787001256999a3e63053bb51.jpg",
+      "data": "2026-12-13"
+    },
+    {
+      "nome": "Pra onde?",
+      "descricao": "Complete 100 corridas de táxi.",
+      "icone": "/conquistas/grand-theft-auto-iii-the-definitive-edition/678a88401797c62b88a4d8498a214f37c03c7d45.jpg",
+      "data": "2026-12-13"
+    },
+    {
+      "nome": "Artilharia total",
+      "descricao": "Use cada arma do jogo pelo menos uma vez.",
+      "icone": "/conquistas/grand-theft-auto-iii-the-definitive-edition/8f716826577a80d57fb27c35307e7d9b5e0aca0d.jpg",
+      "data": "2026-07-11"
+    },
+    {
+      "nome": "Rodas pro alto",
+      "descricao": "Complete 20 pulos únicos.",
+      "icone": "/conquistas/grand-theft-auto-iii-the-definitive-edition/1a6d417f2e8e736abd3b0ac7bfa87bf1aa614434.jpg",
+      "data": "2026-07-08"
+    },
+    {
+      "nome": "Assistente",
+      "descricao": "Obtenha uma pontuação criminal de 2.500.",
+      "icone": "/conquistas/grand-theft-auto-iii-the-definitive-edition/0bc7e83684d0275351e76149947043c1d2180dd4.jpg",
+      "data": "2026-07-05"
+    },
+    {
+      "nome": "Não tão rápido",
+      "descricao": "Complete \"A troca\".",
+      "icone": "/conquistas/grand-theft-auto-iii-the-definitive-edition/1b1b7950b96027352e3d70635c8faae7519e0d9b.jpg",
+      "data": "2026-07-05"
+    },
+    {
+      "nome": "Dinheiro sujo",
+      "descricao": "Acumule uma fortuna de $1.000.000.",
+      "icone": "/conquistas/grand-theft-auto-iii-the-definitive-edition/8035bb1c4831ac7478c53238a3040bcf047bff69.jpg",
+      "data": "2026-07-05"
+    },
+    {
+      "nome": "Vem brincaaaar!",
+      "descricao": "Mate 25 membros de gangue com armas corpo a corpo/socos.",
+      "icone": "/conquistas/grand-theft-auto-iii-the-definitive-edition/17f696dda540919f6b97fb111e691f5cca365d61.jpg",
+      "data": "2026-07-05"
+    },
+    {
+      "nome": "Entrega marítima",
+      "descricao": "Complete \"Uma gota no oceano\".",
+      "icone": "/conquistas/grand-theft-auto-iii-the-definitive-edition/85c1937edc84fa8ca3118f72c543ab973298e77b.jpg",
+      "data": "2026-07-02"
+    },
+    {
+      "nome": "Um presente do Rei",
+      "descricao": "Complete a missão \"Spank-alipse\".",
+      "icone": "/conquistas/grand-theft-auto-iii-the-definitive-edition/b8cbbe021c5f315ee44fc3b4cbceb78579cd7c07.jpg",
+      "data": "2026-06-29"
+    },
+    {
+      "nome": "Um homem marcado",
+      "descricao": "Complete \"Últimos pedidos\".",
+      "icone": "/conquistas/grand-theft-auto-iii-the-definitive-edition/8e6e52451cdaf148fab7281c3a2fcefb2d82d38e.jpg",
+      "data": "2026-06-28"
+    },
+    {
+      "nome": "Varrendo as ruas",
+      "descricao": "Acabe com 100 membros de gangue.",
+      "icone": "/conquistas/grand-theft-auto-iii-the-definitive-edition/ae75f9d607b714d1bcbd98d79ae7c3cd981b7ba3.jpg",
+      "data": "2026-06-28"
+    },
+    {
+      "nome": "Descarte de provas",
+      "descricao": "Triture um carro no ferro velho.",
+      "icone": "/conquistas/grand-theft-auto-iii-the-definitive-edition/b78e598696337e5a5e988796ab83e3dca5224ddb.jpg",
+      "data": "2026-06-28"
+    },
+    {
+      "nome": "Bem planejado",
+      "descricao": "Elimine Chunky Lee Chong com um carro-bomba.",
+      "icone": "/conquistas/grand-theft-auto-iii-the-definitive-edition/44e15a2dea1c3cadeeebb46d2a117466f78f7ab5.jpg",
+      "data": "2026-06-27"
+    },
+    {
+      "nome": "Um minuto em Liberty City",
+      "descricao": "Sobreviva com menos de 10 pontos de saúde por 1 minuto.",
+      "icone": "/conquistas/grand-theft-auto-iii-the-definitive-edition/d7f5b29c1227ddf51c8b3db1c49d9302a087fe3e.jpg",
+      "data": "2026-06-27"
+    },
+    {
+      "nome": "Sem nenhum arranhão",
+      "descricao": "Entregue o carro de Mike Lips sem nenhum arranhão na primeira tentativa.",
+      "icone": "/conquistas/grand-theft-auto-iii-the-definitive-edition/e6a2e1abf6f4e21fdc1927f3acc962d040686afd.jpg",
+      "data": "2026-06-27"
+    },
+    {
+      "nome": "Por um quilômetro",
+      "descricao": "Complete a corrida \"Turismo\" em menos de 180 segundos.",
+      "icone": "/conquistas/grand-theft-auto-iii-the-definitive-edition/4adffcdadbdcc29413a6d49cb83e48af723fbbc9.jpg",
+      "data": "2025-12-20"
+    },
+    {
+      "nome": "Direção perigosa",
+      "descricao": "Realize uma manobra insana perfeita.",
+      "icone": "/conquistas/grand-theft-auto-iii-the-definitive-edition/8892ae6a24fe0282599bc37342d39f00ddde9ab0.jpg",
+      "data": "2025-12-20"
+    },
+    {
+      "nome": "Primeiro dia no trabalho",
+      "descricao": "Complete \"As Garotas do Luigi\".",
+      "icone": "/conquistas/grand-theft-auto-iii-the-definitive-edition/e0b9e4ffc089c19a24ddc5e3274c3193d762ea30.jpg",
+      "data": "2025-12-17"
+    }
+  ],
+  "grand-theft-auto-vice-city-the-definitive-edition": [
+    {
+      "nome": "Fã dos anos 80",
+      "descricao": "Ouça todas as estações de rádio pelo menos uma vez.",
+      "icone": "/conquistas/grand-theft-auto-vice-city-the-definitive-edition/471cdc671f7b8cf45ac0f0bd6d9b8aa5ac723578.jpg",
+      "data": "2026-12-25"
+    },
+    {
+      "nome": "Figurão",
+      "descricao": "Desbloqueie todas as conquistas.",
+      "icone": "/conquistas/grand-theft-auto-vice-city-the-definitive-edition/9bbb42c58c6848555583362b4655a91fec37c437.jpg",
+      "data": "2026-12-25"
+    },
+    {
+      "nome": "Pegue o Cannoli",
+      "descricao": "Conquiste a classificação de criminoso \"Chefão\".",
+      "icone": "/conquistas/grand-theft-auto-vice-city-the-definitive-edition/19487a92c8d37e1e6f0493d9a0e5d41ce389ba76.jpg",
+      "data": "2026-12-25"
+    },
+    {
+      "nome": "Tudo nos conformes",
+      "descricao": "Conclua 100% do jogo.",
+      "icone": "/conquistas/grand-theft-auto-vice-city-the-definitive-edition/4ed6615697e1d60ea876dfbeeb9f60dc03de2e57.jpg",
+      "data": "2026-12-25"
+    },
+    {
+      "nome": "Intrépido",
+      "descricao": "Complete 36 pulos únicos.",
+      "icone": "/conquistas/grand-theft-auto-vice-city-the-definitive-edition/cff01457e2956b1ac7686b2f6e6c9439dd716045.jpg",
+      "data": "2026-12-23"
+    },
+    {
+      "nome": "Sem freio",
+      "descricao": "Complete o nível 12 da missão de Justiceiro.",
+      "icone": "/conquistas/grand-theft-auto-vice-city-the-definitive-edition/b5873e226f12f7cef0b0a5fbd964610f602a6e01.jpg",
+      "data": "2026-12-23"
+    },
+    {
+      "nome": "Tou famoso!",
+      "descricao": "Conquiste a classificação de atenção da mídia \"Stuff of Legends\".",
+      "icone": "/conquistas/grand-theft-auto-vice-city-the-definitive-edition/187b194de93454de05ce57e5d628c4c162f0bc9f.jpg",
+      "data": "2026-12-21"
+    },
+    {
+      "nome": "Elefante na sala",
+      "descricao": "Cause $1.000.000 em danos a propriedades.",
+      "icone": "/conquistas/grand-theft-auto-vice-city-the-definitive-edition/9edc3272f608e0da9869e80e98e2c19a1792e9d5.jpg",
+      "data": "2026-12-21"
+    },
+    {
+      "nome": "Prenda-me se for capaz",
+      "descricao": "Alcance seis estrelas no nível de procurado.",
+      "icone": "/conquistas/grand-theft-auto-vice-city-the-definitive-edition/dd68700cf84a3be1ec9b64efd6362b03d1e2083f.jpg",
+      "data": "2026-12-21"
+    },
+    {
+      "nome": "Investigador",
+      "descricao": "Encontre 100 pacotes escondidos.",
+      "icone": "/conquistas/grand-theft-auto-vice-city-the-definitive-edition/a173d42c7e53307f87f4b4929cfda2906e2eb48e.jpg",
+      "data": "2026-12-21"
+    },
+    {
+      "nome": "Parece de verdade",
+      "descricao": "Vença a RC Bandit Race.",
+      "icone": "/conquistas/grand-theft-auto-vice-city-the-definitive-edition/660e5560389f7f1d005f6f5a14fde1fd2d1563e7.jpg",
+      "data": "2026-12-20"
+    },
+    {
+      "nome": "Motoboy",
+      "descricao": "Entregue 10 pizzas.",
+      "icone": "/conquistas/grand-theft-auto-vice-city-the-definitive-edition/54ebe3843aff914bd74ff5c9c383ed20772484b8.jpg",
+      "data": "2026-12-20"
+    },
+    {
+      "nome": "Não precisamos de estradas",
+      "descricao": "Atinja a velocidade máxima em um Deluxo.",
+      "icone": "/conquistas/grand-theft-auto-vice-city-the-definitive-edition/1c33c8dee8dc9e435ac6e514f20358bdf4e7b893.jpg",
+      "data": "2026-12-20"
+    },
+    {
+      "nome": "Cuidando dos problemas",
+      "descricao": "Complete a missão \"Mantenha seus Amigos Perto...\"",
+      "icone": "/conquistas/grand-theft-auto-vice-city-the-definitive-edition/229fa20cf17187017009039bf8eed32542613ca8.jpg",
+      "data": "2026-12-20"
+    },
+    {
+      "nome": "Grand Theft Auto",
+      "descricao": "Recupere todos os veículos procurados na garagem de importação da Sunshine Autos.",
+      "icone": "/conquistas/grand-theft-auto-vice-city-the-definitive-edition/09fe0388dcd4fe492e34b41be74067028acbc224.jpg",
+      "data": "2026-12-20"
+    },
+    {
+      "nome": "Mãos sujas de sangue",
+      "descricao": "Conquiste a classificação de criminoso \"Açougueiro\".",
+      "icone": "/conquistas/grand-theft-auto-vice-city-the-definitive-edition/3fb3d76b945ee5de8e91f0de9e93e67961465f41.jpg",
+      "data": "2026-12-19"
+    },
+    {
+      "nome": "Não é minha primeira vez",
+      "descricao": "Complete a missão \"Luz, Câmera, Sedução\" sem cair dos telhados.",
+      "icone": "/conquistas/grand-theft-auto-vice-city-the-definitive-edition/9dee58f415093d04e58314bcc64b3d2f0c7912da.jpg",
+      "data": "2026-12-19"
+    },
+    {
+      "nome": "A alma da festa",
+      "descricao": "Complete a missão \"Todos a bordo!\".",
+      "icone": "/conquistas/grand-theft-auto-vice-city-the-definitive-edition/306581f03a298fc8fd143ae6c6177a4e97eb68d3.jpg",
+      "data": "2026-12-19"
+    },
+    {
+      "nome": "Chofer",
+      "descricao": "Complete a missão \"Turnê de Publicidade\".",
+      "icone": "/conquistas/grand-theft-auto-vice-city-the-definitive-edition/b07706769488cf51f2f47940a2b64fe895a76ef6.jpg",
+      "data": "2026-12-19"
+    },
+    {
+      "nome": "Tommy \"Duas Rodas\"",
+      "descricao": "Complete a missão \"Moto Raptada\".",
+      "icone": "/conquistas/grand-theft-auto-vice-city-the-definitive-edition/7a41d07dbd3ce8bc62a0e1b1267bc1b4f5305e55.jpg",
+      "data": "2026-12-19"
+    },
+    {
+      "nome": "Magnata de Vice City",
+      "descricao": "Seja dono de 10 propriedades.",
+      "icone": "/conquistas/grand-theft-auto-vice-city-the-definitive-edition/f918e8a55ced2ae32089a7a45cf0a133f896f054.jpg",
+      "data": "2026-12-19"
+    },
+    {
+      "nome": "Grandes confusões de Little Havana",
+      "descricao": "Complete a missão \"Voodoo de Troia\".",
+      "icone": "/conquistas/grand-theft-auto-vice-city-the-definitive-edition/3eacd8bef1192ca58672e5863445a99b07aeaf8e.jpg",
+      "data": "2026-12-19"
+    },
+    {
+      "nome": "Assassino profissional",
+      "descricao": "Complete todas as missões de assassinato.",
+      "icone": "/conquistas/grand-theft-auto-vice-city-the-definitive-edition/213c268477f99f13b60e9d94d3729603fcb6a008.jpg",
+      "data": "2026-12-18"
+    },
+    {
+      "nome": "Dê um alô pro meu amiguinho",
+      "descricao": "Use a M4 para eliminar o Diaz na missão \"Retribuição\".",
+      "icone": "/conquistas/grand-theft-auto-vice-city-the-definitive-edition/028225d5964d3bab51928cb0f63c2752260ffff9.jpg",
+      "data": "2026-12-18"
+    },
+    {
+      "nome": "Só na embaixadinha",
+      "descricao": "Consiga uma pontuação de 5 fazendo embaixadinhas com a bola de praia.",
+      "icone": "/conquistas/grand-theft-auto-vice-city-the-definitive-edition/126bfd824adb57cf660735b3049bd5bd32dfb584.jpg",
+      "data": "2026-12-18"
+    },
+    {
+      "nome": "Conexão sul-americana",
+      "descricao": "Complete a missão \"Oferta e Demanda\".",
+      "icone": "/conquistas/grand-theft-auto-vice-city-the-definitive-edition/cce2e86920317241e22f0320e88e15c1c5ea7dfc.jpg",
+      "data": "2026-12-18"
+    },
+    {
+      "nome": "Picadinho",
+      "descricao": "Mate todos os NPCs hostis na missão \"Demolidor\" usando as hélices do helicóptero de controle remoto.",
+      "icone": "/conquistas/grand-theft-auto-vice-city-the-definitive-edition/bacbfc3fa1d4ad8f98c56686ad18efba7b3ab1ed.jpg",
+      "data": "2026-12-18"
+    },
+    {
+      "nome": "H2O de alta qualidade",
+      "descricao": "Apague 10 incêndios.",
+      "icone": "/conquistas/grand-theft-auto-vice-city-the-definitive-edition/724b78220d873ccac693560970269a43dd8c3c0b.jpg",
+      "data": "2026-12-17"
+    },
+    {
+      "nome": "Uma roda é melhor do que duas",
+      "descricao": "Faça uma empinada dianteira por 30 segundos.",
+      "icone": "/conquistas/grand-theft-auto-vice-city-the-definitive-edition/c29962ca8c731be87bbfd0de23abcc5f86c9a051.jpg",
+      "data": "2026-12-16"
+    },
+    {
+      "nome": "Alguém chamou a ambulância?",
+      "descricao": "Complete o nível 12 da missão de Paramédico.",
+      "icone": "/conquistas/grand-theft-auto-vice-city-the-definitive-edition/5dae47bb60c904cf5565fbb7bba9d6db78a701e0.jpg",
+      "data": "2026-12-16"
+    },
+    {
+      "nome": "Um taquinho não dói",
+      "descricao": "Mate o especulador imobiliário com um taco de golfe em \"Tacada de Sorte\".",
+      "icone": "/conquistas/grand-theft-auto-vice-city-the-definitive-edition/89dc3341f769af9622a2d665b5961de263827651.jpg",
+      "data": "2026-12-16"
+    },
+    {
+      "nome": "Conselheiro jurídico",
+      "descricao": "Complete a missão \"Motim\".",
+      "icone": "/conquistas/grand-theft-auto-vice-city-the-definitive-edition/d83c68fc759857a6fe7b011b163a6989b8898c4e.jpg",
+      "data": "2026-12-16"
+    },
+    {
+      "nome": "Do ponto A ao ponto B",
+      "descricao": "Faça a viagem de 25 passageiros com o táxi.",
+      "icone": "/conquistas/grand-theft-auto-vice-city-the-definitive-edition/e5186a7806c4febb00f5767806b1491b7b9324eb.jpg",
+      "data": "2026-12-16"
+    },
+    {
+      "nome": "Molhando as mãos",
+      "descricao": "Use um suborno de polícia para reduzir seu nível de procurado.",
+      "icone": "/conquistas/grand-theft-auto-vice-city-the-definitive-edition/5fc571873b986b628b0e37a1d1d38c24bc345c67.jpg",
+      "data": "2026-12-16"
+    }
+  ],
+  "portal": [
+    {
+      "nome": "Aperture Science",
+      "descricao": "Consiga medalhas de ouro em todos os desafios de Portal.",
+      "icone": "/conquistas/portal/portal_get_allgold.jpg",
+      "data": "2020-07-07"
+    },
+    {
+      "nome": "Física Quântica",
+      "descricao": "Consiga medalhas de prata em todos os desafios de Portal.",
+      "icone": "/conquistas/portal/portal_get_allsilver.jpg",
+      "data": "2020-07-06"
+    },
+    {
+      "nome": "Ciência Básica",
+      "descricao": "Consiga medalhas de bronze em todos os desafios de Portal.",
+      "icone": "/conquistas/portal/portal_get_allbronze.jpg",
+      "data": "2020-07-06"
+    },
+    {
+      "nome": "Super Bolo de Baunilha",
+      "descricao": "Complete todos os seis mapas avançados de Portal.",
+      "icone": "/conquistas/portal/portal_beat_6advancedmaps.jpg",
+      "data": "2020-07-05"
+    },
+    {
+      "nome": "Bolo de Frutas",
+      "descricao": "Complete quatro mapas avançados de Portal.",
+      "icone": "/conquistas/portal/portal_beat_4advancedmaps.jpg",
+      "data": "2020-07-05"
+    },
+    {
+      "nome": "Transmissão Recebida",
+      "descricao": "..?",
+      "icone": "/conquistas/portal/cfc27e918907ca28d9a4b77f7f4537cf52b4bfa2.jpg",
+      "data": "2020-07-05"
+    },
+    {
+      "nome": "Aversão a Câmeras",
+      "descricao": "Retire câmeras de segurança das paredes.",
+      "icone": "/conquistas/portal/portal_detach_all_cameras.jpg",
+      "data": "2020-07-04"
+    },
+    {
+      "nome": "Velocidade Terminal",
+      "descricao": "Caia 9.150 metros.",
+      "icone": "/conquistas/portal/portal_infinitefall.jpg",
+      "data": "2020-07-04"
+    },
+    {
+      "nome": "Ao Infinito, e Além!",
+      "descricao": "Pule 91,5 metros.",
+      "icone": "/conquistas/portal/portal_longjump.jpg",
+      "data": "2020-07-04"
+    },
+    {
+      "nome": "Bolinho",
+      "descricao": "Complete dois mapas avançados de Portal.",
+      "icone": "/conquistas/portal/portal_beat_2advancedmaps.jpg",
+      "data": "2020-06-28"
+    },
+    {
+      "nome": "Coração Partido",
+      "descricao": "Termine Portal.",
+      "icone": "/conquistas/portal/portal_beat_game.jpg",
+      "data": "2020-06-28"
+    },
+    {
+      "nome": "Festeira",
+      "descricao": "Tome a decisão correta em relação à posição de escolta para a festa.",
+      "icone": "/conquistas/portal/portal_escape_testchambers.jpg",
+      "data": "2020-06-27"
+    },
+    {
+      "nome": "Fratricídio",
+      "descricao": "Faça o que for necessário para sobreviver.",
+      "icone": "/conquistas/portal/portal_kill_companioncube.jpg",
+      "data": "2020-06-27"
+    },
+    {
+      "nome": "Fogo Amigo",
+      "descricao": "Derrube uma torreta com outra torreta.",
+      "icone": "/conquistas/portal/portal_hit_turret_with_turret.jpg",
+      "data": "2020-06-27"
+    },
+    {
+      "nome": "Rata de Laboratório",
+      "descricao": "Adquira o Dispositivo Portátil de Portais da Aperture Science completo.",
+      "icone": "/conquistas/portal/portal_getportalguns.jpg",
+      "data": "2020-06-27"
+    }
+  ],
+  "deliver-us-mars": [
+    {
+      "nome": "Gibiteca ambulante",
+      "descricao": "Coletou todas as revistas em quadrinhos.",
+      "icone": "/conquistas/deliver-us-mars/fe38131e0743325ccccdf82f66d68a4a26088968.jpg",
+      "data": "2025-01-31"
+    },
+    {
+      "nome": "A curiosidade não matou o gato",
+      "descricao": "Completou todos os oito arquivos.",
+      "icone": "/conquistas/deliver-us-mars/f77f80fc91a8fd21b88d5083a54a2f5a1167ae3b.jpg",
+      "data": "2025-01-31"
+    },
+    {
+      "nome": "Cronista",
+      "descricao": "Analisou todos os objetos de interesse.",
+      "icone": "/conquistas/deliver-us-mars/acaaf2653ea3a837e9fb482a490f47775aa4f403.jpg",
+      "data": "2025-01-31"
+    },
+    {
+      "nome": "Reflexos em dia",
+      "descricao": "Passou pelas Câmaras Tesla sem sofrer dano.",
+      "icone": "/conquistas/deliver-us-mars/70cb9286f1f9f5a369e85511aed80b3cf0115644.jpg",
+      "data": "2025-01-31"
+    },
+    {
+      "nome": "Sopa de letrinhas",
+      "descricao": "Leu todos os AstroPapos.",
+      "icone": "/conquistas/deliver-us-mars/baf838434ac08e9ef8e7225c2902938e56699802.jpg",
+      "data": "2025-01-31"
+    },
+    {
+      "nome": "Simulacro",
+      "descricao": "Eles conseguiram mesmo integrar o domo todo.",
+      "icone": "/conquistas/deliver-us-mars/550ae769b7d47f0f2f9ea3b814d5593546bc41ed.jpg",
+      "data": "2025-01-31"
+    },
+    {
+      "nome": "Quando a pilha acaba e a escuridão chega",
+      "descricao": "Encontrou todos os rovers da NASA no Planeta Vermelho!",
+      "icone": "/conquistas/deliver-us-mars/08769bf8dc58fc86d204fbb32fdfd6274bd20144.jpg",
+      "data": "2025-01-31"
+    },
+    {
+      "nome": "Shai-Hulud?",
+      "descricao": "Você viu um verme gigante? Aqui em Marte? Você deve estar imaginando coisas...",
+      "icone": "/conquistas/deliver-us-mars/d3481c0739303bd875e0444d72a7799cca7283d2.jpg",
+      "data": "2025-01-31"
+    },
+    {
+      "nome": "O desenrolar da história...",
+      "descricao": "Completou quatro arquivos.",
+      "icone": "/conquistas/deliver-us-mars/30163215a5efe69483df9781b09b4aa30bacfc25.jpg",
+      "data": "2025-01-31"
+    },
+    {
+      "nome": "ACE e AYLA – Feitos um para o outro",
+      "descricao": "ACE e AYLA são bons amigos há anos, mas têm medo de sincronizar e estragar a amizade.",
+      "icone": "/conquistas/deliver-us-mars/8fb1f7b72e6b888d6cc332c24928693d3297e881.jpg",
+      "data": "2025-01-31"
+    },
+    {
+      "nome": "Pé na tábua",
+      "descricao": "Cruzou as planícies gélidas e entrou em Odum em menos de 3 minutos e 15 segundos após sondar a base.",
+      "icone": "/conquistas/deliver-us-mars/a4f226ffe19d02928685638879f326fe8e934df4.jpg",
+      "data": "2025-01-31"
+    },
+    {
+      "nome": "A Turma",
+      "descricao": "Parece que esse tal de Leander gostava mesmo de sua antiga equipe lá na Terra.",
+      "icone": "/conquistas/deliver-us-mars/ccb514adba604ea8689276091312d6611b2a6288.jpg",
+      "data": "2025-01-29"
+    },
+    {
+      "nome": "Pegando um cineminha",
+      "descricao": "Assistiu a todos os hologramas.",
+      "icone": "/conquistas/deliver-us-mars/2478b1552cda04df1e97b17219a282969d2c0c75.jpg",
+      "data": "2025-01-29"
+    },
+    {
+      "nome": "As peças estão se encaixando",
+      "descricao": "Completou seu primeiro arquivo.",
+      "icone": "/conquistas/deliver-us-mars/5d17a37626735e8745b98bd964d4f67048b95a7c.jpg",
+      "data": "2025-01-29"
+    },
+    {
+      "nome": "A Kat sempre cai de pé",
+      "descricao": "Chegou ao elevador inferior em Herschel em menos de 2 minutos após sondar a pedreira.",
+      "icone": "/conquistas/deliver-us-mars/55d7218736438e1cce1fa8166e93b2b941515807.jpg",
+      "data": "2025-01-29"
+    },
+    {
+      "nome": "Nota 10 em atividades extraveiculares",
+      "descricao": "Desconectou o propulsor e voltou em menos de 3 minutos e 35 segundos depois de sair da eclusa de ar.",
+      "icone": "/conquistas/deliver-us-mars/e9d3c11d35d08e02d9d9767eb6e8dde12c39ec66.jpg",
+      "data": "2025-01-28"
+    },
+    {
+      "nome": "Quem espera cinco minutos? Sério.",
+      "descricao": "Tá, você conseguiu essa conquista. Que seja.",
+      "icone": "/conquistas/deliver-us-mars/8a953fe360361211b953f190c5e71662f9aa4b8d.jpg",
+      "data": "2025-01-28"
+    },
+    {
+      "nome": "Marte em mãos",
+      "descricao": "Levou seu pai e as ARCAs de volta para casa. ",
+      "icone": "/conquistas/deliver-us-mars/76645a2b630fdccddbe1f412095f98eb53290153.jpg",
+      "data": "2025-01-28"
+    },
+    {
+      "nome": "Desejos e necessidades",
+      "descricao": "Localizou a instalação de Unison e seu pai, opôs-se às reais intenções dele e capturou a ARCA Vita.",
+      "icone": "/conquistas/deliver-us-mars/815b34fc3e174adfb541f9f6dc1e811ea0931bf3.jpg",
+      "data": "2025-01-28"
+    },
+    {
+      "nome": "Tempos difíceis",
+      "descricao": "Reconectou as ARCAs, achou a última mensagem de seu pai e abandonou a Missão Opera para encontrá-lo.",
+      "icone": "/conquistas/deliver-us-mars/73abc25f50790a5d4ed968d60635b1568d10c5aa.jpg",
+      "data": "2025-01-28"
+    },
+    {
+      "nome": "À maneira dos animais",
+      "descricao": "Desvendou o terrível destino do Outward e viu sua única chance de voltar para casa evaporar.",
+      "icone": "/conquistas/deliver-us-mars/4ba36f3f2f217db588421c575ba0ebe00046b43e.jpg",
+      "data": "2025-01-28"
+    },
+    {
+      "nome": "Nem coelhos, nem abelhas",
+      "descricao": "Descobriu a decepcionante verdade sobre o sinal de vida de Odum e os maiores defeitos do seu pai.",
+      "icone": "/conquistas/deliver-us-mars/cf185aa45af9cf845ed67bd3e0329acd95fdaf2e.jpg",
+      "data": "2025-01-26"
+    },
+    {
+      "nome": "O sonho dessas pessoas",
+      "descricao": "Descobriu a principal tecnologia na ARCA Habitas e o objetivo secreto da Missão Opera.",
+      "icone": "/conquistas/deliver-us-mars/c0b60b2d4a27348cfd99373b36eb3eeeb619aa26.jpg",
+      "data": "2025-01-26"
+    },
+    {
+      "nome": "Um bom lugar para se viver",
+      "descricao": "Adquiriu um rover e uma nova perspectiva sobre seu pai.",
+      "icone": "/conquistas/deliver-us-mars/9f7002cf8a161f68f9f446a2caf6f6cacc9272c0.jpg",
+      "data": "2025-01-26"
+    },
+    {
+      "nome": "Ler é vida",
+      "descricao": "Leu seu primeiro AstroPapo.",
+      "icone": "/conquistas/deliver-us-mars/579fb464c7271b3b6c6e2b755ffe026313172f30.jpg",
+      "data": "2025-01-26"
+    },
+    {
+      "nome": "A coleção está só começando",
+      "descricao": "Encontrou sua primeira revista em quadrinhos.",
+      "icone": "/conquistas/deliver-us-mars/69a03b67e6e6331c976022f57a196e03118d0705.jpg",
+      "data": "2025-01-26"
+    },
+    {
+      "nome": "À beira do precipício",
+      "descricao": "Assumiu o controle da ARCA Labos e chegou à superfície de Marte. Sozinha.",
+      "icone": "/conquistas/deliver-us-mars/1f1fe54b3701424b4395c8b00da736a0d1aff832.jpg",
+      "data": "2025-01-26"
+    },
+    {
+      "nome": "Só uma olhadinha",
+      "descricao": "Assistiu ao primeiro holograma.",
+      "icone": "/conquistas/deliver-us-mars/e1b65a829e2f17a7364ddc3aea3766343bd916a3.jpg",
+      "data": "2025-01-25"
+    },
+    {
+      "nome": "Quer viajar pro espaço?",
+      "descricao": "Viajou no espaço-tempo para chegar ao seu destino.",
+      "icone": "/conquistas/deliver-us-mars/c53b6ad1763357931604e239c50ef8bcca3dbf73.jpg",
+      "data": "2025-01-25"
+    },
+    {
+      "nome": "Pegando o jeito",
+      "descricao": "Ganhou um distintivo de escalada e consegue fugir de qualquer enrascada.",
+      "icone": "/conquistas/deliver-us-mars/6a5466dd096185e4b55be6257825fd1ee5a8ab58.jpg",
+      "data": "2025-01-25"
+    },
+    {
+      "nome": "Ursinho Lunar",
+      "descricao": "O Zephyr-III decolou em segurança. A Missão Opera segue firme e forte!",
+      "icone": "/conquistas/deliver-us-mars/ccd0073b63ac8c50e8d3faa7e9f417f94a181467.jpg",
+      "data": "2025-01-23"
+    },
+    {
+      "nome": "É melhor eu anotar isso",
+      "descricao": "Pegou o primeiro analisável.",
+      "icone": "/conquistas/deliver-us-mars/b4f9e58590445bcb5a5df5869faa42aa96fd58d1.jpg",
+      "data": "2025-01-23"
+    },
+    {
+      "nome": "O lar é...",
+      "descricao": "Viu seu pai partir sem você.",
+      "icone": "/conquistas/deliver-us-mars/37ff26dbf66d820f84273b1eee0d390d1cb29606.jpg",
+      "data": "2025-01-23"
+    }
+  ],
+  "braveland": [
+    {
+      "nome": "Juggernaut",
+      "descricao": "The best equipment of all four types on.",
+      "icone": "/conquistas/braveland/21cc1e38177fdd58cb21c1e59f4db5f69d9e3572.jpg",
+      "data": "2019-02-11"
+    },
+    {
+      "nome": "Treasure Hunter",
+      "descricao": "Three treasure chests collected.",
+      "icone": "/conquistas/braveland/919f917353d5886f530d6060248dd68fecfc2f72.jpg",
+      "data": "2019-02-11"
+    },
+    {
+      "nome": "Defender",
+      "descricao": "Defense spell used 10 times.",
+      "icone": "/conquistas/braveland/b8986a2fd887e67821cf0bfd16a1b38e9929746a.jpg",
+      "data": "2019-02-11"
+    },
+    {
+      "nome": "War and Peace",
+      "descricao": "Sigurd defeated.",
+      "icone": "/conquistas/braveland/3bb2e726896bccbce64e96926382c48bf982eabf.jpg",
+      "data": "2019-02-09"
+    },
+    {
+      "nome": "Champion",
+      "descricao": "Game completed without using the easy level of difficulty.",
+      "icone": "/conquistas/braveland/45b1c0f69afc30851c1fc2953c80bcebf7058eb3.jpg",
+      "data": "2019-02-09"
+    },
+    {
+      "nome": "Legend",
+      "descricao": "Game completed using only the hard level of difficulty.",
+      "icone": "/conquistas/braveland/9ca024e414c78bda40770f6842d758ceb34078c5.jpg",
+      "data": "2019-02-09"
+    },
+    {
+      "nome": "To Arms!",
+      "descricao": "100 units encouraged.",
+      "icone": "/conquistas/braveland/ecd7f098ba8f092769ad9d0481823d66d1c37239.jpg",
+      "data": "2019-02-09"
+    },
+    {
+      "nome": "Professor",
+      "descricao": "All warrior abilities learned.",
+      "icone": "/conquistas/braveland/9f06d11f5772bc09e1deb4aaa4544539eda60575.jpg",
+      "data": "2019-02-09"
+    },
+    {
+      "nome": "Firebender",
+      "descricao": "Rain of Fire spell learned.",
+      "icone": "/conquistas/braveland/a8da54355a36829fcfffbf8e24b789f700a73ee1.jpg",
+      "data": "2019-02-09"
+    },
+    {
+      "nome": "Equipped",
+      "descricao": "All four equipment items on.",
+      "icone": "/conquistas/braveland/99cbf5fd94f5d10b19d289098f8f9c1a6a4650ae.jpg",
+      "data": "2019-02-09"
+    },
+    {
+      "nome": "Woe from Wit",
+      "descricao": "Arakin defeated.",
+      "icone": "/conquistas/braveland/f9df5086320a09aa253908e22dd0eb9b1805d7ff.jpg",
+      "data": "2019-02-09"
+    },
+    {
+      "nome": "Lucky",
+      "descricao": "Treasure chest collected.",
+      "icone": "/conquistas/braveland/754416166c9bd7249b7ed81445441f4fa4611c33.jpg",
+      "data": "2019-02-08"
+    },
+    {
+      "nome": "Burn Heretic!",
+      "descricao": "1000 damage inflicted to the enemies with Fire Arrow.",
+      "icone": "/conquistas/braveland/eefca36a606ac5800fa4211b10940f0fbd75d5b1.jpg",
+      "data": "2019-02-08"
+    },
+    {
+      "nome": "Faster Than The Wind",
+      "descricao": "Acceleration spell used 10 times.",
+      "icone": "/conquistas/braveland/9682c8bacf05282ee139e30f35dea26792f1b176.jpg",
+      "data": "2019-02-08"
+    },
+    {
+      "nome": "New Horizons",
+      "descricao": "Page on Facebook or Twitter visited.",
+      "icone": "/conquistas/braveland/c8dc4cf86dec6af05ef0a2bfe686491167aaa6de.jpg",
+      "data": "2019-02-08"
+    },
+    {
+      "nome": "Crime and Punishment",
+      "descricao": "Fromm defeated.",
+      "icone": "/conquistas/braveland/c1fa67ecf89226ea0cb2a74b509c7cb7ae0a499b.jpg",
+      "data": "2019-02-08"
+    },
+    {
+      "nome": "Shopping",
+      "descricao": "Equipment item on.",
+      "icone": "/conquistas/braveland/3a399d306eb6639e54fd7625740b5d5a4c9bc5f8.jpg",
+      "data": "2019-02-08"
+    },
+    {
+      "nome": "Bachelor",
+      "descricao": "Two warrior abilities learned.",
+      "icone": "/conquistas/braveland/db510d45ff4608b32cdbb6226483cef16302daf7.jpg",
+      "data": "2019-02-08"
+    },
+    {
+      "nome": "Student",
+      "descricao": "Warrior ability learned.",
+      "icone": "/conquistas/braveland/fd087212bfc132fd2c7d6eb2927135794a63d7f0.jpg",
+      "data": "2019-02-08"
+    },
+    {
+      "nome": "Flawless Victory",
+      "descricao": "You defeated the army without losing a single warrior.",
+      "icone": "/conquistas/braveland/068f5535959b7da5fdc6c65ae30be296454d15b2.jpg",
+      "data": "2019-02-08"
+    },
+    {
+      "nome": "First Follower",
+      "descricao": "Peasants have joined you.",
+      "icone": "/conquistas/braveland/1c56c2ad933b2835d3a17aedd0e9778e960d5c37.jpg",
+      "data": "2019-02-08"
+    }
+  ],
+  "iron-snout": [
+    {
+      "nome": "10000 Total Kills",
+      "descricao": "Kill 10000 wolves",
+      "icone": "/conquistas/iron-snout/7f4ff56b9ebf348dcca3100eb2bac87f3dd93e4a.jpg",
+      "data": "2019-10-24"
+    },
+    {
+      "nome": "Many Punch Pig",
+      "descricao": "Hit enemies 25000 times",
+      "icone": "/conquistas/iron-snout/634f80bf924627cd33e09777c04e0b8035fd2567.jpg",
+      "data": "2019-10-16"
+    },
+    {
+      "nome": "5000 Total Kills",
+      "descricao": "Kill 5000 wolves",
+      "icone": "/conquistas/iron-snout/dbffcc376ada5d876c8895abf3bfdba63513c3bd.jpg",
+      "data": "2019-02-12"
+    },
+    {
+      "nome": "Beat 150",
+      "descricao": "Beat 150 wolves in a single fight",
+      "icone": "/conquistas/iron-snout/087b74c21b4c8ecff4b1188a91a61ad67bf5af7a.jpg",
+      "data": "2019-02-12"
+    },
+    {
+      "nome": "Beat 200",
+      "descricao": "Beat 200 enemies in a single fight",
+      "icone": "/conquistas/iron-snout/3f1d5f75b0e2c9a43356752475ab627b5efbdadd.jpg",
+      "data": "2019-02-12"
+    },
+    {
+      "nome": "Head Juggler",
+      "descricao": "Knock off 100 heads ",
+      "icone": "/conquistas/iron-snout/927c45518a69a31b6ede3b603fa6b3e936420940.jpg",
+      "data": "2019-02-12"
+    },
+    {
+      "nome": "Save the Forest",
+      "descricao": "Kill 100 chainsaw wolves",
+      "icone": "/conquistas/iron-snout/4f6d77f83ebfc7996c4ed41612cbe6d450b301f0.jpg",
+      "data": "2019-02-12"
+    },
+    {
+      "nome": "Light Up the Level",
+      "descricao": "Activate both lamps during a fight",
+      "icone": "/conquistas/iron-snout/da8871a77c570c8b6f0ce551978fd8c56ee81389.jpg",
+      "data": "2019-02-12"
+    },
+    {
+      "nome": "Pig still in the City",
+      "descricao": "Beat 100 enemies in a single city fight",
+      "icone": "/conquistas/iron-snout/43cbe6988ac6d2cae2065b0c57ef17eabc200b92.jpg",
+      "data": "2019-02-12"
+    },
+    {
+      "nome": "Hardest Bacon to Chew",
+      "descricao": "Kill 50 enemies in 1HP mode",
+      "icone": "/conquistas/iron-snout/624d867473cd864f8786fb77e3538a0ac6657de3.jpg",
+      "data": "2019-02-12"
+    },
+    {
+      "nome": "Shields Won't Help You",
+      "descricao": "Knock enemy shield over the fence",
+      "icone": "/conquistas/iron-snout/7d2db8ee6754c907bf9cc38cda8d59c3615c12cc.jpg",
+      "data": "2019-02-12"
+    },
+    {
+      "nome": "Curious Piglet",
+      "descricao": "Click on a banner in the main screen",
+      "icone": "/conquistas/iron-snout/79fd8cd24b4d9a626dc5a82613c44ab43b3530c6.jpg",
+      "data": "2019-02-12"
+    },
+    {
+      "nome": "Hard Bacon to Chew",
+      "descricao": "Kill 25 enemies in 1HP mode",
+      "icone": "/conquistas/iron-snout/6881f8de13a7c1b3d526fd0654b09b3c52def95a.jpg",
+      "data": "2019-02-12"
+    },
+    {
+      "nome": "Gotta Catch 'Em All",
+      "descricao": "Kill a poke-wolf with his pokeball",
+      "icone": "/conquistas/iron-snout/6babe6c6ac8227d51011582f4fbcd37a6c02bba3.jpg",
+      "data": "2019-02-11"
+    },
+    {
+      "nome": "They Came in Like a Wrecking Ball",
+      "descricao": "Knock 3 wolves off their wrecking balls in one game",
+      "icone": "/conquistas/iron-snout/14c4bafa09ae7a0b0e84d3f81afd3b335b3a1a6a.jpg",
+      "data": "2019-02-11"
+    },
+    {
+      "nome": "Hairdressing ",
+      "descricao": "Kill an enemy with a wig",
+      "icone": "/conquistas/iron-snout/737c719bc90a7cb4b718dbcdbd08d608ef99269d.jpg",
+      "data": "2019-02-11"
+    },
+    {
+      "nome": "Master of Weapons",
+      "descricao": "Get 250 kills with weapons",
+      "icone": "/conquistas/iron-snout/5edb784363bae17634171f98d353fad60e6ae898.jpg",
+      "data": "2019-02-11"
+    },
+    {
+      "nome": "Rain of Hooves",
+      "descricao": "Get an epic 50 hit combo",
+      "icone": "/conquistas/iron-snout/b5e6e572d39397c0dfeadd97dd7cf2a8dece3cec.jpg",
+      "data": "2019-02-11"
+    },
+    {
+      "nome": "No Skating!",
+      "descricao": "Strike skateboarder with his board",
+      "icone": "/conquistas/iron-snout/bcf98737dafd2f0c326e05ce7122d2731f003573.jpg",
+      "data": "2019-02-11"
+    },
+    {
+      "nome": "Beat 100",
+      "descricao": "Beat 100 wolves in a single fight",
+      "icone": "/conquistas/iron-snout/0ad1d96a5149179c8ee307eae2e90079490dd1c5.jpg",
+      "data": "2019-02-11"
+    },
+    {
+      "nome": "Balloon Popper",
+      "descricao": "Pop tutorial balloons in less than 5 seconds",
+      "icone": "/conquistas/iron-snout/ff5fa649eb9a679da5873b90f74b5cd92c86cec5.jpg",
+      "data": "2019-02-11"
+    },
+    {
+      "nome": "Granny Slaughter",
+      "descricao": "Kill 100 granny wolves",
+      "icone": "/conquistas/iron-snout/fc2d370e61f58c67b38fe17ce5c41d55d106b565.jpg",
+      "data": "2019-02-11"
+    },
+    {
+      "nome": "Sticky Hooves",
+      "descricao": "Catch 500 items",
+      "icone": "/conquistas/iron-snout/791bd5a492c98431bd3886986666d1a108fe3710.jpg",
+      "data": "2019-02-11"
+    },
+    {
+      "nome": "Flexible Bacon",
+      "descricao": "Dodge 100 projectiles",
+      "icone": "/conquistas/iron-snout/b61e7cd195815b686f8f5521cd560ebcafdd4b83.jpg",
+      "data": "2019-02-11"
+    },
+    {
+      "nome": "1000 Total Kills",
+      "descricao": "Kill 1000 wolves",
+      "icone": "/conquistas/iron-snout/d6e3b277f68e134deae634eae95fe69906202d2c.jpg",
+      "data": "2019-02-11"
+    },
+    {
+      "nome": "Mad Hatter",
+      "descricao": "Kill 50 enemies with hats ",
+      "icone": "/conquistas/iron-snout/68ea8fe3e4b5943a2c17bee4cb9f8fc76ac81c99.jpg",
+      "data": "2019-02-11"
+    },
+    {
+      "nome": "Stop Jumping Around",
+      "descricao": "Kill 100 pogo wolves",
+      "icone": "/conquistas/iron-snout/b751112717d87327bf32801f838505ed5a0822cc.jpg",
+      "data": "2019-02-11"
+    },
+    {
+      "nome": "Strike Out",
+      "descricao": "Deflect 100 projectiles",
+      "icone": "/conquistas/iron-snout/a129558ade0fc321724d0f00d3d6f6026369b547.jpg",
+      "data": "2019-02-11"
+    },
+    {
+      "nome": "Rocket Wolf Killer",
+      "descricao": "Kill 100 rocket-riding wolves",
+      "icone": "/conquistas/iron-snout/f8706fb8740e42faf89caffbfed4df9f682a1ccd.jpg",
+      "data": "2019-02-11"
+    },
+    {
+      "nome": "Beat 50",
+      "descricao": "Beat 50 wolves in a single fight",
+      "icone": "/conquistas/iron-snout/751917d40ccfa2420af2588845f7f3f8a6113b8e.jpg",
+      "data": "2019-02-11"
+    },
+    {
+      "nome": "Pig in the City",
+      "descricao": "Beat 50 enemies in a single city fight",
+      "icone": "/conquistas/iron-snout/d2c116c56bebb2d8c6f6361b624fa02c73797449.jpg",
+      "data": "2019-02-11"
+    },
+    {
+      "nome": "Rockets Kill",
+      "descricao": "Kill 100 wolves by knocking them to rockets",
+      "icone": "/conquistas/iron-snout/cbab751899c3701e99c65f1738dea4045d6c4460.jpg",
+      "data": "2019-02-11"
+    },
+    {
+      "nome": "BeckHAM",
+      "descricao": "Kick the same head twice",
+      "icone": "/conquistas/iron-snout/d007d99fcb02845c514858b48c3207bad3d23fb0.jpg",
+      "data": "2019-02-11"
+    },
+    {
+      "nome": "Rocket Bender",
+      "descricao": "Kill an enemy with stray rocket",
+      "icone": "/conquistas/iron-snout/8089eec62866d6a143d81636f8606d557af68ea7.jpg",
+      "data": "2019-02-11"
+    },
+    {
+      "nome": "Forbidden Love",
+      "descricao": "Get humped by a mini-wolf",
+      "icone": "/conquistas/iron-snout/42ac272bea42874f8c409f1ff46ee165ece14401.jpg",
+      "data": "2019-02-11"
+    },
+    {
+      "nome": "Fashion Police",
+      "descricao": "Put a basket hat on a wolf",
+      "icone": "/conquistas/iron-snout/7b094f2efb5404bb969512d3e4cd917621583e39.jpg",
+      "data": "2019-02-11"
+    },
+    {
+      "nome": "Wolf Skewer",
+      "descricao": "Impale an enemy with tree branch",
+      "icone": "/conquistas/iron-snout/0c255e7dcf45d433b1a8417a6d725a9d195f15c5.jpg",
+      "data": "2019-02-11"
+    }
+  ],
+  "polygoneer": [
+    {
+      "nome": "Level 4 50k points",
+      "descricao": "Get 50k points on the level 4",
+      "icone": "/conquistas/polygoneer/32e35b8a361f4d78cdc7c7e6902b2b10f24e0a43.jpg",
+      "data": "2019-08-03"
+    },
+    {
+      "nome": "Level 5 50k points",
+      "descricao": "Get 50k points on the level 5",
+      "icone": "/conquistas/polygoneer/c60db291716b550960d0e4eb73eb9357740b18d9.jpg",
+      "data": "2019-08-03"
+    },
+    {
+      "nome": "Level 5 60 seconds",
+      "descricao": "Survive 60 seconds on the level 5",
+      "icone": "/conquistas/polygoneer/4fce0ad61783ff1bc5634e6b41c0a1c0e8231fa5.jpg",
+      "data": "2019-08-03"
+    },
+    {
+      "nome": "HELL",
+      "descricao": "Unlock the bonus \"hell\" level",
+      "icone": "/conquistas/polygoneer/ec79817ec0a8f7dd9caa656a792989ecfb6036b2.jpg",
+      "data": "2019-08-03"
+    },
+    {
+      "nome": "Level 5 30 seconds",
+      "descricao": "Survive 30 seconds on the level 5 ",
+      "icone": "/conquistas/polygoneer/6b99a8d375cff355c113e863af5309bfc2c5bbea.jpg",
+      "data": "2019-08-03"
+    },
+    {
+      "nome": "Level 5 5x combo",
+      "descricao": "Get a 5x combo on the level 5",
+      "icone": "/conquistas/polygoneer/278c2c2800a14e75ff88166196b70496d82e4d62.jpg",
+      "data": "2019-08-03"
+    },
+    {
+      "nome": "Level 5 15 seconds",
+      "descricao": "Survive 15 seconds on the level 5",
+      "icone": "/conquistas/polygoneer/f330c85cdb7ce5c018060fa81691bfc2f395e5cd.jpg",
+      "data": "2019-08-03"
+    },
+    {
+      "nome": "Level 5 3x combo",
+      "descricao": "Get a 3x combo on the level 5 ",
+      "icone": "/conquistas/polygoneer/abf3033ec5c223113ed6841fc8f54b08955b27c7.jpg",
+      "data": "2019-08-03"
+    },
+    {
+      "nome": "Level 4 60 seconds",
+      "descricao": "Survive 60 seconds on the level 4",
+      "icone": "/conquistas/polygoneer/a061c7932b82f14b77b42ad36586c68fd47355f1.jpg",
+      "data": "2019-08-03"
+    },
+    {
+      "nome": "Level 4 30 seconds",
+      "descricao": "Survive 30 seconds on the level 4",
+      "icone": "/conquistas/polygoneer/fb1e8dd56380df118e848c8a3ae307c4b032e363.jpg",
+      "data": "2019-08-03"
+    },
+    {
+      "nome": "Unlock level 5",
+      "descricao": "Unlock the level 5 ",
+      "icone": "/conquistas/polygoneer/5e29315546b537f312570aedea85a479311e96d2.jpg",
+      "data": "2019-08-03"
+    },
+    {
+      "nome": "Level 4 5x combo",
+      "descricao": "Get a 5x combo on the level 4",
+      "icone": "/conquistas/polygoneer/585dda3bcf76a799762cfc069d9229bf0047eb7b.jpg",
+      "data": "2019-08-03"
+    },
+    {
+      "nome": "Level 4 15 seconds",
+      "descricao": "Survive 15 seconds on the level 4",
+      "icone": "/conquistas/polygoneer/93d64a31bf09868488a6298fd84055fd1c80c1de.jpg",
+      "data": "2019-08-03"
+    },
+    {
+      "nome": "Level 4 3x combo",
+      "descricao": "Get a 3x combo on the level 4",
+      "icone": "/conquistas/polygoneer/6c0157221224194f601b55de2cc06632ecabed0b.jpg",
+      "data": "2019-08-03"
+    },
+    {
+      "nome": "Level 3 50k points",
+      "descricao": "Get 50k points on the level 3",
+      "icone": "/conquistas/polygoneer/278c2c2800a14e75ff88166196b70496d82e4d62.jpg",
+      "data": "2019-08-03"
+    },
+    {
+      "nome": "Level 3 60 seconds",
+      "descricao": "Survive 60 seconds on the level 3",
+      "icone": "/conquistas/polygoneer/e022b341684de9b25bfef7038fd2b3aef913b63e.jpg",
+      "data": "2019-08-03"
+    },
+    {
+      "nome": "Level 3 30 seconds",
+      "descricao": "Survive 30 seconds on the level 3",
+      "icone": "/conquistas/polygoneer/edcc5858166fbddc7e5aab09b5e3ce0a56d77d30.jpg",
+      "data": "2019-08-03"
+    },
+    {
+      "nome": "Unlock level 4",
+      "descricao": "Unlock the level 4",
+      "icone": "/conquistas/polygoneer/b6decef555854fab2356a1e592ce6bc8901c6109.jpg",
+      "data": "2019-08-03"
+    },
+    {
+      "nome": "Level 3 5x combo",
+      "descricao": "Get a 5x combo on the level 3",
+      "icone": "/conquistas/polygoneer/a828c87b30d29fb750dbf2be9da6c06136d6ed2e.jpg",
+      "data": "2019-08-03"
+    },
+    {
+      "nome": "Level 3 15 seconds",
+      "descricao": "Survive 15 seconds on the level 3",
+      "icone": "/conquistas/polygoneer/a061c7932b82f14b77b42ad36586c68fd47355f1.jpg",
+      "data": "2019-08-03"
+    },
+    {
+      "nome": "Level 3 3x combo",
+      "descricao": "Get a 3x combo on the level 3",
+      "icone": "/conquistas/polygoneer/be6890f62c641d654af5be94d07a24cb8770ffff.jpg",
+      "data": "2019-08-03"
+    },
+    {
+      "nome": "Level 2 50k points",
+      "descricao": "Get 50k points on the level 2",
+      "icone": "/conquistas/polygoneer/b6e3ff0a785224d5e95f966296b0fb60e4102843.jpg",
+      "data": "2019-08-03"
+    },
+    {
+      "nome": "Level 2 5x combo",
+      "descricao": "Get a 5x combo on the level 2",
+      "icone": "/conquistas/polygoneer/e81e78bd899f0dc9dbbc1a8b4648844e1b4cdda0.jpg",
+      "data": "2019-08-03"
+    },
+    {
+      "nome": "Level 2 60 seconds",
+      "descricao": "Survive 60 seconds on the level 2",
+      "icone": "/conquistas/polygoneer/e874662db3a6b4db7f59a0f63c62ae767c7744d5.jpg",
+      "data": "2019-08-03"
+    },
+    {
+      "nome": "Level 2 3x combo",
+      "descricao": "Get a 3x combo on the level 2",
+      "icone": "/conquistas/polygoneer/5e29315546b537f312570aedea85a479311e96d2.jpg",
+      "data": "2019-08-03"
+    },
+    {
+      "nome": "Level 2 30 seconds",
+      "descricao": "Survive 30 seconds on the level 2",
+      "icone": "/conquistas/polygoneer/d712fa5d779934b1fb2185bc2cd352a7561a0a6b.jpg",
+      "data": "2019-08-03"
+    },
+    {
+      "nome": "Unlock level 3",
+      "descricao": "Unlock the level 3",
+      "icone": "/conquistas/polygoneer/6f4c1271ce22c13b35d87ab2b1528559145f0925.jpg",
+      "data": "2019-08-03"
+    },
+    {
+      "nome": "Level 2 15 seconds",
+      "descricao": "Survive 15 seconds on the level 2",
+      "icone": "/conquistas/polygoneer/e6cf3693ebcae75898ead6f1da07bab85b88b20b.jpg",
+      "data": "2019-08-03"
+    },
+    {
+      "nome": "Level 1 50k points",
+      "descricao": "Get 50k points on the level 1",
+      "icone": "/conquistas/polygoneer/07ec37d7122b9e77707afefbbf75a8aef6bb6ff2.jpg",
+      "data": "2019-08-03"
+    },
+    {
+      "nome": "100k points",
+      "descricao": "Get 100k points in any level",
+      "icone": "/conquistas/polygoneer/31d7806fd4c1602481b4e3f0278623f976ee29cb.jpg",
+      "data": "2019-08-03"
+    },
+    {
+      "nome": "10x combo",
+      "descricao": "Get a 10x combo in any level",
+      "icone": "/conquistas/polygoneer/e8eb01f025af9813d7a41c45a760b84767d57161.jpg",
+      "data": "2019-08-03"
+    },
+    {
+      "nome": "7x combo",
+      "descricao": "Get a 7x combo in any level",
+      "icone": "/conquistas/polygoneer/28f8f2a094add74c0d57463850e7af4e7b2b6975.jpg",
+      "data": "2019-08-03"
+    },
+    {
+      "nome": "Level 1 5x combo",
+      "descricao": "Get a 5x combo on the level 1",
+      "icone": "/conquistas/polygoneer/1d3b5253dc977fc7b176ad650adda6bf726e1242.jpg",
+      "data": "2019-08-03"
+    },
+    {
+      "nome": "Level 1 3x combo",
+      "descricao": "Get a 3x combo on the level 1",
+      "icone": "/conquistas/polygoneer/835d9b647c3207d9719db26bde732436cea04f36.jpg",
+      "data": "2019-08-03"
+    },
+    {
+      "nome": "100 seconds",
+      "descricao": "Survive 100 seconds in any level",
+      "icone": "/conquistas/polygoneer/657197112107d658a87b80e4f1618ee9544a9fab.jpg",
+      "data": "2019-08-03"
+    },
+    {
+      "nome": "70 seconds",
+      "descricao": "Survive 70 seconds in any level",
+      "icone": "/conquistas/polygoneer/9c786894930aebc0abb78d84c37662d634ffcf77.jpg",
+      "data": "2019-08-03"
+    },
+    {
+      "nome": "Level 1 60 seconds",
+      "descricao": "Survive 60 seconds on the level 1",
+      "icone": "/conquistas/polygoneer/a08d6bab5f09ff033117fc0fb7580e320f61882f.jpg",
+      "data": "2019-08-03"
+    },
+    {
+      "nome": "Level 1 30 seconds",
+      "descricao": "Survive 30 seconds on the level 1",
+      "icone": "/conquistas/polygoneer/e0eab71042df83e01ea2e2003d04284d62711845.jpg",
+      "data": "2019-08-03"
+    },
+    {
+      "nome": "Unlock level 2",
+      "descricao": "Unlock the level 2",
+      "icone": "/conquistas/polygoneer/f6a2cd8daf3b3f5904c999e9cf24ae9f444a23be.jpg",
+      "data": "2019-08-03"
+    },
+    {
+      "nome": "Level 1 15 seconds",
+      "descricao": "Survive 15 seconds on the level 1",
+      "icone": "/conquistas/polygoneer/c72187e06de3467ae898a6b717979a5d95a0f424.jpg",
+      "data": "2019-08-03"
+    }
+  ]
+}

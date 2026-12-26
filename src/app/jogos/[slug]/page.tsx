@@ -2,7 +2,9 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { Capa } from "@/components/Capa";
+import { Conquistas } from "@/components/Conquistas";
 import { abaDoJogo } from "@/lib/abas";
+import { conquistasDoJogo } from "@/lib/conquistas";
 import { buscarJogo, formatarData, formatarHoras, listarJogos, rotuloStatus } from "@/lib/jogos";
 
 export function generateStaticParams() {
@@ -25,6 +27,10 @@ export default async function PaginaDoJogo({ params }: PageProps<"/jogos/[slug]"
   if (!jogo) notFound();
 
   const aba = abaDoJogo(jogo);
+  const conquistas = conquistasDoJogo(jogo).map((conquista) => ({
+    ...conquista,
+    data: conquista.data && formatarData(conquista.data),
+  }));
   const detalhes = [
     ["Franquia", jogo.franquia],
     ["Plataforma", jogo.plataforma],
@@ -55,6 +61,7 @@ export default async function PaginaDoJogo({ params }: PageProps<"/jogos/[slug]"
           {jogo.comentario && <p className="mt-8 leading-7">{jogo.comentario}</p>}
         </div>
       </div>
+      {conquistas.length > 0 && <Conquistas conquistas={conquistas} />}
     </main>
   );
 }

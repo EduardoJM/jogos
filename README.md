@@ -21,6 +21,13 @@ recebe o caminho, por exemplo `/capas/portal.jpg`.
 Jogos com status `nao-iniciado` aparecem em `/nao-iniciados`; os outros, na página
 inicial.
 
+## Conquistas da Steam
+
+A página dos jogos com status `platinado` mostra as conquistas. Para incluir um
+novo platinado, preencha o `steamAppId` (o número na URL da loja) e rode
+`npm run conquistas -- <slug>`. Sem o slug, o comando atualiza todos. Ele lê o
+perfil público da Steam e salva os dados e os ícones no projeto.
+
 ## Deploy
 
 Todo push na `main` publica o site em https://jogos.oliveiraedu.com.br/ pelo

@@ -2,6 +2,7 @@
   {
     "slug": "cs-source",
     "titulo": "Counter-Strike: Source",
+    "steamAppId": 240,
     "capa": "/capas/cs-source.jpg",
     "franquia": "Counter-Strike",
     "plataforma": "PC",
@@ -12,6 +13,7 @@
   {
     "slug": "assassins-creed-odyssey",
     "titulo": "Assassin's Creed Odyssey",
+    "steamAppId": 812140,
     "capa": "/capas/assassins-creed-odyssey.jpg",
     "franquia": "Assassin's Creed",
     "plataforma": "PC",
@@ -32,6 +34,7 @@
   {
     "slug": "grand-theft-auto-san-andreas-the-definitive-edition",
     "titulo": "Grand Theft Auto: San Andreas - The Definitive Edition",
+    "steamAppId": 1547000,
     "capa": "/capas/grand-theft-auto-san-andreas-the-definitive-edition.jpg",
     "franquia": "Grand Theft Auto",
     "plataforma": "PC",
@@ -42,6 +45,7 @@
   {
     "slug": "batman-arkham-asylum",
     "titulo": "Batman: Arkham Asylum GOTY Edition",
+    "steamAppId": 35140,
     "capa": "/capas/batman-arkham-asylum.jpg",
     "franquia": "Batman: Arkham",
     "plataforma": "PC",
@@ -52,6 +56,7 @@
   {
     "slug": "grand-theft-auto-iii-the-definitive-edition",
     "titulo": "Grand Theft Auto III - The Definitive Edition",
+    "steamAppId": 1546970,
     "capa": "/capas/grand-theft-auto-iii-the-definitive-edition.jpg",
     "franquia": "Grand Theft Auto",
     "plataforma": "PC",
@@ -62,6 +67,7 @@
   {
     "slug": "grand-theft-auto-vice-city-the-definitive-edition",
     "titulo": "Grand Theft Auto: Vice City - The Definitive Edition",
+    "steamAppId": 1546990,
     "capa": "/capas/grand-theft-auto-vice-city-the-definitive-edition.jpg",
     "franquia": "Grand Theft Auto",
     "plataforma": "PC",
@@ -72,6 +78,7 @@
   {
     "slug": "portal",
     "titulo": "Portal",
+    "steamAppId": 400,
     "capa": "/capas/portal.jpg",
     "franquia": "Portal",
     "plataforma": "PC",
@@ -82,6 +89,7 @@
   {
     "slug": "deliver-us-mars",
     "titulo": "Deliver Us Mars",
+    "steamAppId": 1345890,
     "capa": "/capas/deliver-us-mars.jpg",
     "franquia": "Deliver Us",
     "plataforma": "PC",
@@ -92,6 +100,7 @@
   {
     "slug": "braveland",
     "titulo": "Braveland",
+    "steamAppId": 285800,
     "capa": "/capas/braveland.jpg",
     "franquia": "Braveland",
     "plataforma": "PC",
@@ -102,6 +111,7 @@
   {
     "slug": "iron-snout",
     "titulo": "Iron Snout",
+    "steamAppId": 424280,
     "capa": "/capas/iron-snout.jpg",
     "plataforma": "PC",
     "genero": "Luta",
@@ -111,6 +121,7 @@
   {
     "slug": "polygoneer",
     "titulo": "Polygoneer",
+    "steamAppId": 684680,
     "capa": "/capas/polygoneer.jpg",
     "plataforma": "PC",
     "genero": "Ação",
