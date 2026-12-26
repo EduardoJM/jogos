@@ -116,5 +116,371 @@
     "genero": "Ação",
     "status": "platinado",
     "horas": 1.2
+  },
+  {
+    "slug": "gta-iv",
+    "titulo": "Grand Theft Auto IV: The Complete Edition",
+    "capa": "/capas/gta-iv.jpg",
+    "franquia": "Grand Theft Auto",
+    "plataforma": "PC",
+    "genero": "Ação e aventura",
+    "status": "jogando",
+    "horas": 48
+  },
+  {
+    "slug": "tomb-raider",
+    "titulo": "Tomb Raider",
+    "capa": "/capas/tomb-raider.jpg",
+    "franquia": "Tomb Raider",
+    "plataforma": "PC",
+    "genero": "Ação e aventura",
+    "status": "zerado",
+    "horas": 20.6
+  },
+  {
+    "slug": "punhos-de-repudio",
+    "titulo": "Punhos de Repúdio",
+    "capa": "/capas/punhos-de-repudio.jpg",
+    "plataforma": "PC",
+    "genero": "Beat 'em up",
+    "status": "zerado",
+    "horas": 19.2
+  },
+  {
+    "slug": "fistful-of-frags",
+    "titulo": "Fistful of Frags",
+    "capa": "/capas/fistful-of-frags.jpg",
+    "plataforma": "PC",
+    "genero": "FPS",
+    "status": "continuo",
+    "horas": 19.1
+  },
+  {
+    "slug": "half-life-2",
+    "titulo": "Half-Life 2",
+    "capa": "/capas/half-life-2.jpg",
+    "franquia": "Half-Life",
+    "plataforma": "PC",
+    "genero": "FPS",
+    "status": "zerado",
+    "horas": 18.7
+  },
+  {
+    "slug": "detroit-become-human",
+    "titulo": "Detroit: Become Human",
+    "capa": "/capas/detroit-become-human.jpg",
+    "plataforma": "PC",
+    "genero": "Drama interativo",
+    "status": "zerado",
+    "horas": 11.3
+  },
+  {
+    "slug": "star-wars-battlefront-ii",
+    "titulo": "STAR WARS Battlefront II",
+    "capa": "/capas/star-wars-battlefront-ii.jpg",
+    "franquia": "Star Wars",
+    "plataforma": "PC",
+    "genero": "FPS",
+    "status": "abandonado",
+    "horas": 10.4
+  },
+  {
+    "slug": "max-payne",
+    "titulo": "Max Payne",
+    "capa": "/capas/max-payne.jpg",
+    "franquia": "Max Payne",
+    "plataforma": "PC",
+    "genero": "Tiro em terceira pessoa",
+    "status": "zerado",
+    "horas": 9.9
+  },
+  {
+    "slug": "the-mortuary-assistant",
+    "titulo": "The Mortuary Assistant",
+    "capa": "/capas/the-mortuary-assistant.jpg",
+    "plataforma": "PC",
+    "genero": "Terror",
+    "status": "abandonado",
+    "horas": 7.5
+  },
+  {
+    "slug": "cyberpunk-2077",
+    "titulo": "Cyberpunk 2077",
+    "capa": "/capas/cyberpunk-2077.jpg",
+    "plataforma": "PC",
+    "genero": "RPG de ação",
+    "status": "jogando",
+    "horas": 5
+  },
+  {
+    "slug": "naruto-shippuden-ultimate-ninja-storm-revolution",
+    "titulo": "NARUTO SHIPPUDEN: Ultimate Ninja STORM Revolution",
+    "capa": "/capas/naruto-shippuden-ultimate-ninja-storm-revolution.jpg",
+    "franquia": "Naruto",
+    "plataforma": "PC",
+    "genero": "Luta",
+    "status": "abandonado",
+    "horas": 3.7
+  },
+  {
+    "slug": "red-dead-redemption-2",
+    "titulo": "Red Dead Redemption 2",
+    "capa": "/capas/red-dead-redemption-2.jpg",
+    "franquia": "Red Dead",
+    "plataforma": "PC",
+    "genero": "Ação e aventura",
+    "status": "jogando",
+    "horas": 3.7
+  },
+  {
+    "slug": "gta-v-enhanced",
+    "titulo": "Grand Theft Auto V Enhanced",
+    "capa": "/capas/gta-v-enhanced.jpg",
+    "franquia": "Grand Theft Auto",
+    "plataforma": "PC",
+    "genero": "Ação e aventura",
+    "status": "jogando",
+    "horas": 3.6
+  },
+  {
+    "slug": "borderlands-goty-enhanced",
+    "titulo": "Borderlands GOTY Enhanced",
+    "capa": "/capas/borderlands-goty-enhanced.jpg",
+    "franquia": "Borderlands",
+    "plataforma": "PC",
+    "genero": "FPS",
+    "status": "abandonado",
+    "horas": 3.2
+  },
+  {
+    "slug": "overcooked-2",
+    "titulo": "Overcooked! 2",
+    "capa": "/capas/overcooked-2.jpg",
+    "franquia": "Overcooked",
+    "plataforma": "PC",
+    "genero": "Cooperativo",
+    "status": "abandonado",
+    "horas": 3.1
+  },
+  {
+    "slug": "dragon-ball-xenoverse",
+    "titulo": "DRAGON BALL XENOVERSE",
+    "capa": "/capas/dragon-ball-xenoverse.jpg",
+    "franquia": "Dragon Ball",
+    "plataforma": "PC",
+    "genero": "Luta",
+    "status": "abandonado",
+    "horas": 3.1
+  },
+  {
+    "slug": "deliver-us-the-moon",
+    "titulo": "Deliver Us The Moon",
+    "capa": "/capas/deliver-us-the-moon.jpg",
+    "franquia": "Deliver Us",
+    "plataforma": "PC",
+    "genero": "Aventura",
+    "status": "jogando",
+    "horas": 3
+  },
+  {
+    "slug": "euro-truck-simulator-2",
+    "titulo": "Euro Truck Simulator 2",
+    "capa": "/capas/euro-truck-simulator-2.jpg",
+    "plataforma": "PC",
+    "genero": "Simulação",
+    "status": "abandonado",
+    "horas": 2.4
+  },
+  {
+    "slug": "battlefield-v",
+    "titulo": "Battlefield V",
+    "capa": "/capas/battlefield-v.jpg",
+    "franquia": "Battlefield",
+    "plataforma": "PC",
+    "genero": "FPS",
+    "status": "jogando",
+    "horas": 2.4
+  },
+  {
+    "slug": "batman-arkham-city",
+    "titulo": "Batman: Arkham City GOTY",
+    "capa": "/capas/batman-arkham-city.jpg",
+    "franquia": "Batman: Arkham",
+    "plataforma": "PC",
+    "genero": "Ação e aventura",
+    "status": "jogando",
+    "horas": 2.2
+  },
+  {
+    "slug": "phasmophobia",
+    "titulo": "Phasmophobia",
+    "capa": "/capas/phasmophobia.jpg",
+    "plataforma": "PC",
+    "genero": "Terror",
+    "status": "abandonado",
+    "horas": 2.2
+  },
+  {
+    "slug": "far-cry-3",
+    "titulo": "Far Cry 3",
+    "capa": "/capas/far-cry-3.jpg",
+    "franquia": "Far Cry",
+    "plataforma": "PC",
+    "genero": "FPS",
+    "status": "abandonado",
+    "horas": 1.9
+  },
+  {
+    "slug": "keep-talking-and-nobody-explodes",
+    "titulo": "Keep Talking and Nobody Explodes",
+    "capa": "/capas/keep-talking-and-nobody-explodes.jpg",
+    "plataforma": "PC",
+    "genero": "Puzzle",
+    "status": "abandonado",
+    "horas": 1.4
+  },
+  {
+    "slug": "grid-2",
+    "titulo": "GRID 2",
+    "capa": "/capas/grid-2.jpg",
+    "franquia": "GRID",
+    "plataforma": "PC",
+    "genero": "Corrida",
+    "status": "abandonado",
+    "horas": 1.4
+  },
+  {
+    "slug": "assassins-creed-origins",
+    "titulo": "Assassin's Creed Origins",
+    "capa": "/capas/assassins-creed-origins.jpg",
+    "franquia": "Assassin's Creed",
+    "plataforma": "PC",
+    "genero": "RPG de ação",
+    "status": "jogando",
+    "horas": 1.2
+  },
+  {
+    "slug": "mafia-definitive-edition",
+    "titulo": "Mafia: Definitive Edition",
+    "capa": "/capas/mafia-definitive-edition.jpg",
+    "franquia": "Mafia",
+    "plataforma": "PC",
+    "genero": "Ação e aventura",
+    "status": "jogando",
+    "horas": 1.1
+  },
+  {
+    "slug": "marvels-spider-man-remastered",
+    "titulo": "Marvel's Spider-Man Remastered",
+    "capa": "/capas/marvels-spider-man-remastered.jpg",
+    "franquia": "Marvel's Spider-Man",
+    "plataforma": "PC",
+    "genero": "Ação e aventura",
+    "status": "jogando",
+    "horas": 0.9
+  },
+  {
+    "slug": "assassins-creed-ii",
+    "titulo": "Assassin's Creed II",
+    "capa": "/capas/assassins-creed-ii.jpg",
+    "franquia": "Assassin's Creed",
+    "plataforma": "PC",
+    "genero": "Ação e aventura",
+    "status": "jogando",
+    "horas": 0.9
+  },
+  {
+    "slug": "call-of-juarez-gunslinger",
+    "titulo": "Call of Juarez Gunslinger",
+    "capa": "/capas/call-of-juarez-gunslinger.jpg",
+    "franquia": "Call of Juarez",
+    "plataforma": "PC",
+    "genero": "FPS",
+    "status": "jogando",
+    "horas": 0.5
+  },
+  {
+    "slug": "star-wars-battlefront",
+    "titulo": "STAR WARS Battlefront",
+    "capa": "/capas/star-wars-battlefront.jpg",
+    "franquia": "Star Wars",
+    "plataforma": "PC",
+    "genero": "FPS",
+    "status": "abandonado",
+    "horas": 0.3
+  },
+  {
+    "slug": "overcooked",
+    "titulo": "Overcooked",
+    "capa": "/capas/overcooked.jpg",
+    "franquia": "Overcooked",
+    "plataforma": "PC",
+    "genero": "Cooperativo",
+    "status": "abandonado",
+    "horas": 0.1
+  },
+  {
+    "slug": "batman-arkham-origins",
+    "titulo": "Batman: Arkham Origins",
+    "capa": "/capas/batman-arkham-origins.jpg",
+    "franquia": "Batman: Arkham",
+    "plataforma": "PC",
+    "genero": "Ação e aventura",
+    "status": "jogando",
+    "horas": 0.1
+  },
+  {
+    "slug": "assassins-creed",
+    "titulo": "Assassin's Creed",
+    "capa": "/capas/assassins-creed.jpg",
+    "franquia": "Assassin's Creed",
+    "plataforma": "PC",
+    "genero": "Ação e aventura",
+    "status": "jogando"
+  },
+  {
+    "slug": "assassins-creed-iii-remastered",
+    "titulo": "Assassin's Creed III Remastered",
+    "capa": "/capas/assassins-creed-iii-remastered.jpg",
+    "franquia": "Assassin's Creed",
+    "plataforma": "PC",
+    "genero": "Ação e aventura",
+    "status": "jogando"
+  },
+  {
+    "slug": "call-of-juarez-bound-in-blood",
+    "titulo": "Call of Juarez: Bound in Blood",
+    "capa": "/capas/call-of-juarez-bound-in-blood.jpg",
+    "franquia": "Call of Juarez",
+    "plataforma": "PC",
+    "genero": "FPS",
+    "status": "jogando"
+  },
+  {
+    "slug": "hitman-contracts",
+    "titulo": "Hitman: Contracts",
+    "capa": "/capas/hitman-contracts.jpg",
+    "franquia": "Hitman",
+    "plataforma": "PC",
+    "genero": "Stealth",
+    "status": "jogando"
+  },
+  {
+    "slug": "mafia-ii-definitive-edition",
+    "titulo": "Mafia II: Definitive Edition",
+    "capa": "/capas/mafia-ii-definitive-edition.jpg",
+    "franquia": "Mafia",
+    "plataforma": "PC",
+    "genero": "Ação e aventura",
+    "status": "jogando"
+  },
+  {
+    "slug": "mafia-iii-definitive-edition",
+    "titulo": "Mafia III: Definitive Edition",
+    "capa": "/capas/mafia-iii-definitive-edition.jpg",
+    "franquia": "Mafia",
+    "plataforma": "PC",
+    "genero": "Ação e aventura",
+    "status": "jogando"
   }
 ]
