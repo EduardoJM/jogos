@@ -1,6 +1,6 @@
 import dados from "@/data/jogos.json";
 
-export type Status = "platinado" | "zerado" | "continuo" | "jogando" | "abandonado";
+export type Status = "platinado" | "zerado" | "continuo" | "jogando" | "abandonado" | "nao-iniciado";
 
 export type Jogo = {
   slug: string;
@@ -25,6 +25,7 @@ export const rotuloStatus: Record<Status, string> = {
   continuo: "Jogo contínuo",
   jogando: "Jogando",
   abandonado: "Abandonado",
+  "nao-iniciado": "Não iniciado",
 };
 
 const jogos = (dados as Jogo[]).toSorted((a, b) =>

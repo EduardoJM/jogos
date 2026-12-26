@@ -366,7 +366,7 @@
     "franquia": "Mafia",
     "plataforma": "PC",
     "genero": "Ação e aventura",
-    "status": "jogando",
+    "status": "nao-iniciado",
     "horas": 1.1
   },
   {
@@ -386,7 +386,7 @@
     "franquia": "Assassin's Creed",
     "plataforma": "PC",
     "genero": "Ação e aventura",
-    "status": "jogando",
+    "status": "nao-iniciado",
     "horas": 0.9
   },
   {
@@ -426,7 +426,7 @@
     "franquia": "Batman: Arkham",
     "plataforma": "PC",
     "genero": "Ação e aventura",
-    "status": "jogando",
+    "status": "nao-iniciado",
     "horas": 0.1
   },
   {
@@ -436,7 +436,7 @@
     "franquia": "Assassin's Creed",
     "plataforma": "PC",
     "genero": "Ação e aventura",
-    "status": "jogando"
+    "status": "nao-iniciado"
   },
   {
     "slug": "assassins-creed-iii-remastered",
@@ -445,7 +445,7 @@
     "franquia": "Assassin's Creed",
     "plataforma": "PC",
     "genero": "Ação e aventura",
-    "status": "jogando"
+    "status": "nao-iniciado"
   },
   {
     "slug": "call-of-juarez-bound-in-blood",
@@ -454,7 +454,7 @@
     "franquia": "Call of Juarez",
     "plataforma": "PC",
     "genero": "FPS",
-    "status": "jogando"
+    "status": "nao-iniciado"
   },
   {
     "slug": "hitman-contracts",
@@ -463,7 +463,7 @@
     "franquia": "Hitman",
     "plataforma": "PC",
     "genero": "Stealth",
-    "status": "jogando"
+    "status": "nao-iniciado"
   },
   {
     "slug": "mafia-ii-definitive-edition",
@@ -472,7 +472,7 @@
     "franquia": "Mafia",
     "plataforma": "PC",
     "genero": "Ação e aventura",
-    "status": "jogando"
+    "status": "nao-iniciado"
   },
   {
     "slug": "mafia-iii-definitive-edition",
@@ -481,7 +481,7 @@
     "franquia": "Mafia",
     "plataforma": "PC",
     "genero": "Ação e aventura",
-    "status": "jogando"
+    "status": "nao-iniciado"
   },
   {
     "slug": "god-of-war",
