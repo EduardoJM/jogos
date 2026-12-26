@@ -1,7 +1,8 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
-import { buscarJogo, formatarData, listarJogos, rotuloStatus } from "@/lib/jogos";
+import { Capa } from "@/components/Capa";
+import { buscarJogo, formatarData, formatarHoras, listarJogos, rotuloStatus } from "@/lib/jogos";
 
 export function generateStaticParams() {
   const jogos = listarJogos();
@@ -23,11 +24,12 @@ export default async function PaginaDoJogo({ params }: PageProps<"/jogos/[slug]"
   if (!jogo) notFound();
 
   const detalhes = [
+    ["Franquia", jogo.franquia],
     ["Plataforma", jogo.plataforma],
     ["Gênero", jogo.genero],
     ["Status", rotuloStatus[jogo.status]],
     ["Nota", jogo.nota !== undefined && `${jogo.nota}/10`],
-    ["Tempo de jogo", jogo.horas !== undefined && `${jogo.horas} horas`],
+    ["Tempo de jogo", jogo.horas !== undefined && formatarHoras(jogo.horas)],
     ["Concluído em", jogo.concluidoEm && formatarData(jogo.concluidoEm)],
   ].filter(([, valor]) => valor);
 
@@ -36,16 +38,21 @@ export default async function PaginaDoJogo({ params }: PageProps<"/jogos/[slug]"
       <Link href="/" className="text-sm text-zinc-600 hover:underline dark:text-zinc-400">
         ← Todos os jogos
       </Link>
-      <h1 className="mt-6 text-3xl font-semibold tracking-tight">{jogo.titulo}</h1>
-      <dl className="mt-8 grid grid-cols-2 gap-6 sm:grid-cols-3">
-        {detalhes.map(([rotulo, valor]) => (
-          <div key={String(rotulo)}>
-            <dt className="text-sm text-zinc-600 dark:text-zinc-400">{rotulo}</dt>
-            <dd className="mt-1 font-medium">{valor}</dd>
-          </div>
-        ))}
-      </dl>
-      {jogo.comentario && <p className="mt-8 leading-7">{jogo.comentario}</p>}
+      <div className="mt-6 flex flex-col gap-8 sm:flex-row">
+        <Capa jogo={jogo} className="w-48 self-start" alt={`Capa de ${jogo.titulo}`} loading="eager" />
+        <div className="flex-1">
+          <h1 className="text-3xl font-semibold tracking-tight">{jogo.titulo}</h1>
+          <dl className="mt-8 grid grid-cols-2 gap-6">
+            {detalhes.map(([rotulo, valor]) => (
+              <div key={String(rotulo)}>
+                <dt className="text-sm text-zinc-600 dark:text-zinc-400">{rotulo}</dt>
+                <dd className="mt-1 font-medium">{valor}</dd>
+              </div>
+            ))}
+          </dl>
+          {jogo.comentario && <p className="mt-8 leading-7">{jogo.comentario}</p>}
+        </div>
+      </div>
     </main>
   );
 }

@@ -1,41 +1,120 @@
 [
   {
-    "slug": "hollow-knight",
-    "titulo": "Hollow Knight",
+    "slug": "cs-source",
+    "titulo": "Counter-Strike: Source",
+    "capa": "/capas/cs-source.jpg",
+    "franquia": "Counter-Strike",
     "plataforma": "PC",
-    "genero": "Metroidvania",
-    "status": "zerado",
-    "nota": 9,
-    "horas": 42,
-    "concluidoEm": "2026-03-14",
-    "comentario": "Exemplo: troque pelo seu comentário."
+    "genero": "FPS",
+    "status": "platinado",
+    "horas": 2479.4
   },
   {
-    "slug": "celeste",
-    "titulo": "Celeste",
-    "plataforma": "Nintendo Switch",
-    "genero": "Plataforma",
-    "status": "zerado",
-    "nota": 10,
-    "horas": 18,
-    "concluidoEm": "2026-07-02",
-    "comentario": "Exemplo: troque pelo seu comentário."
-  },
-  {
-    "slug": "elden-ring",
-    "titulo": "Elden Ring",
-    "plataforma": "PlayStation 5",
+    "slug": "assassins-creed-odyssey",
+    "titulo": "Assassin's Creed Odyssey",
+    "capa": "/capas/assassins-creed-odyssey.jpg",
+    "franquia": "Assassin's Creed",
+    "plataforma": "PC",
     "genero": "RPG de ação",
-    "status": "jogando",
-    "horas": 60
+    "status": "platinado",
+    "horas": 138.3
   },
   {
-    "slug": "stardew-valley",
-    "titulo": "Stardew Valley",
+    "slug": "cs2",
+    "titulo": "Counter-Strike 2",
+    "capa": "/capas/cs2.jpg",
+    "franquia": "Counter-Strike",
     "plataforma": "PC",
-    "genero": "Simulação",
-    "status": "abandonado",
-    "nota": 7,
-    "horas": 25
+    "genero": "FPS",
+    "status": "continuo",
+    "horas": 64.9
+  },
+  {
+    "slug": "grand-theft-auto-san-andreas-the-definitive-edition",
+    "titulo": "Grand Theft Auto: San Andreas - The Definitive Edition",
+    "capa": "/capas/grand-theft-auto-san-andreas-the-definitive-edition.jpg",
+    "franquia": "Grand Theft Auto",
+    "plataforma": "PC",
+    "genero": "Ação e aventura",
+    "status": "platinado",
+    "horas": 64.6
+  },
+  {
+    "slug": "batman-arkham-asylum",
+    "titulo": "Batman: Arkham Asylum GOTY Edition",
+    "capa": "/capas/batman-arkham-asylum.jpg",
+    "franquia": "Batman: Arkham",
+    "plataforma": "PC",
+    "genero": "Ação e aventura",
+    "status": "platinado",
+    "horas": 38.2
+  },
+  {
+    "slug": "grand-theft-auto-iii-the-definitive-edition",
+    "titulo": "Grand Theft Auto III - The Definitive Edition",
+    "capa": "/capas/grand-theft-auto-iii-the-definitive-edition.jpg",
+    "franquia": "Grand Theft Auto",
+    "plataforma": "PC",
+    "genero": "Ação e aventura",
+    "status": "platinado",
+    "horas": 32.4
+  },
+  {
+    "slug": "grand-theft-auto-vice-city-the-definitive-edition",
+    "titulo": "Grand Theft Auto: Vice City - The Definitive Edition",
+    "capa": "/capas/grand-theft-auto-vice-city-the-definitive-edition.jpg",
+    "franquia": "Grand Theft Auto",
+    "plataforma": "PC",
+    "genero": "Ação e aventura",
+    "status": "platinado",
+    "horas": 31
+  },
+  {
+    "slug": "portal",
+    "titulo": "Portal",
+    "capa": "/capas/portal.jpg",
+    "franquia": "Portal",
+    "plataforma": "PC",
+    "genero": "Puzzle",
+    "status": "platinado",
+    "horas": 16.7
+  },
+  {
+    "slug": "deliver-us-mars",
+    "titulo": "Deliver Us Mars",
+    "capa": "/capas/deliver-us-mars.jpg",
+    "franquia": "Deliver Us",
+    "plataforma": "PC",
+    "genero": "Aventura",
+    "status": "platinado",
+    "horas": 15.8
+  },
+  {
+    "slug": "braveland",
+    "titulo": "Braveland",
+    "capa": "/capas/braveland.jpg",
+    "franquia": "Braveland",
+    "plataforma": "PC",
+    "genero": "Estratégia por turnos",
+    "status": "platinado",
+    "horas": 8.6
+  },
+  {
+    "slug": "iron-snout",
+    "titulo": "Iron Snout",
+    "capa": "/capas/iron-snout.jpg",
+    "plataforma": "PC",
+    "genero": "Luta",
+    "status": "platinado",
+    "horas": 8.3
+  },
+  {
+    "slug": "polygoneer",
+    "titulo": "Polygoneer",
+    "capa": "/capas/polygoneer.jpg",
+    "plataforma": "PC",
+    "genero": "Ação",
+    "status": "platinado",
+    "horas": 1.2
   }
 ]

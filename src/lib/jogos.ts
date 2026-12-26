@@ -1,10 +1,13 @@
 import dados from "@/data/jogos.json";
 
-export type Status = "zerado" | "jogando" | "abandonado";
+export type Status = "platinado" | "zerado" | "continuo" | "jogando" | "abandonado";
 
 export type Jogo = {
   slug: string;
   titulo: string;
+  /** Caminho em `public/`, na proporção 2:3 */
+  capa?: string;
+  franquia?: string;
   plataforma: string;
   genero: string;
   status: Status;
@@ -17,7 +20,9 @@ export type Jogo = {
 };
 
 export const rotuloStatus: Record<Status, string> = {
+  platinado: "Platinado",
   zerado: "Zerado",
+  continuo: "Jogo contínuo",
   jogando: "Jogando",
   abandonado: "Abandonado",
 };
@@ -32,6 +37,10 @@ export function listarJogos(): Jogo[] {
 
 export function buscarJogo(slug: string): Jogo | undefined {
   return jogos.find((jogo) => jogo.slug === slug);
+}
+
+export function formatarHoras(horas: number): string {
+  return `${horas.toLocaleString("pt-BR", { maximumFractionDigits: 1 })} horas`;
 }
 
 export function formatarData(data: string): string {

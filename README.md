@@ -9,5 +9,11 @@ Lista de jogos jogados, feita em Next.js e gerada como site estático (SSG).
 ## Adicionar um jogo
 
 Inclua um item em `src/data/jogos.json` e rode o build de novo. O `slug` vira a
-URL (`/jogos/<slug>`) e precisa ser único. `status` pode ser `zerado`, `jogando`
-ou `abandonado`. `nota`, `horas`, `concluidoEm` e `comentario` são opcionais.
+URL (`/jogos/<slug>`) e precisa ser único. `status` pode ser `platinado`
+(100% das conquistas), `zerado`, `continuo` (jogo sem fim, como os online),
+`jogando` ou `abandonado`. `capa`, `franquia`, `nota`, `horas`,
+`concluidoEm` e `comentario` são opcionais. Escreva a `franquia` sempre igual nos
+jogos da mesma série.
+
+As capas ficam em `public/capas/`, na proporção 2:3 (300x450), e o campo `capa`
+recebe o caminho, por exemplo `/capas/portal.jpg`.
