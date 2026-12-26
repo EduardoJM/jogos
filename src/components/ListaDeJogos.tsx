@@ -6,13 +6,15 @@ import { Suspense } from "react";
 import { Capa } from "@/components/Capa";
 import { Filtros, type NomeDoFiltro } from "@/components/Filtros";
 import { ResumoDasConquistas } from "@/components/ResumoDasConquistas";
-import type { Total } from "@/lib/abas";
 import type { ResumoDeConquistas } from "@/lib/conquistas";
-import { formatarHoras, rotuloStatus, type Jogo, type Status } from "@/lib/jogos";
-
-function contar(quantidade: number, singular: string, plural: string) {
-  return `${quantidade} ${quantidade === 1 ? singular : plural}`;
-}
+import {
+  contar,
+  resumirTotais,
+  rotuloStatus,
+  type Jogo,
+  type Status,
+  type Total,
+} from "@/lib/jogos";
 
 function valoresUnicos(valores: (string | undefined)[]) {
   return [...new Set(valores.filter((valor) => valor !== undefined))].sort((a, b) =>
@@ -102,16 +104,11 @@ function Lista({
       (!franquia || jogo.franquia === franquia) &&
       (!status || jogo.status === status),
   );
-  const quantidade = contar(visiveis.length, "jogo", "jogos");
-  const platinados = visiveis.filter((jogo) => jogo.status === "platinado").length;
-  const horas = visiveis.reduce((total, jogo) => total + (jogo.horas ?? 0), 0);
 
   return (
     <>
       <p aria-live="polite" className="mt-6 text-zinc-600 dark:text-zinc-400">
-        {quantidade}
-        {totais.includes("platinados") && `, ${contar(platinados, "platinado", "platinados")}`}
-        {totais.includes("horas") && `, ${formatarHoras(horas)}`}
+        {resumirTotais(visiveis, totais)}
       </p>
 
       <Filtros
@@ -127,7 +124,7 @@ function Lista({
             rotulos: rotuloStatus,
           },
         ]}
-        resultado={quantidade}
+        resultado={contar(visiveis.length, "jogo", "jogos")}
         aoMudar={mudarFiltro}
         aoLimpar={limparFiltros}
       />

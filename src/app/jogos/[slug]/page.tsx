@@ -6,6 +6,7 @@ import { Comentario } from "@/components/Comentario";
 import { Conquistas } from "@/components/Conquistas";
 import { abaDoJogo } from "@/lib/abas";
 import { buscarJogo, listarJogos } from "@/lib/arquivos";
+import { metadadosDoJogo } from "@/lib/compartilhamento";
 import { conquistasDoJogo } from "@/lib/conquistas";
 import { formatarData, formatarHoras, rotuloStatus } from "@/lib/jogos";
 
@@ -20,7 +21,8 @@ export async function generateMetadata({
   params,
 }: PageProps<"/jogos/[slug]">): Promise<Metadata> {
   const { slug } = await params;
-  return { title: buscarJogo(slug)?.jogo.titulo };
+  const jogo = buscarJogo(slug)?.jogo;
+  return jogo ? { title: jogo.titulo, ...metadadosDoJogo(jogo) } : {};
 }
 
 export default async function PaginaDoJogo({ params }: PageProps<"/jogos/[slug]">) {

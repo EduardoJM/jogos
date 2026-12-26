@@ -41,6 +41,12 @@ recebe o caminho, por exemplo `/capas/portal.jpg`.
 Jogos com status `nao-iniciado` aparecem em `/nao-iniciados`, e os `abandonado`, em
 `/abandonados`; os outros, na página inicial.
 
+## Compartilhamento
+
+Cada página tem título, descrição e imagem próprios para redes sociais e mensagens.
+As imagens saem em `/compartilhar/` e são geradas no build a partir dos dados e da
+capa de cada jogo, sem nenhum passo manual.
+
 ## Conquistas da Steam
 
 A página dos jogos com status `platinado` mostra as conquistas. Para incluir um

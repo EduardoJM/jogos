@@ -1,8 +1,5 @@
 import { listarJogos } from "@/lib/arquivos";
-import type { Jogo, Status } from "@/lib/jogos";
-
-/** O que o resumo da lista mostra além da quantidade de jogos */
-export type Total = "platinados" | "horas";
+import type { Jogo, Status, Total } from "@/lib/jogos";
 
 export type Aba = {
   caminho: string;

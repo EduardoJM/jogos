@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import { Geist, Geist_Mono } from "next/font/google";
+import { ENDERECO_DO_SITE, NOME_DO_SITE } from "@/lib/compartilhamento";
 import "./globals.css";
 
 const geistSans = Geist({
@@ -13,7 +14,8 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  title: { default: "Jogos jogados", template: "%s · Jogos jogados" },
+  metadataBase: new URL(ENDERECO_DO_SITE),
+  title: { default: NOME_DO_SITE, template: `%s · ${NOME_DO_SITE}` },
   description: "Minha lista de jogos jogados",
 };
 
