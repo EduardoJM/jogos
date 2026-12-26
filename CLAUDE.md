@@ -2,6 +2,12 @@
 
 ## Commits
 
+Use sempre [Conventional Commits](https://www.conventionalcommits.org/pt-br/v1.0.0/) nas mensagens:
+
+- Formato: `<tipo>(<escopo opcional>): <descrição>`, por exemplo `feat: adiciona filtro por plataforma`.
+- Tipos: `feat`, `fix`, `docs`, `style`, `refactor`, `perf`, `test`, `build`, `ci`, `chore` e `revert`.
+- Mudança incompatível: use `!` antes dos dois-pontos (`feat!: ...`) ou o rodapé `BREAKING CHANGE: <descrição>`.
+
 Nunca inclua o Claude nos commits nem nos pull requests:
 
 - Não adicione `Co-Authored-By` do Claude ou da Anthropic.
