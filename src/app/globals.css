@@ -31,20 +31,15 @@ html:has(dialog[open]) {
 }
 
 /*
- * Painel de filtros: desliza da base da tela ao abrir e ao fechar.
+ * Painel de filtros: a folha desliza da base da tela ao abrir e ao fechar.
  * `display` e `overlay` entram na transição para ele continuar visível até o fim da saída.
  */
 .painel,
 .painel::backdrop {
   transition:
-    translate 300ms cubic-bezier(0.32, 0.72, 0, 1),
     opacity 300ms ease-out,
     display 300ms allow-discrete,
     overlay 300ms allow-discrete;
-}
-
-.painel {
-  translate: 0 100%;
 }
 
 .painel::backdrop {
@@ -52,27 +47,33 @@ html:has(dialog[open]) {
   opacity: 0;
 }
 
-.painel[open] {
-  translate: 0 0;
-}
-
 .painel[open]::backdrop {
   opacity: 1;
 }
 
-@starting-style {
-  .painel[open] {
-    translate: 0 100%;
-  }
+.folha {
+  translate: 0 100%;
+  transition: translate 300ms cubic-bezier(0.32, 0.72, 0, 1);
+}
 
+.painel[open] > .folha {
+  translate: 0 0;
+}
+
+@starting-style {
   .painel[open]::backdrop {
     opacity: 0;
+  }
+
+  .painel[open] > .folha {
+    translate: 0 100%;
   }
 }
 
 @media (prefers-reduced-motion: reduce) {
   .painel,
-  .painel::backdrop {
+  .painel::backdrop,
+  .folha {
     transition: none;
   }
 }

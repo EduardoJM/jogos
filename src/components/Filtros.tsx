@@ -113,13 +113,14 @@ export function Filtros({ filtros, resultado, aoMudar, aoLimpar }: Props) {
       <dialog
         ref={setPainel}
         aria-labelledby="titulo-do-painel"
-        // O conteúdo cobre o dialog inteiro, então um clique nele próprio é no fundo escuro
+        // O dialog ocupa a tela toda para não cortar o menu de plataforma, que é montado
+        // nele. Só a folha é visível, então um clique no próprio dialog é no fundo escuro.
         onClick={(evento) => {
           if (evento.target === evento.currentTarget) painel?.close();
         }}
-        className="painel fixed inset-x-0 top-auto bottom-0 m-0 max-h-[85dvh] w-full max-w-none overflow-y-auto rounded-t-2xl bg-background text-foreground"
+        className="painel fixed inset-0 m-0 h-dvh max-h-none w-full max-w-none overflow-hidden bg-transparent text-foreground"
       >
-        <div className="flex flex-col gap-5 px-6 pt-5 pb-[max(1.5rem,env(safe-area-inset-bottom))]">
+        <div className="folha absolute inset-x-0 bottom-0 flex max-h-[85dvh] flex-col gap-5 overflow-y-auto rounded-t-2xl bg-background px-6 pt-5 pb-[max(1.5rem,env(safe-area-inset-bottom))]">
           <div className="flex items-center justify-between">
             <h2 id="titulo-do-painel" className="text-lg font-semibold">
               {titulo}
