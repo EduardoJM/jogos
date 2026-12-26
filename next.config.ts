@@ -7,6 +7,8 @@ const nextConfig: NextConfig = {
   trailingSlash: true,
   // O export estático não tem servidor para otimizar imagens
   images: { unoptimized: true },
+  // Só no `npm run dev`: permite abrir pelo celular na mesma rede
+  allowedDevOrigins: ["192.168.*.*"],
   turbopack: {
     rules: {
       "*.css": {
