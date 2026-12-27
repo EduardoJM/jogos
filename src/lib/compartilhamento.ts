@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import { jogosDaAba, type Aba } from "@/lib/abas";
+import { listarJogos } from "@/lib/arquivos";
 import { conquistasDoJogo } from "@/lib/conquistas";
 import { contar, formatarHoras, resumirTotais, rotuloStatus, type Jogo } from "@/lib/jogos";
 
@@ -11,6 +12,8 @@ export const TAMANHO_DA_IMAGEM = { width: 1200, height: 630 };
 export const imagemDoJogo = (jogo: Jogo) => `${jogo.slug}.jpg`;
 export const imagemDaAba = (aba: Aba) =>
   `aba-${aba.caminho === "/" ? "jogados" : aba.caminho.slice(1)}.jpg`;
+
+export const IMAGEM_DO_RESUMO = "aba-resumo.jpg";
 
 /** Horas e conquistas, quando o jogo tem. */
 export function numerosDoJogo(jogo: Jogo): string[] {
@@ -50,6 +53,16 @@ export function metadadosDaAba(aba: Aba): Metadata {
     caminho: aba.caminho,
     imagem: imagemDaAba(aba),
     alt: `${aba.titulo}, com as capas de alguns deles`,
+  });
+}
+
+export function metadadosDoResumo(): Metadata {
+  return criarMetadados({
+    titulo: "Resumo dos jogos",
+    descricao: `Meus jogos em números: ${resumirTotais(listarJogos(), ["platinados", "horas"])}`,
+    caminho: "/resumo",
+    imagem: IMAGEM_DO_RESUMO,
+    alt: "Resumo dos jogos, com as capas dos mais jogados",
   });
 }
 

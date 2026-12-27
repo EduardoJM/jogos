@@ -41,6 +41,11 @@ recebe o caminho, por exemplo `/capas/portal.jpg`.
 Jogos com status `nao-iniciado` aparecem em `/nao-iniciados`, e os `abandonado`, em
 `/abandonados`; os outros, na página inicial.
 
+## Resumo
+
+A página `/resumo` mostra totais e gráficos por status, gênero, plataforma, horas e
+conquistas. Tudo é calculado no build a partir dos jogos, sem nenhum passo manual.
+
 ## Compartilhamento
 
 Cada página tem título, descrição e imagem próprios para redes sociais e mensagens.

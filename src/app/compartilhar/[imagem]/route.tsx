@@ -3,16 +3,17 @@ import path from "node:path";
 import { ImageResponse } from "next/og";
 import type { ReactElement } from "react";
 import sharp from "sharp";
-import { abas, jogosDaAba, type Aba } from "@/lib/abas";
+import { abas, jogosDaAba } from "@/lib/abas";
 import { listarJogos } from "@/lib/arquivos";
 import {
+  IMAGEM_DO_RESUMO,
   imagemDaAba,
   imagemDoJogo,
   NOME_DO_SITE,
   numerosDoJogo,
   TAMANHO_DA_IMAGEM,
 } from "@/lib/compartilhamento";
-import { resumirTotais, rotuloStatus, type Jogo } from "@/lib/jogos";
+import { resumirTotais, rotuloStatus, type Jogo, type Total } from "@/lib/jogos";
 
 // Gera no build as imagens de compartilhamento. É uma rota, e não `opengraph-image.tsx`,
 // para o arquivo sair com .jpg: o GitHub Pages define o tipo da imagem pela extensão.
@@ -20,9 +21,11 @@ export const dynamic = "force-static";
 export const dynamicParams = false;
 
 export function generateStaticParams() {
-  return [...abas.map(imagemDaAba), ...listarJogos().map(imagemDoJogo)].map((imagem) => ({
-    imagem,
-  }));
+  return [
+    ...abas.map(imagemDaAba),
+    IMAGEM_DO_RESUMO,
+    ...listarJogos().map(imagemDoJogo),
+  ].map((imagem) => ({ imagem }));
 }
 
 export async function GET(
@@ -33,7 +36,12 @@ export async function GET(
   const aba = abas.find((item) => imagemDaAba(item) === imagem);
   const jogo = listarJogos().find((item) => imagemDoJogo(item) === imagem);
 
-  if (aba) return gerarJpeg(await ImagemDaAba(aba));
+  if (aba) return gerarJpeg(await ImagemDaLista(aba.titulo, jogosDaAba(aba), aba.totais));
+  if (imagem === IMAGEM_DO_RESUMO) {
+    return gerarJpeg(
+      await ImagemDaLista("Resumo dos jogos", listarJogos(), ["platinados", "horas"]),
+    );
+  }
   if (jogo) return gerarJpeg(await ImagemDoJogo(jogo));
   return new Response(null, { status: 404 });
 }
@@ -98,8 +106,7 @@ async function ImagemDoJogo(jogo: Jogo) {
   );
 }
 
-async function ImagemDaAba(aba: Aba) {
-  const jogos = jogosDaAba(aba);
+async function ImagemDaLista(titulo: string, jogos: Jogo[], totais: Total[]) {
   // Os mais jogados primeiro
   const comCapa = jogos
     .filter((jogo) => jogo.capa)
@@ -109,9 +116,9 @@ async function ImagemDaAba(aba: Aba) {
   return (
     <div style={{ ...fundo, flexDirection: "column", justifyContent: "space-between" }}>
       <div style={{ display: "flex", flexDirection: "column" }}>
-        <div style={{ display: "flex", fontSize: 80, letterSpacing: "-0.03em" }}>{aba.titulo}</div>
+        <div style={{ display: "flex", fontSize: 80, letterSpacing: "-0.03em" }}>{titulo}</div>
         <div style={{ display: "flex", marginTop: 12, fontSize: 34, color: CINZA }}>
-          {resumirTotais(jogos, aba.totais)}
+          {resumirTotais(jogos, totais)}
         </div>
       </div>
       <div style={{ display: "flex", gap: 22 }}>
