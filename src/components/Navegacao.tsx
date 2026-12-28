@@ -1,12 +1,12 @@
 import Link from "next/link";
 import { abas, jogosDaAba } from "@/lib/abas";
 
-const paginas = [
-  ...abas.map((aba) => ({ ...aba, quantidade: jogosDaAba(aba).length })),
-  { caminho: "/resumo", rotulo: "Resumo", quantidade: undefined },
-];
-
 export function Navegacao({ atual }: { atual: string }) {
+  const paginas = [
+    ...abas.map((aba) => ({ ...aba, quantidade: jogosDaAba(aba).length })),
+    { caminho: "/resumo", rotulo: "Resumo", quantidade: undefined },
+  ];
+
   return (
     <nav
       aria-label="Páginas"
