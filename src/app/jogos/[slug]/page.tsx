@@ -1,9 +1,9 @@
 import type { Metadata } from "next";
-import Link from "next/link";
 import { notFound } from "next/navigation";
 import { Capa } from "@/components/Capa";
 import { Comentario } from "@/components/Comentario";
 import { Conquistas } from "@/components/Conquistas";
+import { LinkDeVoltar } from "@/components/LinkDeVoltar";
 import { abaDoJogo } from "@/lib/abas";
 import { buscarJogo, listarJogos } from "@/lib/arquivos";
 import { metadadosDoJogo } from "@/lib/compartilhamento";
@@ -48,9 +48,7 @@ export default async function PaginaDoJogo({ params }: PageProps<"/jogos/[slug]"
 
   return (
     <main className="mx-auto w-full max-w-3xl px-6 py-16">
-      <Link href={aba.caminho} className="text-sm text-zinc-600 hover:underline dark:text-zinc-400">
-        ← {aba.titulo}
-      </Link>
+      <LinkDeVoltar caminho={aba.caminho} titulo={aba.titulo} />
       <div className="mt-6 flex flex-col gap-8 sm:flex-row">
         <Capa jogo={jogo} className="w-48 self-start" alt={`Capa de ${jogo.titulo}`} loading="eager" />
         <div className="flex-1">

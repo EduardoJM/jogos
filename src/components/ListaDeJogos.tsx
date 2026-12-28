@@ -2,11 +2,12 @@
 
 import Link from "next/link";
 import { useSearchParams } from "next/navigation";
-import { Suspense } from "react";
+import { Suspense, useEffect } from "react";
 import { Capa } from "@/components/Capa";
 import { Filtros, type NomeDoFiltro } from "@/components/Filtros";
 import { ResumoDasConquistas } from "@/components/ResumoDasConquistas";
 import type { ResumoDeConquistas } from "@/lib/conquistas";
+import { guardarFiltros } from "@/lib/filtrosDaSessao";
 import {
   contar,
   resumirTotais,
@@ -44,6 +45,8 @@ function limparFiltros() {
 }
 
 type ListaDeJogosProps = {
+  /** Da aba, para guardar os filtros dela */
+  caminho: string;
   jogos: Jogo[];
   /** Por slug; vem do servidor para não trazer todas as conquistas para o navegador */
   conquistas: Record<string, ResumoDeConquistas>;
@@ -61,6 +64,10 @@ export function ListaDeJogos(props: ListaDeJogosProps) {
 
 function ListaComFiltrosDaUrl(props: ListaDeJogosProps) {
   const params = useSearchParams();
+  const { caminho } = props;
+  const query = params.toString();
+
+  useEffect(() => guardarFiltros(caminho, query), [caminho, query]);
 
   return (
     <Lista

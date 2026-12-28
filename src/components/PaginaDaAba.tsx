@@ -15,7 +15,12 @@ export function PaginaDaAba({ aba }: { aba: Aba }) {
       {jogos.length === 0 ? (
         <p className="mt-6">Nenhum jogo nesta lista.</p>
       ) : (
-        <ListaDeJogos jogos={jogos} conquistas={resumirConquistas(jogos)} totais={aba.totais} />
+        <ListaDeJogos
+          caminho={aba.caminho}
+          jogos={jogos}
+          conquistas={resumirConquistas(jogos)}
+          totais={aba.totais}
+        />
       )}
     </main>
   );
