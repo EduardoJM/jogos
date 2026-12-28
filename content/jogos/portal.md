@@ -7,4 +7,5 @@ plataforma: PC
 genero: Puzzle
 status: platinado
 horas: 16.7
+howLongToBeatId: 7230
 ---

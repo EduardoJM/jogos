@@ -6,4 +6,5 @@ plataforma: PC
 genero: FPS
 status: continuo
 horas: 64.9
+howLongToBeatId: 1957
 ---

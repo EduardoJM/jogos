@@ -5,4 +5,5 @@ plataforma: PC
 genero: Beat 'em up
 status: zerado
 horas: 19.2
+howLongToBeatId: 112253
 ---

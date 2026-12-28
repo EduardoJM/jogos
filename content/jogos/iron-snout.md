@@ -6,4 +6,5 @@ plataforma: PC
 genero: Luta
 status: platinado
 horas: 8.3
+howLongToBeatId: 33891
 ---

@@ -5,4 +5,5 @@ franquia: Mafia
 plataforma: PC
 genero: Ação e aventura
 status: nao-iniciado
+howLongToBeatId: 34002
 ---

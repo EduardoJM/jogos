@@ -7,4 +7,5 @@ plataforma: PC
 genero: FPS
 status: platinado
 horas: 2479.4
+howLongToBeatId: 1958
 ---

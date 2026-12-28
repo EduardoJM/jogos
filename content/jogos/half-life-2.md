@@ -6,4 +6,5 @@ plataforma: PC
 genero: FPS
 status: zerado
 horas: 18.7
+howLongToBeatId: 4248
 ---

@@ -6,4 +6,5 @@ plataforma: PC
 genero: Aventura
 status: jogando
 horas: 3
+howLongToBeatId: 71372
 ---

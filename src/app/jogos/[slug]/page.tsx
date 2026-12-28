@@ -8,7 +8,7 @@ import { abaDoJogo } from "@/lib/abas";
 import { buscarJogo, listarJogos } from "@/lib/arquivos";
 import { metadadosDoJogo } from "@/lib/compartilhamento";
 import { conquistasDoJogo } from "@/lib/conquistas";
-import { formatarData, formatarHoras, rotuloStatus } from "@/lib/jogos";
+import { formatarData, formatarHoras, linkDoHowLongToBeat, rotuloStatus } from "@/lib/jogos";
 
 export function generateStaticParams() {
   const jogos = listarJogos();
@@ -63,6 +63,16 @@ export default async function PaginaDoJogo({ params }: PageProps<"/jogos/[slug]"
               </div>
             ))}
           </dl>
+          <a
+            href={linkDoHowLongToBeat(jogo)}
+            target="_blank"
+            rel="noopener noreferrer"
+            className="mt-8 inline-block text-sm text-zinc-600 underline hover:text-foreground dark:text-zinc-400"
+          >
+            Ver duração no HowLongToBeat
+            <span className="sr-only"> (abre em nova aba)</span>
+            <span aria-hidden> ↗</span>
+          </a>
         </div>
       </div>
       {comentario && <Comentario texto={comentario} />}

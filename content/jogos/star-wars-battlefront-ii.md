@@ -6,4 +6,5 @@ plataforma: PC
 genero: FPS
 status: abandonado
 horas: 10.4
+howLongToBeatId: 45153
 ---

@@ -6,4 +6,5 @@ plataforma: PC
 genero: Ação e aventura
 status: zerado
 horas: 20.6
+howLongToBeatId: 10469
 ---

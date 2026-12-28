@@ -5,4 +5,5 @@ plataforma: PC
 genero: Drama interativo
 status: zerado
 horas: 11.3
+howLongToBeatId: 31388
 ---

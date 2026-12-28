@@ -5,4 +5,5 @@ plataforma: PC
 genero: Puzzle
 status: abandonado
 horas: 1.4
+howLongToBeatId: 30933
 ---

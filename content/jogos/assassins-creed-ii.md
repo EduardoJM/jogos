@@ -6,4 +6,5 @@ plataforma: PC
 genero: Ação e aventura
 status: nao-iniciado
 horas: 0.9
+howLongToBeatId: 651
 ---

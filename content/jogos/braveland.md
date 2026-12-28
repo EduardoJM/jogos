@@ -7,4 +7,5 @@ plataforma: PC
 genero: Estratégia por turnos
 status: platinado
 horas: 8.6
+howLongToBeatId: 17406
 ---

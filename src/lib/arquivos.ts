@@ -34,6 +34,7 @@ const campos: Record<
     esperado: "o caminho de uma imagem que existe em public/, como /capas/portal.jpg",
   },
   steamAppId: { valido: Number.isInteger, esperado: "um número inteiro" },
+  howLongToBeatId: { valido: Number.isInteger, esperado: "um número inteiro" },
   horas: { valido: numero, esperado: "um número, com ponto nos decimais" },
   nota: {
     valido: (valor) => numero(valor) && (valor as number) <= 10,

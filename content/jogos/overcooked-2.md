@@ -6,4 +6,5 @@ plataforma: PC
 genero: Cooperativo
 status: abandonado
 horas: 3.1
+howLongToBeatId: 57518
 ---

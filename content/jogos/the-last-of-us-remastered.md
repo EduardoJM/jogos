@@ -5,4 +5,5 @@ franquia: The Last of Us
 plataforma: PlayStation 4
 genero: Ação e aventura
 status: zerado
+howLongToBeatId: 20221
 ---

@@ -6,4 +6,5 @@ plataforma: PC
 genero: FPS
 status: jogando
 horas: 0.5
+howLongToBeatId: 1487
 ---

@@ -7,4 +7,5 @@ plataforma: PC
 genero: Aventura
 status: platinado
 horas: 15.8
+howLongToBeatId: 106075
 ---

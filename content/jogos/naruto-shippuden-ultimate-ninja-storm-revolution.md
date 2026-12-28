@@ -6,4 +6,5 @@ plataforma: PC
 genero: Luta
 status: abandonado
 horas: 3.7
+howLongToBeatId: 21077
 ---

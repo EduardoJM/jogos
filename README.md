@@ -27,8 +27,12 @@ Curto e **genial**.
 
 O nome do arquivo vira a URL: `portal.md` abre em `/jogos/portal/`. `titulo`,
 `plataforma`, `genero` e `status` são obrigatórios. `capa`, `franquia`, `nota`
-(0 a 10), `horas`, `concluidoEm` (AAAA-MM-DD) e `steamAppId` são opcionais. Se
-algum dado estiver errado, o build para e diz em qual arquivo.
+(0 a 10), `horas`, `concluidoEm` (AAAA-MM-DD), `steamAppId` e `howLongToBeatId` são
+opcionais. Se algum dado estiver errado, o build para e diz em qual arquivo.
+
+`howLongToBeatId` é o número na URL do jogo no HowLongToBeat (em
+`howlongtobeat.com/game/7230`, é `7230`). Sem ele, o link da página do jogo abre a
+busca pelo título.
 
 `status` pode ser `platinado` (100% das conquistas), `zerado`, `continuo` (jogo sem
 fim, como os online), `jogando`, `abandonado` ou `nao-iniciado`. Escreva a

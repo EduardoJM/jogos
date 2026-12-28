@@ -6,6 +6,8 @@ export type Jogo = {
   titulo: string;
   /** Id do jogo na Steam, usado por `npm run conquistas` */
   steamAppId?: number;
+  /** Número na URL do jogo no HowLongToBeat; sem ele, o link abre a busca pelo título */
+  howLongToBeatId?: number;
   /** Caminho em `public/`, na proporção 2:3 */
   capa?: string;
   franquia?: string;
@@ -47,6 +49,12 @@ export function resumirTotais(jogos: Jogo[], totais: Total[]): string {
   ]
     .filter(Boolean)
     .join(", ");
+}
+
+export function linkDoHowLongToBeat({ titulo, howLongToBeatId }: Jogo): string {
+  return howLongToBeatId === undefined
+    ? `https://howlongtobeat.com/?q=${encodeURIComponent(titulo)}`
+    : `https://howlongtobeat.com/game/${howLongToBeatId}`;
 }
 
 export function formatarHoras(horas: number): string {
