@@ -45,20 +45,23 @@ const emData = (segundos) =>
   new Date(segundos * 1000).toLocaleDateString("sv-SE", { timeZone: "America/Sao_Paulo" });
 
 async function baixarIcones(appId, slug, conquistas) {
-  const pasta = new URL(`${slug}/`, PASTA);
-  await rm(pasta, { recursive: true, force: true });
-  await mkdir(pasta, { recursive: true });
-
   const nomes = [...new Set(conquistas.map((conquista) => conquista.icon_achieved))];
+  const icones = [];
   for (let i = 0; i < nomes.length; i += 8) {
     await Promise.all(
       nomes.slice(i, i + 8).map(async (nome) => {
         if (!/^[\w-]+\.\w+$/.test(nome)) throw new Error(`ícone com nome inesperado: ${nome}`);
         const icone = await buscar(`${ICONES}/${appId}/${nome}`);
-        await writeFile(new URL(nome, pasta), Buffer.from(await icone.arrayBuffer()));
+        icones.push([nome, Buffer.from(await icone.arrayBuffer())]);
       }),
     );
   }
+
+  // Só troca a pasta depois de baixar tudo, para uma falha não apagar os ícones atuais
+  const pasta = new URL(`${slug}/`, PASTA);
+  await rm(pasta, { recursive: true, force: true });
+  await mkdir(pasta, { recursive: true });
+  for (const [nome, icone] of icones) await writeFile(new URL(nome, pasta), icone);
 }
 
 /** Os dados ficam no topo de cada arquivo, entre duas linhas ---. */
@@ -72,6 +75,17 @@ const nomes = (await readdir(JOGOS)).filter((nome) => nome.endsWith(".md"));
 const jogos = await Promise.all(nomes.map(lerJogo));
 const salvas = JSON.parse(await readFile(ARQUIVO, "utf8").catch(() => "{}"));
 const pedidos = process.argv.slice(2);
+
+for (const pedido of pedidos) {
+  const jogo = jogos.find(({ slug }) => slug === pedido);
+  const problema =
+    (!jogo && `não existe content/jogos/${pedido}.md`) ||
+    (jogo.status !== "platinado" && "o jogo não está como platinado") ||
+    (!jogo.steamAppId && "falta o steamAppId");
+  if (!problema) continue;
+  console.error(`${pedido}: ${problema}`);
+  process.exitCode = 1;
+}
 
 for (const { slug, steamAppId, status } of jogos) {
   if (!steamAppId || status !== "platinado") continue;
